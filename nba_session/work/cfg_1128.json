@@ -1,0 +1,24 @@
+{
+ "date": "2026-11-28",
+ "b2b": [
+  "Indiana Pacers",
+  "Philadelphia 76ers",
+  "Milwaukee Bucks"
+ ],
+ "stars_out": [],
+ "crafted": {
+  "Indiana Pacers|Chicago Bulls": {
+   "home_margin": 2.6,
+   "total": 238.7
+  },
+  "Oklahoma City Thunder|Milwaukee Bucks": {
+   "home_margin": -13.4,
+   "total": 229.3
+  },
+  "Philadelphia 76ers|Houston Rockets": {
+   "home_margin": 14.8,
+   "total": 227.0
+  }
+ },
+ "q_half": {}
+}

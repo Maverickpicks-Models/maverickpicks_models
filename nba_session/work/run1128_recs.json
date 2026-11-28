@@ -1,0 +1,169 @@
+[
+ {
+  "game": "Indiana Pacers|Chicago Bulls",
+  "tier": "IND #22 vs CHI #23",
+  "recs": [
+   {
+    "sec": "TEST",
+    "code": "T2 low turnovers",
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 230.5",
+    "odds": -104,
+    "size": "0.25u"
+   }
+  ],
+  "plays": [
+   {
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 230.5",
+    "odds": -104,
+    "codes": [
+     "T2l"
+    ],
+    "units": "0.5u",
+    "sec": "TEST",
+    "why": ""
+   }
+  ],
+  "notes": [
+   "T4 (paper since 11/17): rested home vs road B2B -> would be home spread",
+   "X2 home dog Bulls +2 removed (K2 dog we agree)",
+   "X6 C2 road fav <=4.5 (Pacers -2) passed: opposite CraftedNBA's pick",
+   "X6 T10 ML fav spread <=4.5 (Pacers ML) passed: opposite CraftedNBA's pick"
+  ],
+  "skips": []
+ },
+ {
+  "game": "Oklahoma City Thunder|Milwaukee Bucks",
+  "tier": "OKC #11 vs MIL #29",
+  "recs": [
+   {
+    "sec": "TEST",
+    "code": "T9 home B2B vs rested road",
+    "mk": "spread",
+    "side": "home",
+    "lab": "Bucks +13.5",
+    "odds": -104,
+    "size": "0.25u"
+   },
+   {
+    "sec": "TEST",
+    "code": "T2 low turnovers",
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 222.5",
+    "odds": -104,
+    "size": "0.25u"
+   }
+  ],
+  "plays": [
+   {
+    "mk": "spread",
+    "side": "home",
+    "lab": "Bucks +13.5",
+    "odds": -104,
+    "codes": [
+     "T9"
+    ],
+    "units": "0.5u",
+    "sec": "TEST",
+    "why": ""
+   },
+   {
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 222.5",
+    "odds": -104,
+    "codes": [
+     "T2l"
+    ],
+    "units": "0.5u",
+    "sec": "TEST",
+    "why": ""
+   }
+  ],
+  "notes": [
+   "X7 ML favorite Thunder -900 is over 87% no-vig: pass"
+  ],
+  "skips": []
+ },
+ {
+  "game": "Philadelphia 76ers|Houston Rockets",
+  "tier": "PHI #12 vs HOU #3",
+  "recs": [
+   {
+    "sec": "CRAFTED",
+    "code": "K1 fav",
+    "mk": "spread",
+    "side": "home",
+    "lab": "Rockets -13.5",
+    "odds": -104,
+    "size": "0.5u"
+   },
+   {
+    "sec": "CORE",
+    "code": "C4 fade model total 6+",
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 220.5",
+    "odds": -104,
+    "size": "0.25u"
+   },
+   {
+    "sec": "TEST",
+    "code": "T2 low turnovers",
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 220.5",
+    "odds": -104,
+    "size": "0.25u"
+   },
+   {
+    "sec": "TEST",
+    "code": "P3 slow-pace Under (pace -1.5)",
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 220.5",
+    "odds": -104,
+    "size": "0.25u"
+   }
+  ],
+  "plays": [
+   {
+    "mk": "spread",
+    "side": "home",
+    "lab": "Rockets -13.5",
+    "odds": -104,
+    "codes": [
+     "K1"
+    ],
+    "units": "0.5u",
+    "sec": "CRAFTED",
+    "why": ""
+   },
+   {
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 220.5",
+    "odds": -104,
+    "codes": [
+     "C4",
+     "T2l",
+     "P3"
+    ],
+    "units": "1.5u",
+    "sec": "CORE",
+    "why": "stacked totals: no extra size; plus $10 for P3"
+   }
+  ],
+  "notes": [
+   "X7 ML favorite Rockets -900 is over 87% no-vig: pass",
+   "T4 (paper since 11/17): rested home vs road B2B -> would be home spread",
+   "X6 P1 fade 3P-lucky Rockets (luck +4.0, gap +7.2) (76ers +13.5) passed: opposite CraftedNBA's pick",
+   "X1 model +6.1 off the spread: no model spread play"
+  ],
+  "skips": []
+ }
+]
