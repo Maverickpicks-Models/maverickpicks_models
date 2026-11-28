@@ -8,10 +8,10 @@ keys={p['key']:p for p in m.players}
 print('outs in PlayerRatings:',sorted(p['name']+'('+p['team'][:3]+f",{p['mpg']:.0f}mpg)" for k,p in keys.items() if k in OK))
 print('not on any roster (no 2026-27 minutes):',[k for k in OK if k not in keys])
 B2B={'Indiana Pacers','Philadelphia 76ers','Milwaukee Bucks'}   # played 11/27
-# no Novig screenshots: CraftedNBA's 6:32 PM Vegas lines at -110 (Novig ~51/51); MLs approximated from the spread
-G=[('Indiana Pacers','Chicago Bulls',(-2.0,.51,.51),(230.5,.51,.51),(.55,.47),None,None),
-('Oklahoma City Thunder','Milwaukee Bucks',(-13.5,.51,.51),(222.5,.51,.51),(.90,.12),None,None),
-('Philadelphia 76ers','Houston Rockets',(13.5,.51,.51),(220.5,.51,.51),(.12,.90),None,None)]
+# Novig 6:36-6:39 PM (user screenshots); team totals = middle line
+G=[('Indiana Pacers','Chicago Bulls',(-1.5,.52,.485),(230.5,.495,.51),(.56,.445),(117.5,.48,.57),(118.5,.47,.675)),
+('Oklahoma City Thunder','Milwaukee Bucks',(-13.5,.485,.52),(223.5,.475,.53),(.85,.155),(121.5,.43,.645),(106.5,.455,.59)),
+('Philadelphia 76ers','Houston Rockets',(13.5,.505,.50),(220.5,.52,.485),(.17,.835),(105.5,.445,.605),(115.5,.595,.465))]
 def am(p): return round(-100*p/(1-p)) if p>0.5 else (round(100*(1-p)/p) if p<0.5 else 100)
 def imp(o): return -o/(-o+100) if o<0 else 100/(o+100)
 def dec(o): return 100/-o if o<0 else o/100
