@@ -1,0 +1,234 @@
+[
+ {
+  "game": "Miami Heat|Cleveland Cavaliers",
+  "tier": "MIA #15 vs CLE #13",
+  "recs": [
+   {
+    "sec": "CORE",
+    "code": "C2 road fav <=4.5",
+    "mk": "spread",
+    "side": "away",
+    "lab": "Heat -1.5",
+    "odds": 108,
+    "size": "0.75u"
+   },
+   {
+    "sec": "TEST",
+    "code": "T2 low turnovers",
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 240.5",
+    "odds": -104,
+    "size": "0.25u"
+   },
+   {
+    "sec": "TEST",
+    "code": "T8 total 235+",
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 240.5",
+    "odds": -104,
+    "size": "0.25u"
+   }
+  ],
+  "plays": [
+   {
+    "mk": "spread",
+    "side": "away",
+    "lab": "Heat -1.5",
+    "odds": 108,
+    "codes": [
+     "C2"
+    ],
+    "units": "0.75u",
+    "sec": "CORE",
+    "why": ""
+   },
+   {
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 240.5",
+    "odds": -104,
+    "codes": [
+     "T2l",
+     "T8"
+    ],
+    "units": "0.25u",
+    "sec": "TEST",
+    "why": "T8 stacked with T2/T3 Unders 2-7; X5 flag: model 3+ below the line, one tier down"
+   }
+  ],
+  "notes": [
+   "T7 paper (11/23, 0-5 live): both TT Overs (118.5/119.5)",
+   "X8 Cavaliers ML passed: a spread rule backs the other team (ML 16-8, -10% ROI in that spot)"
+  ],
+  "skips": []
+ },
+ {
+  "game": "Boston Celtics|San Antonio Spurs",
+  "tier": "BOS #8 vs SAS #2",
+  "recs": [
+   {
+    "sec": "CORE",
+    "code": "C1 model 3-6 off",
+    "mk": "spread",
+    "side": "home",
+    "lab": "Spurs -4.5",
+    "odds": 104,
+    "size": "0.5u"
+   },
+   {
+    "sec": "TEST",
+    "code": "T11 home fav <=4.5",
+    "mk": "spread",
+    "side": "home",
+    "lab": "Spurs -4.5",
+    "odds": 104,
+    "size": "0.5u"
+   },
+   {
+    "sec": "TEST",
+    "code": "P1 fade 3P-lucky Celtics (luck +2.7, gap +5.0)",
+    "mk": "spread",
+    "side": "home",
+    "lab": "Spurs -4.5",
+    "odds": 104,
+    "size": "0.25u"
+   },
+   {
+    "sec": "TEST",
+    "code": "T2 low turnovers",
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 215.5",
+    "odds": -104,
+    "size": "0.25u"
+   },
+   {
+    "sec": "TEST",
+    "code": "P3 slow-pace Under (pace -4.0)",
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 215.5",
+    "odds": -104,
+    "size": "0.25u"
+   },
+   {
+    "sec": "CORE",
+    "code": "C3 ML fav 60%+",
+    "mk": "ml",
+    "side": "home",
+    "lab": "Spurs ML",
+    "odds": -163,
+    "size": "risk 0.41u to win 0.25u"
+   },
+   {
+    "sec": "TEST",
+    "code": "P2 better team ML (net +7.7, gap +5.0)",
+    "mk": "ml",
+    "side": "home",
+    "lab": "Spurs ML",
+    "odds": -163,
+    "size": "0.25u"
+   }
+  ],
+  "plays": [
+   {
+    "mk": "spread",
+    "side": "home",
+    "lab": "Spurs -4.5",
+    "odds": 104,
+    "codes": [
+     "C1",
+     "P1"
+    ],
+    "units": "1.25u",
+    "sec": "CORE",
+    "why": "plus $10 for P1"
+   },
+   {
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 215.5",
+    "odds": -104,
+    "codes": [
+     "T2l",
+     "P3"
+    ],
+    "units": "1u",
+    "sec": "TEST",
+    "why": "stacked totals: no extra size; plus $10 for P3"
+   }
+  ],
+  "notes": [
+   "T7 paper (11/23, 0-5 live): both TT Overs (103.5/107.5)",
+   "v5.3 paper: T11 on Spurs -4.5",
+   "one bet per team: Spurs ML [C3+P2] dropped, same bet as Spurs -4.5"
+  ],
+  "skips": []
+ },
+ {
+  "game": "Los Angeles Lakers|Memphis Grizzlies",
+  "tier": "LAL #6 vs MEM #4",
+  "recs": [
+   {
+    "sec": "CORE",
+    "code": "C2 road fav <=4.5",
+    "mk": "spread",
+    "side": "away",
+    "lab": "Lakers -4.5",
+    "odds": 100,
+    "size": "0.75u"
+   },
+   {
+    "sec": "TEST",
+    "code": "T2 high turnovers",
+    "mk": "total",
+    "side": "over",
+    "lab": "Over 230.5",
+    "odds": 100,
+    "size": "0.25u"
+   },
+   {
+    "sec": "CORE",
+    "code": "C3 ML fav 60%+",
+    "mk": "ml",
+    "side": "away",
+    "lab": "Lakers ML",
+    "odds": -186,
+    "size": "risk 0.47u to win 0.25u"
+   }
+  ],
+  "plays": [
+   {
+    "mk": "spread",
+    "side": "away",
+    "lab": "Lakers -4.5",
+    "odds": 100,
+    "codes": [
+     "C2"
+    ],
+    "units": "0.75u",
+    "sec": "CORE",
+    "why": ""
+   },
+   {
+    "mk": "total",
+    "side": "over",
+    "lab": "Over 230.5",
+    "odds": 100,
+    "codes": [
+     "T2h"
+    ],
+    "units": "0.5u",
+    "sec": "TEST",
+    "why": ""
+   }
+  ],
+  "notes": [
+   "X2 home dog Grizzlies +4.5 removed (C1 model 3-6 off)",
+   "one bet per team: Lakers ML [C3] dropped, same bet as Lakers -4.5"
+  ],
+  "skips": []
+ }
+]
