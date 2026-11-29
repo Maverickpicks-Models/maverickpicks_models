@@ -80,3 +80,4 @@ Live jobs ≈ 10,000/month. 2024-25 December-January window (~1,800) next.
 |---|---|---|---|---|---|---|---|
 | 11/18 | $1,000 | $20 | 49 | ≈ $475 | −$82.80 tracked | **$989 reported 11/23** | Tracked $917.20 vs Novig balance $989 (+$71.80 unreconciled). Rebased on $989. |
 | 11/23 | $989 | $20 | 31 | $237 | +$42.41 | **$1,031.41 (user confirmed 11/28: Novig balance matches tracked)** | 11/23 +$39.97 (v5.2); 11/24 no bets (user confirmed); 11/25 paper only (11-6, +$11.28, not in bankroll); 11/27 all 21 played, +$2.44. v5.3 from 11/28. |
+| 11/28- | $1,031.41 | $20 | | | 11/28 −$1.13 (5 bets) | | First v5.3 night. Unit $21 from Monday 11/30 if balance ≈ $1,030. |

@@ -14,8 +14,9 @@ Continues `nba-daily-log.md` (10/31-11/17). From 11/18 every bet is sized in dol
 | 11/24 | 0 | – | – | – (no bets; user confirmed 11/28) | $1,028.97 | – |
 | 11/25 | 17 (paper) | 11-6 | $119.50 (paper) | +$11.28 (+0.55u), not bet | $1,028.97 (unchanged) | rebuilt 11/27 with CraftedNBA picks and the 7 PM report |
 | 11/27 | 21 | 10-11 | $119 | +$2.44 (+0.12u) | $1,031.41 (Novig balance matches, user 11/28) | v5.3 re-run +$37.52 (in-sample) |
+| 11/28 | 5 | 3-2 | $60 | −$1.13 (−0.06u) | $1,030.28 | first v5.3 night; 3 late games only |
 
-Week of 11/18 (5 nights): 22-27 on graded bets, −$82.80 on $1,000 (−8.3%). User's Novig balance 11/23: $989 (rebased). Week of 11/23: 16-15 real, +$42.41 (11/23 +$39.97, 11/27 +$2.44); plus 11/25 paper 11-6, +$11.28. Season tracker 100-83, +5.06u (includes the 11/25 paper rows).
+Week of 11/18 (5 nights): 22-27 on graded bets, −$82.80 on $1,000 (−8.3%). User's Novig balance 11/23: $989 (rebased). Week of 11/23: 16-15 real, +$42.41 (11/23 +$39.97, 11/27 +$2.44); plus 11/25 paper 11-6, +$11.28. Season tracker 103-85, +5.00u after 11/28 (includes the 11/25 paper rows).
 
 ## 2026-11-18 (Wed) · 12 games · first bankroll card
 Inputs: 5:30 PM report (re-checked at 6:30 and 8:15), Novig 6:28-6:33 PM, CraftedNBA 6:12 PM. B2B: DET, TOR, UTA, LAL. The rulebook flagged $235 of plays; cut to $118 (weakest rules dropped, $30 game cap, then scaled).
@@ -241,3 +242,32 @@ Night 10-11, +$2.44 on $119 (Tracking rows 319-339). Tracked bankroll $1,031.41.
 - Celtics −8.5 (K1 alone) lost outright 87-86; Jazz +9.5 (K2) lost by 13.
 - **Rule records since 11/18** (flat 1u, Tracking incl. 11/25 paper): T11 2-8, T10 3-7, T6 6-6, T12 3-5, K1 7-8; C4 7-2, P3 8-3, P1 5-3, T1 6-4, T2 12-10, T3 6-4, T5 4-1.
 - **Rulebook v5.3 from 11/28** (see `nba-bankroll.md`): T11, T10 and T6 to paper; one bet per team per game (no ML on a team we back on the spread); C4 $20; P1 and P3 $10. Re-run of tonight under v5.3: 9-6, +$37.52 on $120.50. That re-run is in-sample, so it doesn't prove v5.3.
+
+## 2026-11-28 (Sat) · 3 of 10 games carded · Rulebook v5.3 (first night)
+Inputs:
+- **Injuries:** official 6:30 PM report.
+- **CraftedNBA:** 6:32 PM text.
+- **Prices:** Novig screenshots 6:36-6:39 PM.
+- **Back-to-backs:** IND, PHI and MIL (all played 11/27).
+- **Model:** still on 11/23 ratings (workbook not refreshed).
+- **Not carded:** ORL@WAS, BKN@CHA and four other games had already tipped or were not covered. The 11/29 games appeared on the report but are not part of this card.
+- **Fills:** assumed placed as carded at the screenshot prices.
+
+Scores: IND 107-108 CHI (215), OKC 111-119 MIL (230), PHI 93-131 HOU (224).
+
+| Bet | Rules | Stake | Price | Result | P/L |
+|---|---|---|---|---|---|
+| PHI/HOU Under 220.5 | C4+T1+T2+P3 | $20 | 48.5% (+106) | L (224) | −$20.00 |
+| Rockets −13.5 | K1 | $10 | 50.0% (+100) | W (by 38) | +$10.00 |
+| Bucks +13.5 | T9 | $10 | 52.0% (−108) | W (won outright 119-111) | +$9.26 |
+| OKC/MIL Under 223.5 | T2 | $10 | 53.0% (−113) | L (230) | −$10.00 |
+| IND/CHI Under 230.5 | T2 | $10 | 51.0% (−104) | W (215) | +$9.61 |
+
+Night 3-2, −$1.13 on $60 (Tracking rows 340-344). Tracked bankroll $1,030.28. Season tracker 103-85, +5.00u.
+- **Sides went 2-0.** The Bucks (2-18 at tip, home on a back-to-back vs rested OKC) won outright; T9 is now 2-0 live. Rockets −13.5 (K1) covered by 38.
+- **Totals went 1-2.** The big C4 Under lost 224-220.5. Houston scored 131 in a 38-point blowout of a 76ers team missing Embiid, Brown and LeBron. Our model's 232 was inflated (it can't see injuries), so C4 faded the right way, but the market's 220.5 was already low.
+- **X6 passes were right:** Pacers −1.5 (lost by 1) and 76ers +13.5 (P1, lost by 38).
+- **One-bet-per-team** dropped Rockets ML (C3, −506), which would have won ≈ $2.
+- **Live records since 11/18:** C4 7-3, P3 8-4, T2 14-12, K1 8-8, T9 2-0.
+- **Paper idea (not a rule):** Unders in games with a 13+ point spread where the favorite is at full strength and the dog is missing 2+ starters. Blowouts can push the score past a total set for a normal game. One game, no evidence yet; check it in the next replay.
+- No rule changes.

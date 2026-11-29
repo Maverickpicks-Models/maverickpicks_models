@@ -1,0 +1,67 @@
+[
+ {
+  "date": "2026-11-28",
+  "aw": "Philadelphia 76ers",
+  "hm": "Houston Rockets",
+  "market": "Total",
+  "side": "Under",
+  "lab": "Under 220.5",
+  "price_pct": 0.485,
+  "stake": 20,
+  "rules": "C4+T1+T2+P3",
+  "odds": 106,
+  "units": 1.0
+ },
+ {
+  "date": "2026-11-28",
+  "aw": "Philadelphia 76ers",
+  "hm": "Houston Rockets",
+  "market": "Spread",
+  "side": "Home",
+  "lab": "Rockets -13.5",
+  "price_pct": 0.5,
+  "stake": 10,
+  "rules": "K1",
+  "odds": 100,
+  "units": 0.5
+ },
+ {
+  "date": "2026-11-28",
+  "aw": "Oklahoma City Thunder",
+  "hm": "Milwaukee Bucks",
+  "market": "Spread",
+  "side": "Home",
+  "lab": "Bucks +13.5",
+  "price_pct": 0.52,
+  "stake": 10,
+  "rules": "T9",
+  "odds": -108,
+  "units": 0.5
+ },
+ {
+  "date": "2026-11-28",
+  "aw": "Oklahoma City Thunder",
+  "hm": "Milwaukee Bucks",
+  "market": "Total",
+  "side": "Under",
+  "lab": "Under 223.5",
+  "price_pct": 0.53,
+  "stake": 10,
+  "rules": "T2",
+  "odds": -113,
+  "units": 0.5
+ },
+ {
+  "date": "2026-11-28",
+  "aw": "Indiana Pacers",
+  "hm": "Chicago Bulls",
+  "market": "Total",
+  "side": "Under",
+  "lab": "Under 230.5",
+  "price_pct": 0.51,
+  "stake": 10,
+  "rules": "T2",
+  "odds": -104,
+  "units": 0.5
+ }
+]
