@@ -81,10 +81,33 @@ def _rules(r) -> str:
     return s.replace(",", "+") or "UNTAGGED"
 
 
+def _novig_tt(db: DB, league, r, gid, away, home, gdate, snaps):
+    """Novig team totals logged on the card (Tracking AA-AH) -> core.odds, one 'novig_card' snapshot per date."""
+    rows = []
+    for team, base in ((away, 27), (home, 31)):
+        line, o, u = _num(r[base - 1]), _num(r[base + 1]), _num(r[base + 2])
+        if line is None or o is None or u is None or abs(o) >= 1000 or abs(u) >= 1000:
+            continue
+        for side, price in (("over", int(o)), ("under", int(u))):
+            imp = -price / (-price + 100) if price < 0 else 100 / (price + 100)
+            rows.append((gid, "novig", "team_totals", side, team, float(line), price, round(imp, 5)))
+    if not rows:
+        return 0
+    if gdate not in snaps:        # card time ~6 PM ET = 23:00 UTC
+        snaps[gdate] = db.insert_id("core.odds_snapshots", {"league": league, "purpose": "novig_card", "source": "workbook",
+                                                           "pulled_at_utc": f"{gdate.isoformat()} 23:00:00"}, "snapshot_id")
+    db.many("INSERT INTO core.odds (snapshot_id, game_id, bookmaker, market, side, team_code, point, price_american, implied_prob) "
+            "VALUES (?,?,?,?,?,?,?,?,?)", [(snaps[gdate],) + x for x in rows])
+    return len(rows)
+
+
 def load_tracking(db: DB, ws, league="NBA") -> dict:
     db.x("DELETE FROM core.bets WHERE source_row IS NOT NULL AND league=?", (league,))
+    db.x("DELETE FROM core.odds WHERE snapshot_id IN (SELECT snapshot_id FROM core.odds_snapshots WHERE league=? AND purpose='novig_card')", (league,))
+    db.x("DELETE FROM core.odds_snapshots WHERE league=? AND purpose='novig_card'", (league,))
+    tt_snaps: dict = {}
     run_ids: dict[dt.date, int] = {}
-    stats = dict(games=0, bets=0, projections=0)
+    stats = dict(games=0, bets=0, projections=0, novig_tt=0)
     seen = set()
     for i, r in enumerate(ws.iter_rows(min_row=TRACK_FIRST_ROW, values_only=True), start=TRACK_FIRST_ROW):
         gdate = _date(r[C["date"] - 1])
@@ -96,6 +119,7 @@ def load_tracking(db: DB, ws, league="NBA") -> dict:
         key = (gdate, away, home)
         if key not in seen:
             seen.add(key); stats["games"] += 1
+            stats["novig_tt"] += _novig_tt(db, league, r, gid, away, home, gdate, tt_snaps)
             if _num(r[C["ap"] - 1]) is not None:
                 if gdate not in run_ids:
                     run_ids[gdate] = _legacy_run(db, league, gdate)

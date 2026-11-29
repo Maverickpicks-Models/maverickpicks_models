@@ -48,3 +48,21 @@ def test_scan_flags_value_before_tip():
     assert any(g.startswith("NYK TT Under 112.5") and "3-book consensus" in g for g in got), got
     assert not any("HOU TT Under" in g for g in got)
     assert tt_scan.scan(db, "NBA", snapshot_id=sid, now=dt.datetime(2026, 11, 19, 0, 30)) == []
+
+
+def test_novig_from_tracking_card_vs_api_books(tmp_path):
+    """Odds API has no Novig team totals: Novig comes from the card ('novig_card'), books from the pregame pull."""
+    db = make_db()
+    db.x("INSERT INTO core.games (game_id, league, game_date, start_utc, away_code, home_code, away_score, home_score, status) "
+         "VALUES (1,'NBA','2026-11-25','2026-11-26 00:30:00','CLE','NYK',102,121,'final')")
+    _snap(db, "pregame", "2026-11-25 22:00:00", [
+        (1, "pinnacle", "over", "NYK", 113.5, -130), (1, "pinnacle", "under", "NYK", 113.5, 108),
+        (1, "draftkings", "over", "NYK", 113.5, -125), (1, "draftkings", "under", "NYK", 113.5, 102)])
+    _snap(db, "novig_card", "2026-11-25 23:00:00", [
+        (1, "novig", "over", "NYK", 113.5, 100), (1, "novig", "under", "NYK", 113.5, -120),
+        (1, "novig", "over", "CLE", 108.5, -110), (1, "novig", "under", "CLE", 108.5, -110)])
+    text = tt_scan.report(db, "NBA", out_dir=str(tmp_path))
+    print(text)
+    assert "from Tracking card" in text
+    assert "| **3%+ (cumulative)** | 1 | 1-0 |" in text, text          # NYK Over 113.5 at 50% vs Pinnacle ~55%, 121 scored
+    assert "1 of 2 Novig card lines had no book at the same number" in text or "had no book" not in text

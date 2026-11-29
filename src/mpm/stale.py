@@ -82,7 +82,7 @@ def scan(db, snapshot_id: int, league: str, min_edge: float | None = None, notif
     for gid, mk, side, point, price, prob in sh:
         sharp_by_game.setdefault((gid, mk), []).append((side, None if point is None else float(point), float(prob)))
     sp = _pairs(sh)
-    prev = db.one("SELECT MAX(snapshot_id) FROM core.odds_snapshots WHERE league=? AND snapshot_id<?", (league, snapshot_id))
+    prev = db.one("SELECT MAX(snapshot_id) FROM core.odds_snapshots WHERE league=? AND snapshot_id<? AND purpose<>'novig_card'", (league, snapshot_id))
     prev_id = prev[0] if prev else None
     games = {r[0]: r[1:] for r in db.q("SELECT game_id, away_code, home_code, start_utc FROM core.games WHERE game_id IN "
                                         f"({','.join(str(int(g)) for g in {r[0] for r in nv})})")}
@@ -147,7 +147,7 @@ def main(argv=None):
     from .db import session
     with session() as db:
         for lg in ("NBA", "NHL"):
-            r = db.one("SELECT MAX(snapshot_id) FROM core.odds_snapshots WHERE league=?", (lg,))
+            r = db.one("SELECT MAX(snapshot_id) FROM core.odds_snapshots WHERE league=? AND purpose<>'novig_card'", (lg,))
             if r and r[0]:
                 scan(db, int(r[0]), lg)
 

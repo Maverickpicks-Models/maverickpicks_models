@@ -10,6 +10,9 @@ Fair price for a team total = that book's two-sided no-vig Over probability at t
 when it posts the line, otherwise the median of the other US books that post it ("consensus", needs 2+ books). Novig
 is never part of its own benchmark.
 
+Novig's own team totals: the Odds API does not return them, so they come from the Tracking sheet (the Novig line and
+prices logged on the card each night), loaded by mpm.load_workbook as snapshot purpose 'novig_card'.
+
 Edge = fair probability of the side - Novig's price for that side (Novig % as shown in the app). A positive edge means
 Novig sells the side cheaper than the market thinks it is worth.
 
@@ -95,20 +98,35 @@ def fair(books: dict):
 
 
 def edges(snaps, info, meta, pregame_only=True):
-    """One row per snapshot x game-team-line x side where Novig and a benchmark both post the line."""
+    """One row per Novig quote x side where a benchmark posts the same line.
+
+    Novig quotes come from API snapshots (when Novig returns team totals there) or from the nightly card logged in the
+    Tracking sheet (snapshot purpose 'novig_card', loaded by mpm.load_workbook). The benchmark is the same snapshot when it
+    has one, otherwise the latest pre-tip API snapshot of that game at the same line."""
+    bench = collections.defaultdict(list)          # (gid, team, point) -> [(pulled, fair, src, n)]
+    for sid, lines in snaps.items():
+        pulled, purpose = meta[sid]
+        for k, books in lines.items():
+            f, src, nb = fair(books)
+            if f is not None:
+                bench[k].append((pulled, f, src, nb, purpose))
     out = []
     for sid, lines in snaps.items():
         pulled, purpose = meta[sid]
         for (gid, team, point), books in lines.items():
             gdate, start, aw, hm, asc, hsc = info[gid]
-            if pregame_only and start and pulled and pulled >= start:
+            if pregame_only and start and pulled and pulled >= start and purpose != "novig_card":
                 continue
             nvg = books.get(EXCHANGE)
             if not nvg:
                 continue
             f, src, nb = fair(books)
             if f is None:
-                continue
+                cands = [b for b in bench.get((gid, team, point), []) if b[4] not in ("close", "novig_card")
+                         and (not start or not b[0] or b[0] < start)]
+                if not cands:
+                    continue
+                _, f, src, nb, _ = max(cands, key=lambda b: b[0] or dt.datetime.min)
             pts = asc if team == aw else hsc if team == hm else None
             for i, side in enumerate(("over", "under")):
                 if nvg[i] is None:
@@ -119,6 +137,26 @@ def edges(snaps, info, meta, pregame_only=True):
                                 edge=pf - _imp(nvg[i]), src=src, nbooks=nb, pts=pts,
                                 novig_two_sided=None if None in nvg else _imp(nvg[0]) + _imp(nvg[1])))
     return out
+
+
+def misses(snaps, info, meta):
+    """Novig card quotes with no benchmark at the same line, and the nearest line the books had."""
+    have = collections.defaultdict(set)
+    for sid, lines in snaps.items():
+        for (gid, team, point), books in lines.items():
+            if any(b != EXCHANGE for b in books):
+                have[(gid, team)].add(point)
+    n = tot = 0; gaps = []
+    for sid, lines in snaps.items():
+        if meta[sid][1] != "novig_card":
+            continue
+        for (gid, team, point), books in lines.items():
+            if (gid, team) not in have:
+                continue
+            tot += 1
+            if point not in have[(gid, team)]:
+                n += 1; gaps.append(min(abs(point - p) for p in have[(gid, team)]))
+    return n, tot, gaps
 
 
 def grade(e):
@@ -182,9 +220,13 @@ def report(db, league="NBA", since=None, until=None, out_dir=None):
     # 2. graded test
     E = edges(snaps, info, meta)
     pre = [r for r in E if r["purpose"] != "close"] or E
+    src_n = collections.Counter("Tracking card (6 PM-ish)" if r["purpose"] == "novig_card" else "API pull" for r in pre)
+    mn, mt, gaps = misses(snaps, info, meta)
     bet = [r for r in last_pregame(pre) if grade(r)]
     L += ["", "## 2. Graded at Novig's price (last pregame snapshot per team total and side)", "",
-          f"{len(pre):,} comparable Novig quotes; {len(bet)} game-team-sides with a final score.", "",
+          f"{len(pre):,} comparable Novig quotes ({', '.join(f'{v:,} from {k}' for k, v in src_n.items()) or 'none'}); "
+          f"{len(bet)} game-team-sides with a final score."
+          + (f" {mn} of {mt} Novig card lines had no book at the same number (median gap {statistics.median(gaps):g} pts)." if mt and gaps else ""), "",
           "| Novig edge vs fair | Bets | W-L | Avg edge | ROI | z |", "|---|---|---|---|---|---|"]
     for lo, hi, lab in ((-1, -0.03, "below −3% (Novig dearer)"), (-0.03, 0, "−3% to 0"), (0, 0.02, "0 to 2%"),
                         (0.02, 0.03, "2 to 3%"), (0.03, 0.05, "3 to 5%"), (0.05, 1, "5%+")):
@@ -243,7 +285,7 @@ def _write(L, out_dir, league):
 def scan(db, league="NBA", snapshot_id=None, min_edge=0.03, now=None):
     """Novig team totals priced min_edge+ below the benchmark's fair price in one snapshot (default: the latest)."""
     if snapshot_id is None:
-        r = db.one("SELECT MAX(snapshot_id) FROM core.odds_snapshots WHERE league=?", (league,))
+        r = db.one("SELECT MAX(snapshot_id) FROM core.odds_snapshots WHERE league=? AND purpose<>'novig_card'", (league,))
         snapshot_id = r[0] if r else None
     if snapshot_id is None:
         return []
