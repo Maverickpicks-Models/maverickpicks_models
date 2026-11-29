@@ -1,1 +1,6 @@
-{"date":"2026-11-29","b2b":["Orlando Magic"],"stars_out":[],"crafted":{},"q_half":{}}
+{"date":"2026-11-29","b2b":["Orlando Magic"],"stars_out":[],"q_half":{},
+ "crafted":{"Atlanta Hawks|New York Knicks":{"home_margin":7.5,"total":222.0},
+  "Denver Nuggets|Toronto Raptors":{"home_margin":-3.8,"total":223.3},
+  "Orlando Magic|Detroit Pistons":{"home_margin":4.6,"total":216.5},
+  "New Orleans Pelicans|Portland Trail Blazers":{"home_margin":12.1,"total":232.0},
+  "LA Clippers|Golden State Warriors":{"home_margin":3.4,"total":223.2}}}

@@ -13,6 +13,15 @@
     "size": "0.5u"
    },
    {
+    "sec": "CRAFTED",
+    "code": "K1 fav",
+    "mk": "spread",
+    "side": "home",
+    "lab": "Pistons -3.5",
+    "odds": -108,
+    "size": "0.5u"
+   },
+   {
     "sec": "TEST",
     "code": "T5 top-10 vs bottom-10",
     "mk": "spread",
@@ -56,10 +65,11 @@
     "lab": "Pistons -3.5",
     "odds": -108,
     "codes": [
+     "K1",
      "T5"
     ],
     "units": "0.5u",
-    "sec": "TEST",
+    "sec": "CRAFTED",
     "why": ""
    },
    {
@@ -97,6 +107,15 @@
     "size": "0.75u"
    },
    {
+    "sec": "CRAFTED",
+    "code": "K1 fav",
+    "mk": "spread",
+    "side": "away",
+    "lab": "Nuggets -2.5",
+    "odds": 100,
+    "size": "0.5u"
+   },
+   {
     "sec": "TEST",
     "code": "T2 low turnovers",
     "mk": "total",
@@ -131,7 +150,8 @@
     "lab": "Nuggets -2.5",
     "odds": 100,
     "codes": [
-     "C2"
+     "C2",
+     "K1"
     ],
     "units": "0.75u",
     "sec": "CORE",
@@ -225,13 +245,13 @@
   "tier": "ATL #14 vs NYK #9",
   "recs": [
    {
-    "sec": "TEST",
-    "code": "P1 fade 3P-lucky Knicks (luck +2.3, gap +2.5)",
+    "sec": "CRAFTED",
+    "code": "K1 fav",
     "mk": "spread",
-    "side": "away",
-    "lab": "Hawks +5.5",
-    "odds": 100,
-    "size": "0.25u"
+    "side": "home",
+    "lab": "Knicks -5.5",
+    "odds": -104,
+    "size": "0.5u"
    },
    {
     "sec": "TEST",
@@ -255,15 +275,15 @@
   "plays": [
    {
     "mk": "spread",
-    "side": "away",
-    "lab": "Hawks +5.5",
-    "odds": 100,
+    "side": "home",
+    "lab": "Knicks -5.5",
+    "odds": -104,
     "codes": [
-     "P1"
+     "K1"
     ],
     "units": "0.5u",
-    "sec": "TEST",
-    "why": "P1 $10"
+    "sec": "CRAFTED",
+    "why": ""
    },
    {
     "mk": "total",
@@ -281,7 +301,8 @@
   ],
   "notes": [
    "C3 v5: ML favorite at 66% no-vig not played (65-75% leak, -6.7%)",
-   "T7 paper (11/23, 0-5 live): both TT Overs (104.5/112.5)"
+   "T7 paper (11/23, 0-5 live): both TT Overs (104.5/112.5)",
+   "X6 P1 fade 3P-lucky Knicks (luck +2.3, gap +2.5) (Hawks +5.5) passed: opposite CraftedNBA's pick"
   ],
   "skips": []
  },
