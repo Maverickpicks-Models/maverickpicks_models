@@ -172,15 +172,6 @@
   "tier": "LAL #6 vs MEM #4",
   "recs": [
    {
-    "sec": "CORE",
-    "code": "C2 road fav <=4.5",
-    "mk": "spread",
-    "side": "away",
-    "lab": "Lakers -4.5",
-    "odds": 100,
-    "size": "0.75u"
-   },
-   {
     "sec": "TEST",
     "code": "T2 high turnovers",
     "mk": "total",
@@ -188,30 +179,9 @@
     "lab": "Over 230.5",
     "odds": 100,
     "size": "0.25u"
-   },
-   {
-    "sec": "CORE",
-    "code": "C3 ML fav 60%+",
-    "mk": "ml",
-    "side": "away",
-    "lab": "Lakers ML",
-    "odds": -186,
-    "size": "risk 0.47u to win 0.25u"
    }
   ],
   "plays": [
-   {
-    "mk": "spread",
-    "side": "away",
-    "lab": "Lakers -4.5",
-    "odds": 100,
-    "codes": [
-     "C2"
-    ],
-    "units": "0.75u",
-    "sec": "CORE",
-    "why": ""
-   },
    {
     "mk": "total",
     "side": "over",
@@ -227,7 +197,9 @@
   ],
   "notes": [
    "X2 home dog Grizzlies +4.5 removed (C1 model 3-6 off)",
-   "one bet per team: Lakers ML [C3] dropped, same bet as Lakers -4.5"
+   "X2 home dog Grizzlies +4.5 removed (K2 dog we agree)",
+   "X6 C2 road fav <=4.5 (Lakers -4.5) passed: opposite CraftedNBA's pick",
+   "X6 C3 ML fav 60%+ (Lakers ML) passed: opposite CraftedNBA's pick"
   ],
   "skips": []
  }
