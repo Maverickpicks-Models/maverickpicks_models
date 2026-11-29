@@ -241,10 +241,10 @@ def report(db, league="NBA", since=None, until=None, out_dir=None):
     mn, mt, gaps = misses(snaps, info, meta)
     bet = [r for r in last_pregame(pre) if grade(r)]
     L += ["", "## 2. Graded at the bet book's price (last pregame snapshot per team total and side)", "",
-          f"{len(pre):,} comparable Novig quotes ({', '.join(f'{v:,} from {k}' for k, v in src_n.items()) or 'none'}); "
+          f"{len(pre):,} comparable {TARGET} quotes ({', '.join(f'{v:,} from {k}' for k, v in src_n.items()) or 'none'}); "
           f"{len(bet)} game-team-sides with a final score."
           + (f" {mn} of {mt} Novig card lines had no book at the same number (median gap {statistics.median(gaps):g} pts)." if mt and gaps else ""), "",
-          "| Novig edge vs fair | Bets | W-L | Avg edge | ROI | z |", "|---|---|---|---|---|---|"]
+          "| Edge vs fair (bet book) | Bets | W-L | Avg edge | ROI | z |", "|---|---|---|---|---|---|"]
     for lo, hi, lab in ((-1, -0.03, "below −3% (Novig dearer)"), (-0.03, 0, "−3% to 0"), (0, 0.02, "0 to 2%"),
                         (0.02, 0.03, "2 to 3%"), (0.03, 0.05, "3 to 5%"), (0.05, 1, "5%+")):
         L.append(f"| {lab} | " + _fmt(_stat([r for r in bet if lo <= r["edge"] < hi])) + " |")
@@ -258,7 +258,7 @@ def report(db, league="NBA", since=None, until=None, out_dir=None):
         L.append(f"| {lab} | " + _fmt(_stat([r for r in hot if f(r)])) + " |")
     months = sorted({r["date"][:7] for r in bet})
     if months:
-        L += ["", "| Month | All Novig team totals | 3%+ edge |", "|---|---|---|"]
+        L += ["", "| Month | All team totals at the bet book | 3%+ edge |", "|---|---|---|"]
         for m in months:
             a = _stat([r for r in bet if r["date"][:7] == m]); h = _stat([r for r in hot if r["date"][:7] == m])
             L.append(f"| {m} | " + (f"{a['w']}-{a['l']} {100 * a['roi']:+.1f}%" if a else "–") + " | "

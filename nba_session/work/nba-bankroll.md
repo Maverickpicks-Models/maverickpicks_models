@@ -74,6 +74,7 @@ Inputs come from the workbook: Ratings_2026_27 (season ORtg/DRtg/pace) minus Tea
 
 ## Team totals (checked 11/29, `mpm.tt_scan`)
 - Novig team totals (from the Tracking card) vs Pinnacle / book consensus at the same line, 126 graded quotes since the 6:02 PM pulls began: Novig was dearer than fair on 118 of 126 (median ≈ −2%); only 3 were 2%+ cheaper. Novig's two-sided team-total overround 105.2% vs Pinnacle 103.8%. All Novig team totals 63-63, −4.6%. No price-shopping edge; no team-total rule. Re-run the report monthly; team-total pulls cost ≈ 600 credits/month.
+- DraftKings / best US price (11/29, `--book best`): 228 graded team totals, the best of DK/FD/BetMGM/Caesars/ESPN/BetRivers was never 2%+ better than Pinnacle fair (11 at 0-2%, 217 below fair); all 114-114, −4.0%. No team-total betting at DraftKings either. DraftKings can still be used to shop prices on the main-market plays the rules already pick.
 - Season tracker, all 484 Novig team totals: Overs 229-255 (−9.9%), Unders 255-229 (−0.9%). T7 stays on paper.
 
 ## Odds API budget (20K credits/month)
