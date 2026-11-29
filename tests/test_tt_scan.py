@@ -66,3 +66,17 @@ def test_novig_from_tracking_card_vs_api_books(tmp_path):
     assert "from Tracking card" in text
     assert "| **3%+ (cumulative)** | 1 | 1-0 |" in text, text          # NYK Over 113.5 at 50% vs Pinnacle ~55%, 121 scored
     assert "1 of 2 Novig card lines had no book at the same number" in text or "had no book" not in text
+
+
+def test_other_book_and_best_price(tmp_path):
+    db = _db()
+    try:
+        tt_scan.TARGET = "draftkings"
+        text = tt_scan.report(db, "NBA", out_dir=str(tmp_path))
+        assert text.startswith("# Team totals: draftkings")
+        assert "| −3% to 0 | 2 | 1-1 |" in text, text          # DK -110 both ways vs ~50% fair: about -2.4% each side
+        tt_scan.TARGET = "best"
+        text = tt_scan.report(db, "NBA", out_dir=str(tmp_path))
+        assert "0 comparable" in text, text                    # best price is judged against Pinnacle only (absent here)
+    finally:
+        tt_scan.TARGET = "novig"

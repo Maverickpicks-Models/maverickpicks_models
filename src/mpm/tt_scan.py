@@ -34,6 +34,8 @@ import sys
 
 SHARP = "pinnacle"
 EXCHANGE = "novig"
+TARGET = "novig"          # the book we would bet; --book draftkings / fanduel / ... / best (best US price per side)
+US = ("draftkings", "fanduel", "betmgm", "williamhill_us", "espnbet", "betrivers", "fanatics", "hardrockbet")
 
 
 def _imp(a: int) -> float:
@@ -91,7 +93,7 @@ def fair(books: dict):
         return a / (a + b)
     if SHARP in books and None not in books[SHARP]:
         return nv(*books[SHARP]), "pinnacle", 1
-    others = [nv(*v) for b, v in books.items() if b not in (EXCHANGE, SHARP) and None not in v]
+    others = [nv(*v) for b, v in books.items() if b not in (EXCHANGE, SHARP, TARGET) and None not in v and TARGET != 'best']
     if len(others) >= 2:
         return statistics.median(others), "consensus", len(others)
     return None, None, 0
@@ -117,7 +119,7 @@ def edges(snaps, info, meta, pregame_only=True):
             gdate, start, aw, hm, asc, hsc = info[gid]
             if pregame_only and start and pulled and pulled >= start and purpose != "novig_card":
                 continue
-            nvg = books.get(EXCHANGE)
+            nvg = _target_prices(books)
             if not nvg:
                 continue
             f, src, nb = fair(books)
@@ -139,12 +141,27 @@ def edges(snaps, info, meta, pregame_only=True):
     return out
 
 
+def _target_prices(books):
+    """[over, under] American prices of the book we would bet; 'best' = the best US price for each side."""
+    if TARGET != "best":
+        return books.get(TARGET)
+    best = [None, None]
+    for b in US:
+        v = books.get(b)
+        if not v:
+            continue
+        for i in (0, 1):
+            if v[i] is not None and (best[i] is None or _imp(v[i]) < _imp(best[i])):
+                best[i] = v[i]
+    return best if any(x is not None for x in best) else None
+
+
 def misses(snaps, info, meta):
     """Novig card quotes with no benchmark at the same line, and the nearest line the books had."""
     have = collections.defaultdict(set)
     for sid, lines in snaps.items():
         for (gid, team, point), books in lines.items():
-            if any(b != EXCHANGE for b in books):
+            if any(b not in (EXCHANGE, TARGET) for b in books):
                 have[(gid, team)].add(point)
     n = tot = 0; gaps = []
     for sid, lines in snaps.items():
@@ -197,7 +214,7 @@ def last_pregame(rows):
 def report(db, league="NBA", since=None, until=None, out_dir=None):
     raw = _rows(db, league, since, until)
     snaps, info, meta = build(raw)
-    L = [f"# Team totals: Novig vs the other books ({league}" + (f", from {since}" if since else "") + ")", ""]
+    L = [f"# Team totals: {TARGET} vs the other books ({league}" + (f", from {since}" if since else "") + ")", ""]
     if not raw:
         L.append("No team_totals rows in core.odds for this league / period.")
         return _write(L, out_dir, league)
@@ -223,7 +240,7 @@ def report(db, league="NBA", since=None, until=None, out_dir=None):
     src_n = collections.Counter("Tracking card (6 PM-ish)" if r["purpose"] == "novig_card" else "API pull" for r in pre)
     mn, mt, gaps = misses(snaps, info, meta)
     bet = [r for r in last_pregame(pre) if grade(r)]
-    L += ["", "## 2. Graded at Novig's price (last pregame snapshot per team total and side)", "",
+    L += ["", "## 2. Graded at the bet book's price (last pregame snapshot per team total and side)", "",
           f"{len(pre):,} comparable Novig quotes ({', '.join(f'{v:,} from {k}' for k, v in src_n.items()) or 'none'}); "
           f"{len(bet)} game-team-sides with a final score."
           + (f" {mn} of {mt} Novig card lines had no book at the same number (median gap {statistics.median(gaps):g} pts)." if mt and gaps else ""), "",
@@ -276,7 +293,7 @@ def _write(L, out_dir, league):
     text = "\n".join(L)
     if out_dir:
         os.makedirs(out_dir, exist_ok=True)
-        fp = os.path.join(out_dir, f"tt_scan_{league}_{dt.date.today():%Y%m%d}.md")
+        fp = os.path.join(out_dir, f"tt_scan_{league}_{TARGET}_{dt.date.today():%Y%m%d}.md")
         open(fp, "w", encoding="utf-8").write(text)
         print(f"report written to {fp}")
     return text
@@ -308,8 +325,11 @@ def main(argv=None):
     ap.add_argument("--league", default="NBA")
     ap.add_argument("--since"); ap.add_argument("--until")
     ap.add_argument("--min-edge", type=float, default=0.03)
+    ap.add_argument("--book", default="novig", help="book to bet: novig (from the Tracking card), draftkings, fanduel, ..., or best")
     ap.add_argument("--out", default=r"C:\MaverickPicks\reports")
     a = ap.parse_args(argv)
+    global TARGET
+    TARGET = a.book
     from .db import session
     with session() as db:
         if a.cmd == "report":
