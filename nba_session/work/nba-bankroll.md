@@ -72,6 +72,10 @@ Inputs come from the workbook: Ratings_2026_27 (season ORtg/DRtg/pace) minus Tea
 - **Close:** shrunk ROI < 0 after 60 bets, or two demotions.
 - The season replay (`work/replay_season.py`) is re-run weekly to grade every rule on every game, not only the ones bet.
 
+## Team totals (checked 11/29, `mpm.tt_scan`)
+- Novig team totals (from the Tracking card) vs Pinnacle / book consensus at the same line, 126 graded quotes since the 6:02 PM pulls began: Novig was dearer than fair on 118 of 126 (median ≈ −2%); only 3 were 2%+ cheaper. Novig's two-sided team-total overround 105.2% vs Pinnacle 103.8%. All Novig team totals 63-63, −4.6%. No price-shopping edge; no team-total rule. Re-run the report monthly; team-total pulls cost ≈ 600 credits/month.
+- Season tracker, all 484 Novig team totals: Overs 229-255 (−9.9%), Unders 255-229 (−0.9%). T7 stays on paper.
+
 ## Odds API budget (20K credits/month)
 Live jobs ≈ 10,000/month. 2024-25 December-January window (~1,800) next.
 
