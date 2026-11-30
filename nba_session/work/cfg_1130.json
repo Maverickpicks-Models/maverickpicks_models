@@ -1,0 +1,47 @@
+{
+ "date": "2026-11-30",
+ "b2b": [
+  "Denver Nuggets",
+  "Detroit Pistons",
+  "Los Angeles Lakers",
+  "New Orleans Pelicans",
+  "Boston Celtics",
+  "San Antonio Spurs",
+  "Sacramento Kings"
+ ],
+ "stars_out": [],
+ "depleted": [],
+ "q_half": {
+  "Denver Nuggets": "Murray, Braun, Gordon Q"
+ },
+ "crafted": {
+  "Washington Wizards|Charlotte Hornets": {
+   "home_margin": 3.9,
+   "total": 216.5
+  },
+  "Denver Nuggets|Detroit Pistons": {
+   "home_margin": 2.7,
+   "total": 221.6
+  },
+  "Oklahoma City Thunder|Brooklyn Nets": {
+   "home_margin": -9.1,
+   "total": 227.5
+  },
+  "Los Angeles Lakers|Houston Rockets": {
+   "home_margin": 5.5,
+   "total": 224.4
+  },
+  "Boston Celtics|Dallas Mavericks": {
+   "home_margin": -4.3,
+   "total": 218.6
+  },
+  "San Antonio Spurs|Milwaukee Bucks": {
+   "home_margin": -7.4,
+   "total": 226.9
+  },
+  "New Orleans Pelicans|Sacramento Kings": {
+   "home_margin": 1.9,
+   "total": 231.2
+  }
+ }
+}
