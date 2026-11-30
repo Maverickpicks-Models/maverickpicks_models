@@ -15,8 +15,9 @@ Continues `nba-daily-log.md` (10/31-11/17). From 11/18 every bet is sized in dol
 | 11/25 | 17 (paper) | 11-6 | $119.50 (paper) | +$11.28 (+0.55u), not bet | $1,028.97 (unchanged) | rebuilt 11/27 with CraftedNBA picks and the 7 PM report |
 | 11/27 | 21 | 10-11 | $119 | +$2.44 (+0.12u) | $1,031.41 (Novig balance matches, user 11/28) | v5.3 re-run +$37.52 (in-sample) |
 | 11/28 | 5 | 3-2 | $60 | −$1.13 (−0.06u) | $1,030.28 | first v5.3 night; 3 late games only |
+| 11/29 | 14 | 4-10 | $175 | −$59.94 (−3.00u) | $970.34 | X6 passed two winners (Lakers −4.5, Hawks +5.5); K1 sides 0-3 |
 
-Week of 11/18 (5 nights): 22-27 on graded bets, −$82.80 on $1,000 (−8.3%). User's Novig balance 11/23: $989 (rebased). Week of 11/23: 16-15 real, +$42.41 (11/23 +$39.97, 11/27 +$2.44); plus 11/25 paper 11-6, +$11.28. Season tracker 103-85, +5.00u after 11/28 (includes the 11/25 paper rows).
+Week of 11/18 (5 nights): 22-27 on graded bets, −$82.80 on $1,000 (−8.3%). User's Novig balance 11/23: $989 (rebased). Week of 11/23: 16-15 real, +$42.41 (11/23 +$39.97, 11/27 +$2.44); plus 11/25 paper 11-6, +$11.28. Season tracker 107-95, +2.00u after 11/29 (includes the 11/25 paper rows).
 
 ## 2026-11-18 (Wed) · 12 games · first bankroll card
 Inputs: 5:30 PM report (re-checked at 6:30 and 8:15), Novig 6:28-6:33 PM, CraftedNBA 6:12 PM. B2B: DET, TOR, UTA, LAL. The rulebook flagged $235 of plays; cut to $118 (weakest rules dropped, $30 game cap, then scaled).
@@ -271,3 +272,47 @@ Night 3-2, −$1.13 on $60 (Tracking rows 340-344). Tracked bankroll $1,030.28. 
 - **Live records since 11/18:** C4 7-3, P3 8-4, T2 14-12, K1 8-8, T9 2-0.
 - **Paper idea (not a rule):** Unders in games with a 13+ point spread where the favorite is at full strength and the dog is missing 2+ starters. Blowouts can push the score past a total set for a normal game. One game, no evidence yet; check it in the next replay.
 - No rule changes.
+
+## 2026-11-29 (Sun) · 8 of 10 games carded, two cards · Rulebook v5.3
+Inputs:
+- **Afternoon card** (3:30 / 4:00): official 1:30 and 3:15 PM reports, Novig about 1:30 PM, CraftedNBA 1:32 PM.
+- **Evening card** (6:00 / 8:30): official 5:15 and 6:30 PM reports, Novig about 5:25 PM, CraftedNBA frozen 5:22 PM.
+- **Back-to-back:** ORL.
+- **Model:** still on 11/23 ratings.
+- **Not carded:** PHX@UTA (5:00) and MIN@SAC (9:00); no Novig screenshots.
+- **Fills:** assumed placed as carded at screenshot prices; the user did not send fills.
+
+Scores: MIA 124-119 CLE (243), BOS 105-126 SAS (231), LAL 103-95 MEM (198), ORL 108-101 DET (209), DEN 105-118 TOR (223), ATL 132-108 NYK (240), NOP 109-112 POR (221), LAC 103-105 GSW (208).
+
+| Bet | Rules | Stake | Price | Result | P/L |
+|---|---|---|---|---|---|
+| Heat −1.5 | C2 | $15 | 48% (+108) | W (won by 5) | +$16.25 |
+| MIA/CLE Under 240.5 | T2+T8 | $5 | 51% (−104) | L (243) | −$5.00 |
+| Spurs −4.5 | C1+P1 | $15 | 49% (+104) | W (by 21) | +$15.61 |
+| BOS/SAS Under 215.5 | T2+P3 | $15 | 51% (−104) | L (231) | −$15.00 |
+| LAL/MEM Over 230.5 | T2 | $10 | 50% (+100) | L (198) | −$10.00 |
+| ORL/DET Under 205.5 | C4+P3 | $20 | 51% (−104) | L (209) | −$20.00 |
+| Pistons −3.5 | T5+K1 | $10 | 52% (−108) | L (lost outright) | −$10.00 |
+| DEN/TOR Under 224.5 | T2+P3 | $17 | 50% (+100) | W (223) | +$17.00 |
+| Nuggets −2.5 | C2+K1 | $13 | 50% (+100) | L (lost by 13) | −$13.00 |
+| Knicks −5.5 | K1 | $10 | 51% (−104) | L (lost by 24) | −$10.00 |
+| ATL/NYK Under 218.5 | T2+T3 | $10 | 51% (−104) | L (240) | −$10.00 |
+| Blazers −12.5 | T5 | $10 | 50% (+100) | L (won by 3) | −$10.00 |
+| NOP/POR Under 228.5 | T2 | $10 | 52% (−108) | W (221) | +$9.23 |
+| Warriors −2.5 | C1 | $15 | 53% (−113) | L (won by 2) | −$15.00 |
+
+Night 4-10, −$59.94 on $175 (Tracking rows 345-358): afternoon 2-3, −$3.14; evening 2-7, −$56.77. Tracked bankroll $970.34. Season tracker 107-95, +2.00u.
+- **Good:** core spreads Heat −1.5 (C2) and Spurs −4.5 (C1+P1, by 21); DEN/TOR (223) and NOP/POR (221) Unders.
+- **Bad: the CraftedNBA layer.**
+  - **K1 sides went 0-3:** Pistons lost outright to Banchero-less Orlando on a B2B; Nuggets lost by 13; Knicks lost by 24.
+  - **X6 removed two winners:** Lakers −4.5 (won by 8, ≈ +$15) and Hawks +5.5 (won by 24, ≈ +$10).
+  - Without CraftedNBA the evening card would have been ≈ 4-5 instead of 2-7.
+- **Ugly:** the ORL/DET C4 Under lost 209 vs 205.5, the second straight $20 C4 Under in a game with stars out (PHI/HOU 11/28). In both, our model's total was inflated by players it can't see as missing, and the market's low line already priced the absences in.
+- **Real bets since 11/18** (excludes the 11/25 paper night):
+  - Winning: C4 6-3 (+33%), P3 8-5 (+24%), P1 6-2 (+48%), C2 6-5.
+  - Losing: K1 5-11 (−38%), T2 13-14 (−5%), C1 7-8 (−8%).
+  - By market: Unders 20-14 (+$16); spreads 18-25 (−$25); MLs 5-8 (−$50).
+- **CEO proposal (v5.4, awaiting user approval):**
+  - K1 to paper (5-11 live).
+  - X6 to note only (≈ 5 removed winners vs 5 removed losers since 11/20: no value).
+  - C4 Unders when either team is missing 2+ 30 mpg players drop to test size ($10); the gap there is injuries the model can't see, not a signal.
