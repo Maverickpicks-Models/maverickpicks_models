@@ -13,15 +13,6 @@
     "size": "0.5u"
    },
    {
-    "sec": "CRAFTED",
-    "code": "K1 fav",
-    "mk": "spread",
-    "side": "home",
-    "lab": "Pistons -3.5",
-    "odds": -108,
-    "size": "0.5u"
-   },
-   {
     "sec": "TEST",
     "code": "T5 top-10 vs bottom-10",
     "mk": "spread",
@@ -65,11 +56,10 @@
     "lab": "Pistons -3.5",
     "odds": -108,
     "codes": [
-     "K1",
      "T5"
     ],
     "units": "0.5u",
-    "sec": "CRAFTED",
+    "sec": "TEST",
     "why": ""
    },
    {
@@ -81,14 +71,15 @@
      "C4",
      "P3"
     ],
-    "units": "1.5u",
+    "units": "0.5u",
     "sec": "CORE",
-    "why": "stacked totals: no extra size; plus $10 for P3"
+    "why": "stacked totals: no extra size; plus $10 for P3; v5.4: C4 Under with a depleted team -> $10"
    }
   ],
   "notes": [
    "T4 (paper since 11/17): rested home vs road B2B -> would be home spread",
-   "v5.3 paper: T11 on Pistons -3.5",
+   "paper (v5.4): K1 Pistons -3.5",
+   "paper: T11 on Pistons -3.5",
    "one bet per team: Pistons ML [C3] dropped, same bet as Pistons -3.5"
   ],
   "skips": []
@@ -105,15 +96,6 @@
     "lab": "Nuggets -2.5",
     "odds": 100,
     "size": "0.75u"
-   },
-   {
-    "sec": "CRAFTED",
-    "code": "K1 fav",
-    "mk": "spread",
-    "side": "away",
-    "lab": "Nuggets -2.5",
-    "odds": 100,
-    "size": "0.5u"
    },
    {
     "sec": "TEST",
@@ -150,8 +132,7 @@
     "lab": "Nuggets -2.5",
     "odds": 100,
     "codes": [
-     "C2",
-     "K1"
+     "C2"
     ],
     "units": "0.75u",
     "sec": "CORE",
@@ -173,7 +154,8 @@
   ],
   "notes": [
    "X2 home dog Raptors +2.5 removed (C1 model 3-6 off)",
-   "v5.3 paper: T10 on Nuggets ML (no other rule: not played)"
+   "paper (v5.4): K1 Nuggets -2.5",
+   "paper: T10 on Nuggets ML (no other rule: not played)"
   ],
   "skips": []
  },
@@ -245,13 +227,13 @@
   "tier": "ATL #14 vs NYK #9",
   "recs": [
    {
-    "sec": "CRAFTED",
-    "code": "K1 fav",
+    "sec": "TEST",
+    "code": "P1 fade 3P-lucky Knicks (luck +2.3, gap +2.5)",
     "mk": "spread",
-    "side": "home",
-    "lab": "Knicks -5.5",
-    "odds": -104,
-    "size": "0.5u"
+    "side": "away",
+    "lab": "Hawks +5.5",
+    "odds": 100,
+    "size": "0.25u"
    },
    {
     "sec": "TEST",
@@ -275,15 +257,15 @@
   "plays": [
    {
     "mk": "spread",
-    "side": "home",
-    "lab": "Knicks -5.5",
-    "odds": -104,
+    "side": "away",
+    "lab": "Hawks +5.5",
+    "odds": 100,
     "codes": [
-     "K1"
+     "P1"
     ],
     "units": "0.5u",
-    "sec": "CRAFTED",
-    "why": ""
+    "sec": "TEST",
+    "why": "P1 $10"
    },
    {
     "mk": "total",
@@ -302,7 +284,8 @@
   "notes": [
    "C3 v5: ML favorite at 66% no-vig not played (65-75% leak, -6.7%)",
    "T7 paper (11/23, 0-5 live): both TT Overs (104.5/112.5)",
-   "X6 P1 fade 3P-lucky Knicks (luck +2.3, gap +2.5) (Hawks +5.5) passed: opposite CraftedNBA's pick"
+   "X6 (note only since v5.4) P1 fade 3P-lucky Knicks (luck +2.3, gap +2.5) (Hawks +5.5) is opposite CraftedNBA's pick",
+   "paper (v5.4): K1 Knicks -5.5"
   ],
   "skips": []
  },
@@ -363,8 +346,8 @@
   ],
   "notes": [
    "conflict on total: T1 juiced Over->Under 215.5, T2 high turnovers->Over 215.5 -> pass",
-   "v5.3 paper: T11 on Warriors -2.5",
-   "v5.3 paper: T10 on Warriors ML",
+   "paper: T11 on Warriors -2.5",
+   "paper: T10 on Warriors ML",
    "one bet per team: Warriors ML [P2] dropped, same bet as Warriors -2.5"
   ],
   "skips": []

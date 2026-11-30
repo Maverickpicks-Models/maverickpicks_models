@@ -1,4 +1,4 @@
-"""Rules engine (Rulebook v5.3 from 11/28: T11, T10 and T6 paper; one bet per team per game (no ML on a team we back on the spread); C4 $20; P1/P3 $10. v5.2 11/23: T7 paper. v5.1 + P1/P2/P3 from 11/20). usage: python3 work/rules.py RUN.json CONFIG.json  -> prints sections, writes RUN_recs.json
+"""Rules engine (Rulebook v5.4 from 11/30: K1 paper, X6 note only, C4 Under $10 when a team in cfg "depleted" misses 2+ 30 mpg players. v5.3 from 11/28: T11, T10 and T6 paper; one bet per team per game (no ML on a team we back on the spread); C4 $20; P1/P3 $10. v5.2 11/23: T7 paper. v5.1 + P1/P2/P3 from 11/20). usage: python3 work/rules.py RUN.json CONFIG.json  -> prints sections, writes RUN_recs.json
 CONFIG: {"date":"2026-11-12","crafted":{"AW|HM":{"home_margin":x,"total":y,"picks":["spread","under",...]}}, "stars_out":["Team",...], "b2b":["Team",...]}"""
 import json,sys,runpy,io,contextlib,datetime as dt,numpy as np
 RUN,CFG=sys.argv[1],sys.argv[2]
@@ -161,7 +161,9 @@ for g in D:
     cside={r['side'] for r in R if r['code'].startswith('K2 dog we disagree') or r['code'].startswith('K1') or r['code'].startswith('K2 dog we agree')}
     if len(cside)==1:
         cs=next(iter(cside)); bad=[r for r in keep if r['mk'] in ('spread','ml') and r['side']!=cs and r['sec'] in ('CORE','TEST')]
-        for r in bad: notes.append(f"X6 {r['code']} ({r['lab']}) passed: opposite CraftedNBA's pick"); keep.remove(r)
+        for r in bad: notes.append(f"X6 (note only since v5.4) {r['code']} ({r['lab']}) is opposite CraftedNBA's pick")   # v5.4 11/30: X6 no longer passes (removed winners = removed losers)
+    k1=[r for r in keep if r['code'].startswith('K1')]          # v5.4: K1 to paper before conflicts, so it can't cancel a live rule
+    for r in k1: keep.remove(r); notes.append(f"paper (v5.4): K1 {r['lab']}")
     if abs(gap)>=6: notes.append(f'X1 model {gap:+.1f} off the spread: no model spread play')
     # conflicts: same market opposite sides -> pass all on that market (except SKIP rows)
     final=[]
@@ -187,7 +189,7 @@ for g in D:
         if sp_sides and r['side'] not in sp_sides:
             final.remove(r); notes.append(f"X8 {r['lab']} passed: a spread rule backs the other team (ML 16-8, -10% ROI in that spot)")
     # PRICING v4 (11/16): units from shrunk backtest ROI (ROI x n/(n+40)); see Rules tab
-    PAPER53={'T11','T10','T6'}   # T10 = the ML twin of T11 (live 5-7, -25%; 3-7 since 11/18)
+    PAPER53={'T11','T10','T6','K1'}   # T10 = the ML twin of T11 (live 5-7, -25%; 3-7 since 11/18); v5.4 11/30: K1 5-11 live
     UN={'C1':0.75,'C2':0.75,'C4':1.0,'K1':0.5,'K2':0.25,'K3':0.25,'T1':0.5,'T2h':0.5,'T2l':0.5,'T3':0.5,'T4':0.25,'T5':0.5,'T6':0.25,'T7':0.25,'T8':0.25,'T9':0.5,'T10':0.5,'T11':0.5,'T12':0.25}
     CAP={'CORE':1.0,'CRAFTED':0.75,'TEST':0.5}; TIERS=[0.25,0.5,0.75,1.0]
     def rc(r):
@@ -200,7 +202,7 @@ for g in D:
         gone=[r for r in rows if rc(r) in PAPER53]
         if gone:
             rows=[r for r in rows if rc(r) not in PAPER53]
-            notes.append(f"v5.3 paper: {'+'.join(rc(r) for r in gone)} on {gone[0]['lab']}" + ('' if rows else ' (no other rule: not played)'))
+            notes.append(f"paper: {'+'.join(rc(r) for r in gone)} on {gone[0]['lab']}" + ('' if rows else ' (no other rule: not played)'))
             if not rows: continue
         codes=[rc(r) for r in rows]; secs={r['sec'] for r in rows}
         why=[]
@@ -224,6 +226,9 @@ for g in D:
         if pc:
             add=0.5 if pc[0] in ('P1','P3') else 0.25      # v5.3: P1/P3 $10, P2 $5
             u+=add; why.append((f'{pc[0]} ${int(add*20)}' if not base else f'plus ${int(add*20)} for {pc[0]}'))
+        # v5.4 (11/30): C4 Under in a game where a team misses 2+ 30 mpg players -> test size (the gap is injuries the model can't see)
+        if mk=='total' and side=='under' and 'C4' in codes and (aw in C.get('depleted',[]) or hm in C.get('depleted',[])) and u>0.5:
+            u=0.5; why.append('v5.4: C4 Under with a depleted team -> $10')
         plays.append(dict(mk=mk,side=side,lab=rows[0]['lab'],odds=rows[0]['odds'],codes=codes,units=f'{u:g}u',sec=('CORE' if 'CORE' in secs else 'CRAFTED' if 'CRAFTED' in secs else 'TEST'),why='; '.join(why)))
     # 11/23: spread under 2 -> no ML on the same team; v5.3 (11/28): any spread (home favs spread+ML went 0-8 on 11/27)
     if True:

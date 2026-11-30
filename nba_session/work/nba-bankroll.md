@@ -2,7 +2,15 @@
 
 User mandate 11/18: run the NBA betting as a business with a $1,000 starting bankroll, size every bet in dollars to maximize long-run profit, rebase on the balance the user sends each Monday, keep searching for new rules and close rules that stop earning.
 
-## Current: Rulebook v5.3 (from 11/28) = v5.2 + the 11/28 changes
+## Current: Rulebook v5.4 (from 11/30) = v5.3 + the 11/30 changes
+User, 11/30: "yes put v5.4 in place. Balance is $970."
+
+**v5.4 changes (11/30), from real bets since 11/18:**
+1. **K1 (CraftedNBA favorites) → paper.** Live 5-11, −38%; 0-3 on 11/29 (Pistons, Nuggets, Knicks). The engine drops K1 before the conflict check, so it can no longer cancel a live rule on the other side.
+2. **X6 → note only.** Passing a bet because CraftedNBA is on the other side removed about as many winners as losers since 11/20 (Suns 11/20, 76ers and Blazers 11/27, Lakers and Hawks 11/29 would have won; Pacers and 76ers 11/28 plus the 11/25 paper Spurs and Hornets would have lost). The card still shows the disagreement. K2, K3 and K4 (skip their Overs) unchanged.
+3. **C4 Under at $10, not $20, when either team is missing two or more 30+ mpg players** (card config `depleted`). The model can't see those absences, so its high total isn't a signal; both $20 C4 Unders in that spot lost (PHI/HOU 11/28, ORL/DET 11/29). C4 otherwise stays at $20.
+
+## Rulebook v5.3 (11/28), still in force
 User, 11/28: "Analyze the results and make changes to rules if necessary." The live card is the engine `nba_session/work/rules.py`.
 
 **v5.3 changes (11/28), from the live Tracking record since 11/18 and the season replay:**
@@ -23,7 +31,7 @@ User, 11/28: "Analyze the results and make changes to rules if necessary." The l
 Rulebook v6.1 is **parked**, not live. Evidence: `claude/nba-backtest-2025-26.md`, `claude/nba-season-quarters.md`, `claude/nba-season-months.md`, `claude/nba-season-replay.md`.
 
 ## Sizing policy
-- **1 unit = 2% of the current bankroll: $20 at $989 (rebased 11/23); $19 from Monday 11/30 at the tracked $970.34 (2% = $19.41), pending the user's balance.** Recalculated every Monday from the balance the user reports, rounded to the dollar.
+- **1 unit = 2% of the current bankroll: $19 at $970 (rebased 11/30, user-confirmed Novig balance; was $20 at $989 from 11/23).** Caps: $19 a bet, $29 a game, $116 a night (1u / 1.5u / 6u). Recalculated every Monday from the balance the user reports, rounded to the dollar.
 - **Caps:** single bet $20 (1u); same game $30; night $120. If the card is bigger, cut big-favorite MLs (75%+) first, then scale the rest down in proportion.
 - **Rule caps:** core 1u, CraftedNBA 0.75u, test 0.5u (P1/P2/P3 add on top, below).
 - **Max price:** spreads/ML current Novig % + 1.5; totals current + 1.0.
@@ -48,7 +56,7 @@ Rulebook v6.1 is **parked**, not live. Evidence: `claude/nba-backtest-2025-26.md
 | | **P1 fade the 3P-lucky team** (spread) | flat | **$10** |
 | | P2 ML on the clearly better team | flat risk | $5 |
 | | **P3 Under when both teams play slow** | flat | **$10** |
-- **Paper:** T4, T7 (11/23), **T6, T10, T11 (11/28)**, C1 on 10+ point favorites.
+- **Paper:** T4, T7 (11/23), T6, T10, T11 (11/28), **K1 (11/30)**, C1 on 10+ point favorites. X6 is a note only (11/30).
 - Stacking (v4): core spread + T5/T9 → 1u; stacked totals get no bonus; T8 with T2/T3 Unders → 0.25u; an X1/X5 flag drops one tier.
 - **Avoid rules:** X1 model 6+ off the spread, X2 home dogs 0.5-4.5, X3 dogs +200 or longer, X5 core Under when the model is 3+ below the line (one tier down for tests), X6 opposite CraftedNBA's side, X7 ML favs over 87%, X8 C3 ML when a spread rule backs the other team, **one bet per team per game (v5.3)**. Two-sided markets pass.
 
@@ -86,4 +94,4 @@ Live jobs ≈ 10,000/month. 2024-25 December-January window (~1,800) next.
 | 11/18 | $1,000 | $20 | 49 | ≈ $475 | −$82.80 tracked | **$989 reported 11/23** | Tracked $917.20 vs Novig balance $989 (+$71.80 unreconciled). Rebased on $989. |
 | 11/23 | $989 | $20 | 31 | $237 | +$42.41 | **$1,031.41 (user confirmed 11/28: Novig balance matches tracked)** | 11/23 +$39.97 (v5.2); 11/24 no bets (user confirmed); 11/25 paper only (11-6, +$11.28, not in bankroll); 11/27 all 21 played, +$2.44. v5.3 from 11/28. |
 | 11/28-29 | $1,031.41 | $20 | 19 | $235 | −$61.07 | $970.34 tracked | 11/28 −$1.13; 11/29 −$59.94 (4-10). |
-| 11/30 | $970.34 tracked | $19 pending balance | | | | | 2% of $970 = $19.41 → $19 until the user confirms the Novig balance. |
+| 11/30 | **$970 reported** | $19 | | | | | Novig balance $970 matches the tracked $970.34. v5.4 from 11/30. |

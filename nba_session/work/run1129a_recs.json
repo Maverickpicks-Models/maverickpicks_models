@@ -162,7 +162,7 @@
   ],
   "notes": [
    "T7 paper (11/23, 0-5 live): both TT Overs (103.5/107.5)",
-   "v5.3 paper: T11 on Spurs -4.5",
+   "paper: T11 on Spurs -4.5",
    "one bet per team: Spurs ML [C3+P2] dropped, same bet as Spurs -4.5"
   ],
   "skips": []
@@ -172,6 +172,15 @@
   "tier": "LAL #6 vs MEM #4",
   "recs": [
    {
+    "sec": "CORE",
+    "code": "C2 road fav <=4.5",
+    "mk": "spread",
+    "side": "away",
+    "lab": "Lakers -4.5",
+    "odds": 100,
+    "size": "0.75u"
+   },
+   {
     "sec": "TEST",
     "code": "T2 high turnovers",
     "mk": "total",
@@ -179,9 +188,30 @@
     "lab": "Over 230.5",
     "odds": 100,
     "size": "0.25u"
+   },
+   {
+    "sec": "CORE",
+    "code": "C3 ML fav 60%+",
+    "mk": "ml",
+    "side": "away",
+    "lab": "Lakers ML",
+    "odds": -186,
+    "size": "risk 0.47u to win 0.25u"
    }
   ],
   "plays": [
+   {
+    "mk": "spread",
+    "side": "away",
+    "lab": "Lakers -4.5",
+    "odds": 100,
+    "codes": [
+     "C2"
+    ],
+    "units": "0.75u",
+    "sec": "CORE",
+    "why": ""
+   },
    {
     "mk": "total",
     "side": "over",
@@ -198,8 +228,9 @@
   "notes": [
    "X2 home dog Grizzlies +4.5 removed (C1 model 3-6 off)",
    "X2 home dog Grizzlies +4.5 removed (K2 dog we agree)",
-   "X6 C2 road fav <=4.5 (Lakers -4.5) passed: opposite CraftedNBA's pick",
-   "X6 C3 ML fav 60%+ (Lakers ML) passed: opposite CraftedNBA's pick"
+   "X6 (note only since v5.4) C2 road fav <=4.5 (Lakers -4.5) is opposite CraftedNBA's pick",
+   "X6 (note only since v5.4) C3 ML fav 60%+ (Lakers ML) is opposite CraftedNBA's pick",
+   "one bet per team: Lakers ML [C3] dropped, same bet as Lakers -4.5"
   ],
   "skips": []
  }
