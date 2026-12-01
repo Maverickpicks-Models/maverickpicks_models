@@ -202,6 +202,7 @@ def load_tracking(db: DB, ws, verbose: bool = True) -> dict:
                     "pulled_at_utc": f"{gdate.isoformat()} 22:00:00", "endpoint": "Tracking sheet"}, "snapshot_id")
             odds_rows += _odds_rows(snaps[gdate], gid, away, home, f)
         market, side, odds, units = f["market"], f["side"], _int(f["odds"]), _num(f["units"])
+        # core.bets: market varchar(20), side varchar(10). Owner parlays carry a description in Side; it is clipped.
         if not (market and side and odds is not None and units is not None):
             continue
         grade = f["grade"] if f["grade"] in ("W", "L", "P") else None
@@ -212,7 +213,7 @@ def load_tracking(db: DB, ws, verbose: bool = True) -> dict:
         codes = rule_codes(f["rule"])
         db.x("INSERT INTO core.bets (league, game_id, book, market, side, point, price_american, units, rule_codes, "
              "close_price, result, profit_units, source_row) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
-             (LEAGUE, gid, "novig", str(market).strip(), str(side).strip(), bet_point(market, f), odds, float(units),
+             (LEAGUE, gid, "novig", str(market).strip()[:20], str(side).strip()[:10], bet_point(market, f), odds, float(units),
               codes, close, grade, profit, i))
         stats["bets"] += 1
         stats["staked_bets" if units > 0 else "zero_unit_bets"] += 1
