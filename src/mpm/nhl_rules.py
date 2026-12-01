@@ -11,17 +11,20 @@ from dataclasses import dataclass, field
 
 from .nhl_model import Model, american, cross_prop_gap, ev, no_vig, payout
 
-RULEBOOK = "nhl-2026-11-25"
+RULEBOOK = "nhl-2026-12-01"
 CORE_RULES = {"A", "B", "D", "E", "X", "HU"}
 
 # ---- bankroll plan (Nov 18, 2026; re-sized Nov 23 at $972: UU and BB cut to $5): $1,000, quarter-Kelly on shrunk rule edges. Tracker units = $10.
 BANKROLL = 1000
-STAKE = {"E": 20, "XM": 20, "GU": 15, "HU": 15, "X-under": 15, "UU": 5, "BB": 5, "OD": 10, "D": 10,
+# Dec 1 review (live since Nov 18): E 6-10 (-46% ROI; 0-4 at -125 or shorter) -> track only;
+# D 3-7 and OD 10-14 -> $5; GU 13-13 (flat) -> $7.50. Overs 24-33 (-$97), unders 41-29 (+$56).
+STAKE = {"XM": 20, "HU": 15, "X-under": 15, "GU": 7.5, "UU": 5, "BB": 5, "OD": 5, "D": 5,
          "B": 5, "A": 5, "RF": 5, "XMB": 5}
 # XMB = XM measured against the books' team totals (Novig team totals are not in the odds feed). XM was found on
 # Novig's thin team totals, so the book-priced version is tracked separately at a small stake until it proves itself.
-TRACK_ONLY = {"X-over", "C", "H", "F", "LR", "G2", "G1", "G3", "XU", "T"}
+TRACK_ONLY = {"E", "X-over", "C", "H", "F", "LR", "G2", "G1", "G3", "XU", "T"}
 MAX_BET, GAME_CAP, NIGHT_CAP = 30, 40, 120
+SIDE_CAP = 25            # Nov 28: max $ on one direction (overs or unders) in one game
 VIG_ALLOW = 0.02          # min Novig price = fair no-vig probability + 2 points
 # Price scaling (Nov 25): at the same edge per dollar, Kelly stakes a favorite more than an underdog
 # (stake ~ edge / net payout). The base stake is multiplied by 1 / net payout, clamped to [0.67, 1.5]:
@@ -223,6 +226,15 @@ def evaluate(sl: Slate, g: Game) -> Result:
         pl.min_price = american(min(0.97, pl.fair_p + VIG_ALLOW))
         if pl.market.startswith("TT") and g.tt_source != "novig":
             pl.note = f"team total priced from the books; bet only if Novig is {pl.min_price:+d} or better"
+    # one-direction cap per game: correlated same-side plays share SIDE_CAP; the best-EV play is funded first
+    for d in (1, -1):
+        same = sorted([pl for pl in keep if leans(pl)[1] == d and pl.stake > 0], key=lambda pl: -pl.ev)
+        if sum(pl.stake for pl in same) > SIDE_CAP:
+            first = same[0]; first.stake = round(min(first.stake, SIDE_CAP), 2)
+            rest = same[1:]; left = SIDE_CAP - first.stake; rt = sum(pl.stake for pl in rest)
+            for pl in rest:
+                pl.stake = round(pl.stake * left / rt, 2) if rt else 0.0
+            notes.append(f"side cap: {'overs' if d > 0 else 'unders'} limited to ${SIDE_CAP}")
     tot = sum(pl.stake for pl in keep)
     if tot > GAME_CAP:
         for pl in keep:

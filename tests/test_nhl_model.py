@@ -30,9 +30,9 @@ def test_prices_are_coherent():
 
 
 def test_stakes():
-    assert stake(["HU", "GU"], "Under") == 22.5
+    assert stake(["HU", "GU"], "Under") == 18.75
     assert stake(["X"], "Over") == 0 and stake(["X"], "Under") == 15
-    assert stake(["C"], "Over") == 0 and stake(["E", "XM", "GU"], "Over") == 30
+    assert stake(["C"], "Over") == 0 and stake(["E", "XM", "GU"], "Over") == 23.75
 
 
 def test_home_dog_under_and_caps():
