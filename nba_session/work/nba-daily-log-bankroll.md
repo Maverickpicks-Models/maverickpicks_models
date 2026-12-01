@@ -16,8 +16,9 @@ Continues `nba-daily-log.md` (10/31-11/17). From 11/18 every bet is sized in dol
 | 11/27 | 21 | 10-11 | $119 | +$2.44 (+0.12u) | $1,031.41 (Novig balance matches, user 11/28) | v5.3 re-run +$37.52 (in-sample) |
 | 11/28 | 5 | 3-2 | $60 | −$1.13 (−0.06u) | $1,030.28 | first v5.3 night; 3 late games only |
 | 11/29 | 14 | 4-10 | $175 | −$59.94 (−3.00u) | $970.34 | X6 passed two winners (Lakers −4.5, Hawks +5.5); K1 sides 0-3 |
+| 11/30 | 13 | 9-4 | $111 | +$49.88 (+2.49u) | $1,019.88 (from the $970 rebase) | first v5.4 night; $19 unit |
 
-Week of 11/18 (5 nights): 22-27 on graded bets, −$82.80 on $1,000 (−8.3%). User's Novig balance 11/23: $989 (rebased). Week of 11/23: 16-15 real, +$42.41 (11/23 +$39.97, 11/27 +$2.44); plus 11/25 paper 11-6, +$11.28. Season tracker 107-95, +2.00u after 11/29 (includes the 11/25 paper rows).
+Week of 11/18 (5 nights): 22-27 on graded bets, −$82.80 on $1,000 (−8.3%). User's Novig balance 11/23: $989 (rebased). Week of 11/23: 16-15 real, +$42.41 (11/23 +$39.97, 11/27 +$2.44); plus 11/25 paper 11-6, +$11.28. Season tracker 116-99, +4.50u after 11/30 (includes the 11/25 paper rows).
 
 ## 2026-11-18 (Wed) · 12 games · first bankroll card
 Inputs: 5:30 PM report (re-checked at 6:30 and 8:15), Novig 6:28-6:33 PM, CraftedNBA 6:12 PM. B2B: DET, TOR, UTA, LAL. The rulebook flagged $235 of plays; cut to $118 (weakest rules dropped, $30 game cap, then scaled).
@@ -316,3 +317,39 @@ Night 4-10, −$59.94 on $175 (Tracking rows 345-358): afternoon 2-3, −$3.14; 
   - K1 to paper (5-11 live).
   - X6 to note only (≈ 5 removed winners vs 5 removed losers since 11/20: no value).
   - C4 Unders when either team is missing 2+ 30 mpg players drop to test size ($10); the gap there is injuries the model can't see, not a signal.
+
+## 2026-11-30 (Mon) · 7 games · Rulebook v5.4 (first night) · $19 unit, bankroll rebased to $970
+Inputs:
+- **Workbook:** user's updated workbook (player and team ratings refreshed 11/30); the model's first night off the 11/23 ratings.
+- **Injuries:** official 6:00 PM report, then an update at about 6:20 (Murray, Braun, Gordon and DeRozan out for DEN).
+- **Prices and CraftedNBA:** Novig about 6:10 PM; CraftedNBA 6:12 PM.
+- **Back-to-backs:** DEN, DET, LAL, NOP, BOS, SAS, SAC.
+- **Fills:** the user played every recommendation at the carded size. Nuggets +4.5 was withdrawn after the Denver outs, so it was not played.
+
+Scores: WAS 103-115 CHA (218), DEN 99-112 DET (211), OKC 109-101 BKN (210), LAL 105-110 HOU (215), BOS 125-101 DAL (226), SAS 125-132 MIL (257), NOP 113-105 SAC (218).
+
+| Bet | Rules | Stake | Price | Result | P/L |
+|---|---|---|---|---|---|
+| Hornets −3.5 | C1+P1 | $11 | 52% (−108) | W (by 12) | +$10.15 |
+| WAS/CHA Under 213.5 | T2+P3 | $10 | 50% (+100) | L (218) | −$10.00 |
+| DEN/DET Under 217.5 | T1+T2+P3 | $14 | 48% (+108) | W (211) | +$15.17 |
+| Nets +9.5 | T12 | $3 | 53% (−113) | W (lost by 8) | +$2.66 |
+| OKC/BKN Under 225.5 | T2 | $7 | 52% (−108) | W (210) | +$6.46 |
+| Lakers +6.5 | K2+T12+P1 | $9 | 47% (+113) | W (lost by 5) | +$10.15 |
+| LAL/HOU Under 221.5 | C4+P3 | $12 | 52% (−108) | W (215) | +$11.08 |
+| Celtics −2.5 | C2+T12 | $9 | 51% (−104) | W (by 24) | +$8.65 |
+| BOS/DAL Under 218.5 | T1+P3 | $12 | 49% (+104) | L (226) | −$12.00 |
+| Spurs −8.5 | T5+T12 | $4 | 48% (+108) | L (lost outright, no Wembanyama) | −$4.00 |
+| SAS/MIL Under 227.5 | T1+T2 | $4 | 49% (+104) | L (257) | −$4.00 |
+| Pelicans −1.5 | C2+T12 | $10 | 52% (−108) | W (by 8) | +$9.23 |
+| NOP/SAC Under 230.5 | T1 | $6 | 49% (+104) | W (218) | +$6.24 |
+
+Night 9-4, +$49.88 on $111 (Tracking rows 359-371). Tracked bankroll $1,019.88. Season tracker 116-99, +4.50u.
+- **Sides went 6-1.** Every side we took on our own rules covered except the $4 Spurs bet, which X1 had already cut to a small stake.
+- **Unders went 5-3.** C4's LAL/HOU Under won (215 vs 221.5).
+- **v5.4 checks:**
+  - X6 as note only kept Pelicans −1.5 against CraftedNBA's Kings lean: won by 8.
+  - No K1 bets were placed.
+  - The late Denver injury news led to withdrawing Nuggets +4.5, which would have lost by 13.
+- **T12 (more tired team) went 4-1** on the sides it joined.
+- No rule changes.
