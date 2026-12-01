@@ -16,9 +16,9 @@ Continues `nba-daily-log.md` (10/31-11/17). From 11/18 every bet is sized in dol
 | 11/27 | 21 | 10-11 | $119 | +$2.44 (+0.12u) | $1,031.41 (Novig balance matches, user 11/28) | v5.3 re-run +$37.52 (in-sample) |
 | 11/28 | 5 | 3-2 | $60 | −$1.13 (−0.06u) | $1,030.28 | first v5.3 night; 3 late games only |
 | 11/29 | 14 | 4-10 | $175 | −$59.94 (−3.00u) | $970.34 | X6 passed two winners (Lakers −4.5, Hawks +5.5); K1 sides 0-3 |
-| 11/30 | 13 | 9-4 | $111 | +$49.88 (+2.49u) | $1,019.88 (from the $970 rebase) | first v5.4 night; $19 unit |
+| 11/30 | 14 | 10-4 | $125 | +$63.65 (+3.18u) | $1,033.65 (from the $970 rebase) | first v5.4 night; $19 unit; user fills incl. a $14 DEN/DET spread (row 362, not carded) |
 
-Week of 11/18 (5 nights): 22-27 on graded bets, −$82.80 on $1,000 (−8.3%). User's Novig balance 11/23: $989 (rebased). Week of 11/23: 16-15 real, +$42.41 (11/23 +$39.97, 11/27 +$2.44); plus 11/25 paper 11-6, +$11.28. Season tracker 116-99, +4.50u after 11/30 (includes the 11/25 paper rows).
+Week of 11/18 (5 nights): 22-27 on graded bets, −$82.80 on $1,000 (−8.3%). User's Novig balance 11/23: $989 (rebased). Week of 11/23: 16-15 real, +$42.41 (11/23 +$39.97, 11/27 +$2.44); plus 11/25 paper 11-6, +$11.28. Season tracker after 11/30 per the user's workbook (incl. row 362) (includes the 11/25 paper rows).
 
 ## 2026-11-18 (Wed) · 12 games · first bankroll card
 Inputs: 5:30 PM report (re-checked at 6:30 and 8:15), Novig 6:28-6:33 PM, CraftedNBA 6:12 PM. B2B: DET, TOR, UTA, LAL. The rulebook flagged $235 of plays; cut to $118 (weakest rules dropped, $30 game cap, then scaled).
@@ -353,3 +353,11 @@ Night 9-4, +$49.88 on $111 (Tracking rows 359-371). Tracked bankroll $1,019.88. 
   - The late Denver injury news led to withdrawing Nuggets +4.5, which would have lost by 13.
 - **T12 (more tired team) went 4-1** on the sides it joined.
 - No rule changes.
+- **User's workbook (12/1) has the actual fills:**
+  - Pelicans −1.5 at −106 and NOP/SAC Under at +106.
+  - An extra uncarded row 362: a DEN/DET home spread for $14 at −104 (won, +$13.46), labeled T1+T2+P3, which looks copied from the Under row.
+  - With those fills the night is 10-4, +$63.65, and the tracked bankroll is $1,033.65.
+- **CLV (user's Novig close, column AV), 76 real bets since 11/18:** average −0.26%, 31 of 76 beat the close.
+  - By market: spreads 0.00%, Unders −0.54%, T1 −1.45% (9 bets), C4 −1.08% (7), P3 −0.19% (10), P1 −0.82% (5), T3 +0.83% (6).
+  - The winning rules (C4, P3, P1) are not beating the Novig close yet, so part of their record may be luck.
+  - Watch: Unders drift against us from card time to tip; if that holds over 50+ Unders, bet Unders later.
