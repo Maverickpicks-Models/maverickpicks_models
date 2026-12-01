@@ -1,3 +1,50 @@
-{"date":"2026-12-01","b2b":["Houston Rockets"],"stars_out":[],"depleted":["Minnesota Timberwolves"],
- "q_half":{"Cleveland Cavaliers":"Harden Q","Atlanta Hawks":"Alexander-Walker Q","Golden State Warriors":"Podziemski Q","Portland Trail Blazers":"Avdija Q"},
- "crafted":{}}
+{
+ "date": "2026-12-01",
+ "b2b": [
+  "Houston Rockets"
+ ],
+ "stars_out": [],
+ "depleted": [
+  "Minnesota Timberwolves"
+ ],
+ "q_half": {
+  "Cleveland Cavaliers": "Harden Q",
+  "Atlanta Hawks": "Alexander-Walker Q",
+  "Golden State Warriors": "Podziemski Q",
+  "Portland Trail Blazers": "Avdija Q"
+ },
+ "crafted": {
+  "Indiana Pacers|Cleveland Cavaliers": {
+   "home_margin": 0.6,
+   "total": 235.3
+  },
+  "Memphis Grizzlies|Philadelphia 76ers": {
+   "home_margin": 0.1,
+   "total": 230.1
+  },
+  "Atlanta Hawks|Miami Heat": {
+   "home_margin": 3.0,
+   "total": 238.6
+  },
+  "New York Knicks|Chicago Bulls": {
+   "home_margin": -9.3,
+   "total": 224.2
+  },
+  "Toronto Raptors|Houston Rockets": {
+   "home_margin": 5.8,
+   "total": 218.8
+  },
+  "LA Clippers|Phoenix Suns": {
+   "home_margin": 6.0,
+   "total": 224.8
+  },
+  "Utah Jazz|Golden State Warriors": {
+   "home_margin": 2.8,
+   "total": 221.9
+  },
+  "Minnesota Timberwolves|Portland Trail Blazers": {
+   "home_margin": 0.0,
+   "total": 225.9
+  }
+ }
+}
