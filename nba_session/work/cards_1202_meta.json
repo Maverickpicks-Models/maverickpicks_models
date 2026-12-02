@@ -1,0 +1,115 @@
+{
+ "date": "Wed Dec 2, 2026",
+ "asof": "5:50 PM ET",
+ "unit": 19,
+ "order": [
+  "Denver Nuggets|Philadelphia 76ers",
+  "Memphis Grizzlies|Detroit Pistons",
+  "Charlotte Hornets|Boston Celtics",
+  "Brooklyn Nets|Oklahoma City Thunder",
+  "Indiana Pacers|Atlanta Hawks",
+  "Los Angeles Lakers|New Orleans Pelicans",
+  "New York Knicks|Milwaukee Bucks",
+  "Orlando Magic|Dallas Mavericks",
+  "Toronto Raptors|San Antonio Spurs",
+  "Sacramento Kings|Phoenix Suns",
+  "Minnesota Timberwolves|LA Clippers"
+ ],
+ "tier": {
+  "Nuggets -8.5|Denver Nuggets|Philadelphia 76ers": "TEST",
+  "Under 227.5|Denver Nuggets|Philadelphia 76ers": "TEST",
+  "Under 214.5|Memphis Grizzlies|Detroit Pistons": "CORE",
+  "Hornets +12.5|Charlotte Hornets|Boston Celtics": "CORE",
+  "Under 222.5|New York Knicks|Milwaukee Bucks": "TEST",
+  "Lakers -8.5|Los Angeles Lakers|New Orleans Pelicans": "TEST",
+  "Magic +1.5|Orlando Magic|Dallas Mavericks": "CRAFTED",
+  "Under 218.5|Orlando Magic|Dallas Mavericks": "TEST",
+  "Nets +11.5|Brooklyn Nets|Oklahoma City Thunder": "TEST",
+  "Under 223.5|Brooklyn Nets|Oklahoma City Thunder": "TEST",
+  "Raptors +15.5|Toronto Raptors|San Antonio Spurs": "CRAFTED",
+  "Under 214.5|Toronto Raptors|San Antonio Spurs": "CORE",
+  "Hawks -6.5|Indiana Pacers|Atlanta Hawks": "TEST",
+  "Under 227.5|Indiana Pacers|Atlanta Hawks": "TEST",
+  "Timberwolves -4.5|Minnesota Timberwolves|LA Clippers": "CORE"
+ },
+ "games": {
+  "Denver Nuggets|Philadelphia 76ers": {
+   "tip": "7:00 PM",
+   "inj": [
+    "DEN: Braun <i>Q</i>",
+    "PHI: Embiid, James, Brown, Wade <b>OUT</b>"
+   ]
+  },
+  "Memphis Grizzlies|Detroit Pistons": {
+   "tip": "7:00 PM",
+   "inj": [
+    "MEM: Boozer, Grant <b>OUT</b>",
+    "DET: Cunningham, Duren <b>OUT</b> \u00b7 Huerter, Reed <i>Q</i>"
+   ]
+  },
+  "Charlotte Hornets|Boston Celtics": {
+   "tip": "7:30 PM",
+   "inj": [
+    "CHA: Schr\u00f6der, Knueppel <b>OUT</b>",
+    "BOS: none of note"
+   ]
+  },
+  "Brooklyn Nets|Oklahoma City Thunder": {
+   "tip": "8:00 PM",
+   "inj": [
+    "BKN: Traor\u00e9, Wagner <b>OUT</b>",
+    "OKC: J. Williams, Holmgren, Wallace <b>OUT</b>"
+   ]
+  },
+  "Indiana Pacers|Atlanta Hawks": {
+   "tip": "8:00 PM",
+   "inj": [
+    "IND: Haliburton, McConnell <b>OUT</b>",
+    "ATL: McCollum <b>OUT</b> \u00b7 Landale <i>Q</i>"
+   ]
+  },
+  "Los Angeles Lakers|New Orleans Pelicans": {
+   "tip": "8:00 PM",
+   "inj": [
+    "LAL: none of note",
+    "NOP: H. Jones, Murray, Mathurin <b>OUT</b>"
+   ]
+  },
+  "New York Knicks|Milwaukee Bucks": {
+   "tip": "8:00 PM",
+   "inj": [
+    "NYK: Hart <i>PROB</i> \u00b7 Clarkson <b>OUT</b>",
+    "MIL: Turner <b>OUT</b> \u00b7 Jaquez <i>Q</i>"
+   ]
+  },
+  "Orlando Magic|Dallas Mavericks": {
+   "tip": "8:00 PM",
+   "inj": [
+    "ORL: Banchero <b>OUT</b>",
+    "DAL: Lively, Martin <b>OUT</b>"
+   ]
+  },
+  "Toronto Raptors|San Antonio Spurs": {
+   "tip": "8:00 PM",
+   "inj": [
+    "TOR: Barrett, Quickley, Leonard <b>OUT</b> \u00b7 Barnes <i>Q</i>",
+    "SAS: Castle <b>OUT</b> \u00b7 Champagnie <i>Q</i>"
+   ]
+  },
+  "Sacramento Kings|Phoenix Suns": {
+   "tip": "9:00 PM",
+   "inj": [
+    "SAC: LaVine <b>OUT</b>",
+    "PHX: Green <i>Q</i>"
+   ]
+  },
+  "Minnesota Timberwolves|LA Clippers": {
+   "tip": "10:30 PM",
+   "inj": [
+    "MIN: Edwards, Ball <b>OUT</b> \u00b7 Gobert <i>Q</i>",
+    "LAC: Ingram <b>OUT</b> \u00b7 Hachimura <i>Q</i>"
+   ]
+  }
+ },
+ "note": "Pass: Kings @ Suns (rules split on the spread). Injury status as of the 5:45 PM report."
+}
