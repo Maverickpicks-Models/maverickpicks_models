@@ -1,0 +1,588 @@
+[
+ {
+  "game": "Denver Nuggets|Philadelphia 76ers",
+  "tier": "DEN #14 vs PHI #11",
+  "recs": [
+   {
+    "sec": "TEST",
+    "code": "T12 more tired team (fatigue 2 vs 0)",
+    "mk": "spread",
+    "side": "away",
+    "lab": "Nuggets -8.5",
+    "odds": 102,
+    "size": "0.25u"
+   },
+   {
+    "sec": "TEST",
+    "code": "T1 juiced Over",
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 227.5",
+    "odds": 106,
+    "size": "0.25u"
+   },
+   {
+    "sec": "TEST",
+    "code": "T2 low turnovers",
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 227.5",
+    "odds": 106,
+    "size": "0.25u"
+   }
+  ],
+  "plays": [
+   {
+    "mk": "spread",
+    "side": "away",
+    "lab": "Nuggets -8.5",
+    "odds": 102,
+    "codes": [
+     "T12"
+    ],
+    "units": "0.25u",
+    "sec": "TEST",
+    "why": ""
+   },
+   {
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 227.5",
+    "odds": 106,
+    "codes": [
+     "T1",
+     "T2l"
+    ],
+    "units": "0.5u",
+    "sec": "TEST",
+    "why": "stacked totals: no extra size"
+   }
+  ],
+  "notes": [
+   "C3 v5: ML favorite at 71% no-vig not played (65-75% leak, -6.7%)",
+   "X1 model -10.3 off the spread: no model spread play"
+  ],
+  "skips": []
+ },
+ {
+  "game": "Memphis Grizzlies|Detroit Pistons",
+  "tier": "MEM #5 vs DET #7",
+  "recs": [
+   {
+    "sec": "CORE",
+    "code": "C4 fade model total 6+",
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 214.5",
+    "odds": 104,
+    "size": "0.25u"
+   },
+   {
+    "sec": "TEST",
+    "code": "T1 juiced Over",
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 214.5",
+    "odds": 104,
+    "size": "0.25u"
+   },
+   {
+    "sec": "TEST",
+    "code": "T10 ML fav spread <=4.5",
+    "mk": "ml",
+    "side": "home",
+    "lab": "Pistons ML",
+    "odds": -147,
+    "size": "0.5u"
+   }
+  ],
+  "plays": [
+   {
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 214.5",
+    "odds": 104,
+    "codes": [
+     "C4",
+     "T1"
+    ],
+    "units": "1u",
+    "sec": "CORE",
+    "why": "stacked totals: no extra size"
+   }
+  ],
+  "notes": [
+   "T4 (paper since 11/17): rested home vs road B2B -> would be home spread",
+   "conflict on spread: T11 home fav <=4.5->Pistons -3.5, T12 more tired team (fatigue 0 vs 2)->Pistons -3.5, P1 fade 3P-lucky Pistons (luck +3.7, gap +2.1)->Grizzlies +3.5 -> pass",
+   "paper: T10 on Pistons ML (no other rule: not played)"
+  ],
+  "skips": []
+ },
+ {
+  "game": "Charlotte Hornets|Boston Celtics",
+  "tier": "CHA #27 vs BOS #8",
+  "recs": [
+   {
+    "sec": "CORE",
+    "code": "C1 model 3-6 off",
+    "mk": "spread",
+    "side": "away",
+    "lab": "Hornets +12.5",
+    "odds": -102,
+    "size": "0.5u"
+   },
+   {
+    "sec": "TEST",
+    "code": "P1 fade 3P-lucky Celtics (luck +3.1, gap +3.9)",
+    "mk": "spread",
+    "side": "away",
+    "lab": "Hornets +12.5",
+    "odds": -102,
+    "size": "0.25u"
+   }
+  ],
+  "plays": [
+   {
+    "mk": "spread",
+    "side": "away",
+    "lab": "Hornets +12.5",
+    "odds": -102,
+    "codes": [
+     "C1",
+     "P1"
+    ],
+    "units": "1.25u",
+    "sec": "CORE",
+    "why": "plus $10 for P1"
+   }
+  ],
+  "notes": [
+   "T7 paper (11/23, 0-5 live): both TT Overs (94.5/108.5)",
+   "test T12 more tired team (fatigue 0 vs 2) (Celtics -12.5) dropped: opposite a core/CraftedNBA play",
+   "test T5 top-10 vs bottom-10 (Celtics -12.5) dropped: opposite a core/CraftedNBA play",
+   "conflict on total: T2 high turnovers->Over 205.5, T3 fav TT U + dog TT O->Under 205.5, P3 slow-pace Under (pace -5.7)->Under 205.5 -> pass",
+   "X8 Celtics ML passed: a spread rule backs the other team (ML 16-8, -10% ROI in that spot)"
+  ],
+  "skips": []
+ },
+ {
+  "game": "New York Knicks|Milwaukee Bucks",
+  "tier": "NYK #10 vs MIL #28",
+  "recs": [
+   {
+    "sec": "TEST",
+    "code": "T1 juiced Over",
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 222.5",
+    "odds": 108,
+    "size": "0.25u"
+   },
+   {
+    "sec": "TEST",
+    "code": "T2 low turnovers",
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 222.5",
+    "odds": 108,
+    "size": "0.25u"
+   },
+   {
+    "sec": "TEST",
+    "code": "T3 fav TT U + dog TT O",
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 222.5",
+    "odds": 108,
+    "size": "0.25u"
+   },
+   {
+    "sec": "TEST",
+    "code": "P3 slow-pace Under (pace -1.9)",
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 222.5",
+    "odds": 108,
+    "size": "0.25u"
+   }
+  ],
+  "plays": [
+   {
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 222.5",
+    "odds": 108,
+    "codes": [
+     "T1",
+     "T2l",
+     "T3",
+     "P3"
+    ],
+    "units": "1u",
+    "sec": "TEST",
+    "why": "stacked totals: no extra size; plus $10 for P3"
+   }
+  ],
+  "notes": [
+   "C3 v5: ML favorite at 73% no-vig not played (65-75% leak, -6.7%)",
+   "T7 paper (11/23, 0-5 live): both TT Overs (113.5/106.5)",
+   "T4 (paper since 11/17): rested home vs road B2B -> would be home spread",
+   "X6 (note only since v5.4) T12 more tired team (fatigue 0 vs 1) (Bucks +8.5) is opposite CraftedNBA's pick",
+   "X6 (note only since v5.4) P1 fade 3P-lucky Knicks (luck +2.3, gap +2.6) (Bucks +8.5) is opposite CraftedNBA's pick",
+   "paper (v5.4): K1 Knicks -8.5",
+   "conflict on spread: T12 more tired team (fatigue 0 vs 1)->Bucks +8.5, T5 top-10 vs bottom-10->Knicks -8.5, P1 fade 3P-lucky Knicks (luck +2.3, gap +2.6)->Bucks +8.5 -> pass"
+  ],
+  "skips": []
+ },
+ {
+  "game": "Los Angeles Lakers|New Orleans Pelicans",
+  "tier": "LAL #6 vs NOP #23",
+  "recs": [
+   {
+    "sec": "TEST",
+    "code": "T5 top-10 vs bottom-10",
+    "mk": "spread",
+    "side": "away",
+    "lab": "Lakers -8.5",
+    "odds": 100,
+    "size": "0.25u"
+   }
+  ],
+  "plays": [
+   {
+    "mk": "spread",
+    "side": "away",
+    "lab": "Lakers -8.5",
+    "odds": 100,
+    "codes": [
+     "T5"
+    ],
+    "units": "0.5u",
+    "sec": "TEST",
+    "why": ""
+   }
+  ],
+  "notes": [
+   "C3 v5: ML favorite with a 8.5-pt spread not played (5-9.5 favorites leak)",
+   "paper (v5.4): K1 Lakers -8.5"
+  ],
+  "skips": []
+ },
+ {
+  "game": "Orlando Magic|Dallas Mavericks",
+  "tier": "ORL #20 vs DAL #15",
+  "recs": [
+   {
+    "sec": "CRAFTED",
+    "code": "K2 dog we agree",
+    "mk": "spread",
+    "side": "away",
+    "lab": "Magic +1.5",
+    "odds": -113,
+    "size": "0.5u"
+   },
+   {
+    "sec": "TEST",
+    "code": "P3 slow-pace Under (pace -1.7)",
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 218.5",
+    "odds": -106,
+    "size": "0.25u"
+   }
+  ],
+  "plays": [
+   {
+    "mk": "spread",
+    "side": "away",
+    "lab": "Magic +1.5",
+    "odds": -113,
+    "codes": [
+     "K2"
+    ],
+    "units": "0.25u",
+    "sec": "CRAFTED",
+    "why": ""
+   },
+   {
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 218.5",
+    "odds": -106,
+    "codes": [
+     "P3"
+    ],
+    "units": "0.5u",
+    "sec": "TEST",
+    "why": "P3 $10"
+   }
+  ],
+  "notes": [
+   "X6 (note only since v5.4) T11 home fav <=4.5 (Mavericks -1.5) is opposite CraftedNBA's pick",
+   "X6 (note only since v5.4) T10 ML fav spread <=4.5 (Mavericks ML) is opposite CraftedNBA's pick",
+   "test T11 home fav <=4.5 (Mavericks -1.5) dropped: opposite a core/CraftedNBA play",
+   "X8 Mavericks ML passed: a spread rule backs the other team (ML 16-8, -10% ROI in that spot)"
+  ],
+  "skips": []
+ },
+ {
+  "game": "Brooklyn Nets|Oklahoma City Thunder",
+  "tier": "BKN #29 vs OKC #13",
+  "recs": [
+   {
+    "sec": "TEST",
+    "code": "T12 more tired team (fatigue 1 vs 0)",
+    "mk": "spread",
+    "side": "away",
+    "lab": "Nets +11.5",
+    "odds": 111,
+    "size": "0.25u"
+   },
+   {
+    "sec": "TEST",
+    "code": "T2 low turnovers",
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 223.5",
+    "odds": 102,
+    "size": "0.25u"
+   }
+  ],
+  "plays": [
+   {
+    "mk": "spread",
+    "side": "away",
+    "lab": "Nets +11.5",
+    "odds": 111,
+    "codes": [
+     "T12"
+    ],
+    "units": "0.25u",
+    "sec": "TEST",
+    "why": ""
+   },
+   {
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 223.5",
+    "odds": 102,
+    "codes": [
+     "T2l"
+    ],
+    "units": "0.5u",
+    "sec": "TEST",
+    "why": ""
+   }
+  ],
+  "notes": [
+   "X8 Thunder ML passed: a spread rule backs the other team (ML 16-8, -10% ROI in that spot)"
+  ],
+  "skips": []
+ },
+ {
+  "game": "Toronto Raptors|San Antonio Spurs",
+  "tier": "TOR #16 vs SAS #4",
+  "recs": [
+   {
+    "sec": "CRAFTED",
+    "code": "K2 dog we agree",
+    "mk": "spread",
+    "side": "away",
+    "lab": "Raptors +15.5",
+    "odds": -111,
+    "size": "0.5u"
+   },
+   {
+    "sec": "CORE",
+    "code": "C4 fade model total 6+",
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 214.5",
+    "odds": -104,
+    "size": "0.25u"
+   },
+   {
+    "sec": "TEST",
+    "code": "T2 low turnovers",
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 214.5",
+    "odds": -104,
+    "size": "0.25u"
+   },
+   {
+    "sec": "TEST",
+    "code": "P3 slow-pace Under (pace -2.0)",
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 214.5",
+    "odds": -104,
+    "size": "0.25u"
+   }
+  ],
+  "plays": [
+   {
+    "mk": "spread",
+    "side": "away",
+    "lab": "Raptors +15.5",
+    "odds": -111,
+    "codes": [
+     "K2"
+    ],
+    "units": "0.25u",
+    "sec": "CRAFTED",
+    "why": ""
+   },
+   {
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 214.5",
+    "odds": -104,
+    "codes": [
+     "C4",
+     "T2l",
+     "P3"
+    ],
+    "units": "0.5u",
+    "sec": "CORE",
+    "why": "stacked totals: no extra size; plus $10 for P3; v5.5: C4 Under with a 30+ mpg starter out -> $10"
+   }
+  ],
+  "notes": [
+   "X7 ML favorite Spurs -700 is over 87% no-vig: pass",
+   "T4 (paper since 11/17): rested home vs road B2B -> would be home spread",
+   "X6 (note only since v5.4) T12 more tired team (fatigue 0 vs 2) (Spurs -15.5) is opposite CraftedNBA's pick",
+   "test T12 more tired team (fatigue 0 vs 2) (Spurs -15.5) dropped: opposite a core/CraftedNBA play"
+  ],
+  "skips": []
+ },
+ {
+  "game": "Indiana Pacers|Atlanta Hawks",
+  "tier": "IND #22 vs ATL #9",
+  "recs": [
+   {
+    "sec": "TEST",
+    "code": "T5 top-10 vs bottom-10",
+    "mk": "spread",
+    "side": "home",
+    "lab": "Hawks -6.5",
+    "odds": 108,
+    "size": "0.25u"
+   },
+   {
+    "sec": "TEST",
+    "code": "T2 low turnovers",
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 227.5",
+    "odds": 100,
+    "size": "0.25u"
+   }
+  ],
+  "plays": [
+   {
+    "mk": "spread",
+    "side": "home",
+    "lab": "Hawks -6.5",
+    "odds": 108,
+    "codes": [
+     "T5"
+    ],
+    "units": "0.5u",
+    "sec": "TEST",
+    "why": ""
+   },
+   {
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 227.5",
+    "odds": 100,
+    "codes": [
+     "T2l"
+    ],
+    "units": "0.5u",
+    "sec": "TEST",
+    "why": ""
+   }
+  ],
+  "notes": [
+   "C3 v5: ML favorite at 68% no-vig not played (65-75% leak, -6.7%)",
+   "T4 (paper since 11/17): rested home vs road B2B -> would be home spread",
+   "paper (v5.4): K1 Hawks -6.5"
+  ],
+  "skips": []
+ },
+ {
+  "game": "Sacramento Kings|Phoenix Suns",
+  "tier": "SAC #30 vs PHX #19",
+  "recs": [],
+  "plays": [],
+  "notes": [
+   "C3 v5: ML favorite with a 9.5-pt spread not played (5-9.5 favorites leak)",
+   "conflict on spread: T12 more tired team (fatigue 1 vs 0)->Kings +9.5, T9 home B2B vs rested road->Suns -9.5 -> pass"
+  ],
+  "skips": []
+ },
+ {
+  "game": "Minnesota Timberwolves|LA Clippers",
+  "tier": "MIN #2 vs LAC #26",
+  "recs": [
+   {
+    "sec": "CORE",
+    "code": "C2 road fav <=4.5",
+    "mk": "spread",
+    "side": "away",
+    "lab": "Timberwolves -4.5",
+    "odds": -106,
+    "size": "0.75u"
+   },
+   {
+    "sec": "TEST",
+    "code": "T5 top-10 vs bottom-10",
+    "mk": "spread",
+    "side": "away",
+    "lab": "Timberwolves -4.5",
+    "odds": -106,
+    "size": "0.25u"
+   },
+   {
+    "sec": "CORE",
+    "code": "C3 ML fav 60%+",
+    "mk": "ml",
+    "side": "away",
+    "lab": "Timberwolves ML",
+    "odds": -170,
+    "size": "risk 0.42u to win 0.25u"
+   },
+   {
+    "sec": "TEST",
+    "code": "P2 better team ML (net +14.1, gap +7.6)",
+    "mk": "ml",
+    "side": "away",
+    "lab": "Timberwolves ML",
+    "odds": -170,
+    "size": "0.25u"
+   }
+  ],
+  "plays": [
+   {
+    "mk": "spread",
+    "side": "away",
+    "lab": "Timberwolves -4.5",
+    "odds": -106,
+    "codes": [
+     "C2",
+     "T5"
+    ],
+    "units": "0.75u",
+    "sec": "CORE",
+    "why": "core+test spread combo 17-5, +55%; X1 flag, one tier down"
+   }
+  ],
+  "notes": [
+   "X1 model +7.5 off the spread: no model spread play",
+   "paper: C3+P2 on Timberwolves ML (no other rule: not played)"
+  ],
+  "skips": []
+ }
+]
