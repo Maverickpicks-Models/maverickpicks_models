@@ -26,6 +26,11 @@ CSS_BASE = """*{box-sizing:border-box;margin:0;padding:0} body{background:#0d111
 .foot{display:flex;justify-content:space-between;color:#5d6876;font-size:10.5px;margin-top:16px;gap:20px}"""
 
 
+def _m(x):
+    """Dollar amount: $6 or $6.50 (quarter-dollar stakes are common after price scaling)."""
+    return f"${x:.0f}" if abs(x - round(x)) < 0.005 else f"${x:.2f}"
+
+
 def _pct(x):
     return f"{x * 100:+.1f}%"
 
@@ -138,7 +143,7 @@ def html_tonight(results, when: str, records: dict) -> str:
             if pl.core: stake_core += pl.stake; nc += 1
             else: stake_test += pl.stake; nt += 1
             rows += (f'<tr class="{"play" if pl.core else "test"}"><td>{g.start_et}</td><td class="g">{g.away} @ {g.home}</td>'
-                     f'<td class="pn">{_label(pl, g)}</td><td>{pl.price:+d}</td><td>{pl.min_price:+d}</td><td>${pl.stake:.0f}</td>'
+                     f'<td class="pn">{_label(pl, g)}</td><td>{pl.price:+d}</td><td>{pl.min_price:+d}</td><td>{_m(pl.stake)}</td>'
                      f'<td class="rr">{rule_record(pl.code, records)}</td><td>{_chip(pl)}</td></tr>')
     css = CSS_BASE + """h1{font-size:34px;font-weight:900;margin:22px 0 6px}.sum{display:flex;gap:10px;margin-bottom:14px}
 table{width:100%;border-collapse:separate;border-spacing:0 6px;font-size:14px}th{color:#8b96a5;font-size:10.5px;letter-spacing:1.4px;font-weight:600;text-align:left;padding:0 8px}
@@ -146,7 +151,7 @@ td{background:#161e2a;padding:10px 8px;border-top:1px solid #232d3b;border-botto
 tr.play td{background:#13291f;border-color:#2b6a4a}tr.play td:first-child{border-left-color:#3ddc97}tr.test td:first-child{border-left-color:#f2b84b}.g,.pn{font-weight:700}"""
     return f"""<html><head><meta charset="utf-8"><style>{css}</style></head><body><div class="card">
 <div class="top"><div class="brand">MAVERICK<b>PICKS</b> · NHL MODEL</div><div class="date">{when}</div></div>
-<h1>Tonight's Card</h1><div class="sum"><span class="chip p big">{nc} CORE · ${stake_core:.0f}</span><span class="chip t big">{nt} TEST{"" if nt == 1 else "S"} · ${stake_test:.0f}</span><span class="chip z big">{ntrack} TRACKED · $0</span></div>
+<h1>Tonight's Card</h1><div class="sum"><span class="chip p big">{nc} CORE · {_m(stake_core)}</span><span class="chip t big">{nt} TEST{"" if nt == 1 else "S"} · {_m(stake_test)}</span><span class="chip z big">{ntrack} TRACKED · $0</span></div>
 <table><tr><th>TIME ET</th><th>GAME</th><th>PLAY</th><th>ODDS</th><th>MIN PRICE</th><th>STAKE</th><th>RULE RECORD · ROI</th><th style="text-align:right">RULE</th></tr>{rows}</table>
 <div class="foot"><div>$1,000 bankroll · quarter-Kelly stakes · max $30 a bet, $40 a game, $120 a night · bet only at the min price or better · Data: MoneyPuck.com</div><div>Model picks, not guarantees · 21+</div></div></div></body></html>"""
 
