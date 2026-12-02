@@ -60,7 +60,7 @@ def _label(pl, g) -> str:
 def _chip(pl) -> str:
     if pl.stake <= 0:
         return f'<span class="chip z">TRACK $0 · {pl.code}</span>'
-    return f'<span class="chip {"p" if pl.core else "t"}">{"PLAY" if pl.core else "TEST"} ${pl.stake:.0f} · {pl.code}</span>'
+    return f'<span class="chip {"p" if pl.core else "t"}">{"PLAY" if pl.core else "TEST"} {_m(pl.stake)} · {pl.code}</span>'
 
 
 def html_game(r, when: str, records: dict, names: dict | None = None) -> str:
