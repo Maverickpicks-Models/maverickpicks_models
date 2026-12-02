@@ -2,7 +2,14 @@
 
 User mandate 11/18: run the NBA betting as a business with a $1,000 starting bankroll, size every bet in dollars to maximize long-run profit, rebase on the balance the user sends each Monday, keep searching for new rules and close rules that stop earning.
 
-## Current: Rulebook v5.4 (from 11/30) = v5.3 + the 11/30 changes
+## Current: Rulebook v5.5 (from 12/2) = v5.4 + the 12/2 changes
+User, 12/2: "Yes implement v5.5."
+
+**v5.5 changes (12/2), from real bets since 11/18:**
+1. **All moneyline rules to paper: C3 (ML favorite 60%+) and P2 (better-team ML).** Moneylines are 5-10 live, −$60, the worst market (C3 2-2 −30%, P2 1-3 −62%; on 12/1 the Suns at 69% and Warriors at 63% both lost). The engine still notes them.
+2. **C4 Under at $10 whenever either team is missing a 30+ mpg starter** (card config `depleted` now lists every team with one out; v5.4 needed two). The three $16-20 C4 Unders in that spot all lost (PHI/HOU 11/28, ORL/DET 11/29, TOR/HOU 12/1); the one without (LAL/HOU 11/30) won. C4 otherwise stays at 1u.
+
+## Rulebook v5.4 (11/30), still in force
 User, 11/30: "yes put v5.4 in place. Balance is $970."
 
 **v5.4 changes (11/30), from real bets since 11/18:**
@@ -56,7 +63,7 @@ Rulebook v6.1 is **parked**, not live. Evidence: `claude/nba-backtest-2025-26.md
 | | **P1 fade the 3P-lucky team** (spread) | flat | **$10** |
 | | P2 ML on the clearly better team | flat risk | $5 |
 | | **P3 Under when both teams play slow** | flat | **$10** |
-- **Paper:** T4, T7 (11/23), T6, T10, T11 (11/28), **K1 (11/30)**, C1 on 10+ point favorites. X6 is a note only (11/30).
+- **Paper:** T4, T7 (11/23), T6, T10, T11 (11/28), K1 (11/30), **C3 and P2 (12/2: no moneyline bets)**, C1 on 10+ point favorites. X6 is a note only (11/30).
 - Stacking (v4): core spread + T5/T9 → 1u; stacked totals get no bonus; T8 with T2/T3 Unders → 0.25u; an X1/X5 flag drops one tier.
 - **Avoid rules:** X1 model 6+ off the spread, X2 home dogs 0.5-4.5, X3 dogs +200 or longer, X5 core Under when the model is 3+ below the line (one tier down for tests), X6 opposite CraftedNBA's side, X7 ML favs over 87%, X8 C3 ML when a spread rule backs the other team, **one bet per team per game (v5.3)**. Two-sided markets pass.
 

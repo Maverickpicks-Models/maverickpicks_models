@@ -302,9 +302,9 @@
      "T2l",
      "P3"
     ],
-    "units": "1.5u",
+    "units": "0.5u",
     "sec": "CORE",
-    "why": "stacked totals: no extra size; plus $10 for P3"
+    "why": "stacked totals: no extra size; plus $10 for P3; v5.5: C4 Under with a 30+ mpg starter out -> $10"
    }
   ],
   "notes": [
@@ -328,23 +328,11 @@
     "size": "0.25u"
    }
   ],
-  "plays": [
-   {
-    "mk": "ml",
-    "side": "home",
-    "lab": "Suns ML",
-    "odds": -223,
-    "codes": [
-     "P2"
-    ],
-    "units": "risk 0.25u",
-    "sec": "TEST",
-    "why": "P2 $5"
-   }
-  ],
+  "plays": [],
   "notes": [
    "C3 v5: ML favorite at 69% no-vig not played (65-75% leak, -6.7%)",
-   "T7 paper (11/23, 0-5 live): both TT Overs (106.5/113.5)"
+   "T7 paper (11/23, 0-5 live): both TT Overs (106.5/113.5)",
+   "paper: P2 on Suns ML (no other rule: not played)"
   ],
   "skips": []
  },
@@ -401,19 +389,6 @@
     "units": "0.5u",
     "sec": "TEST",
     "why": ""
-   },
-   {
-    "mk": "ml",
-    "side": "home",
-    "lab": "Warriors ML",
-    "odds": -170,
-    "codes": [
-     "C3",
-     "P2"
-    ],
-    "units": "risk 0.42u to win 0.25u + risk 0.25u (P2)",
-    "sec": "CORE",
-    "why": "C3 sizing plus $5 for P2"
    }
   ],
   "notes": [
@@ -421,7 +396,8 @@
    "X6 (note only since v5.4) C3 ML fav 60%+ (Warriors ML) is opposite CraftedNBA's pick",
    "X6 (note only since v5.4) T11 home fav <=4.5 (Warriors -4.5) is opposite CraftedNBA's pick",
    "X6 (note only since v5.4) P2 better team ML (net +5.0, gap +2.4) (Warriors ML) is opposite CraftedNBA's pick",
-   "paper: T11 on Warriors -4.5 (no other rule: not played)"
+   "paper: T11 on Warriors -4.5 (no other rule: not played)",
+   "paper: C3+P2 on Warriors ML (no other rule: not played)"
   ],
   "skips": [
    {
