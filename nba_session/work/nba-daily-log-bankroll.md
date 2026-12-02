@@ -17,6 +17,7 @@ Continues `nba-daily-log.md` (10/31-11/17). From 11/18 every bet is sized in dol
 | 11/28 | 5 | 3-2 | $60 | −$1.13 (−0.06u) | $1,030.28 | first v5.3 night; 3 late games only |
 | 11/29 | 14 | 4-10 | $175 | −$59.94 (−3.00u) | $970.34 | X6 passed two winners (Lakers −4.5, Hawks +5.5); K1 sides 0-3 |
 | 11/30 | 14 | 10-4 | $125 | +$63.65 (+3.18u) | $1,033.65 (from the $970 rebase) | first v5.4 night; $19 unit; user fills incl. a $14 DEN/DET spread (row 362, not carded) |
+| 12/1 | 12 | 5-7 | $110 | −$22.69 (−1.13u) | $1,010.96 | Bulls +8.5 and Wolves +2.5 won; TOR/HOU C4 Under and both MLs lost |
 
 Week of 11/18 (5 nights): 22-27 on graded bets, −$82.80 on $1,000 (−8.3%). User's Novig balance 11/23: $989 (rebased). Week of 11/23: 16-15 real, +$42.41 (11/23 +$39.97, 11/27 +$2.44); plus 11/25 paper 11-6, +$11.28. Season tracker after 11/30 per the user's workbook (incl. row 362) (includes the 11/25 paper rows).
 
@@ -361,3 +362,39 @@ Night 9-4, +$49.88 on $111 (Tracking rows 359-371). Tracked bankroll $1,019.88. 
   - By market: spreads 0.00%, Unders −0.54%, T1 −1.45% (9 bets), C4 −1.08% (7), P3 −0.19% (10), P1 −0.82% (5), T3 +0.83% (6).
   - The winning rules (C4, P3, P1) are not beating the Novig close yet, so part of their record may be luck.
   - Watch: Unders drift against us from card time to tip; if that holds over 50+ Unders, bet Unders later.
+
+## 2026-12-01 (Tue) · 8 games · Rulebook v5.4 · $19 unit
+Inputs:
+- **Workbook:** user's 12/1 workbook (CLV and ratings updated).
+- **Injuries:** official 5:15, 6:15 and 7:00 PM reports.
+- **Prices and CraftedNBA:** Novig 6:24-6:26 PM; CraftedNBA 6:24 PM.
+- **Back-to-back:** HOU.
+- **Sizing:** flagged $134, scaled to the $116 cap; Warriors ML halved (Podziemski Q). Card $110.
+- **Fills:** assumed placed as carded.
+
+Scores: IND 124-107 CLE (231), MEM 97-103 PHI (200), ATL 100-105 MIA (205), NYK 117-123 CHI (240), TOR 114-119 HOU (233), LAC 104-94 PHX, UTA 114-110 GSW (224), MIN 113-104 POR (217).
+
+| Bet | Rules | Stake | Price | Result | P/L |
+|---|---|---|---|---|---|
+| Grizzlies +3.5 | K2+P1 | $12 | 48.5% (+106) | L (lost by 6) | −$12.00 |
+| MEM/PHI Under 225.5 | T2+T3 | $9 | 51% (−104) | W (200) | +$8.65 |
+| IND/CLE Under 235.5 | T2+T8 | $4 | 51.5% (−106) | W (231) | +$3.77 |
+| ATL/MIA Under 236.5 | T8 | $4 | 52% (−108) | W (205) | +$3.70 |
+| Bulls +8.5 | C1+P1 | $16 | 52.5% (−111) | W (won outright) | +$14.42 |
+| NYK/CHI Under 221.5 | T2 | $9 | 52.5% (−111) | L (240) | −$9.00 |
+| TOR/HOU Under 214.5 | C4+T2+P3 | $16 | 51.5% (−106) | L (233) | −$16.00 |
+| Suns ML | P2 | $4 | 69% (−223) | L (lost by 10) | −$4.00 |
+| Warriors ML (half) | C3+P2 | $6 | 63% (−170) | L (lost by 4) | −$6.00 |
+| UTA/GSW Under 215.5 | T1 | $9 | 48.5% (+106) | L (224) | −$9.00 |
+| Timberwolves +2.5 | K2+P1 | $12 | 50.5% (−102) | W (won by 9) | +$11.76 |
+| MIN/POR Under 216.5 | T3 | $9 | 49% (+104) | L (217) | −$9.00 |
+
+Night 5-7, −$22.69 on $110 (Tracking rows 373-384). Tracked bankroll $1,010.96.
+- **Good:** Bulls +8.5 won outright 123-117, and Timberwolves +2.5 won by 9 (both C1/K2 + P1). P1 is now 10-3 live (+52%), the best rule we have.
+- **Bad:** Unders 3-4. MIN/POR lost by half a point (217 vs 216.5).
+- **Ugly:** the TOR/HOU C4 Under lost 233 vs 214.5. That's the third straight $16-20 C4 Under to lose in a game missing a 30+ mpg starter (PHI/HOU 11/28, ORL/DET 11/29, TOR/HOU 12/1). The one C4 Under that won since (LAL/HOU 11/30) had no such absence.
+- **Real bets since 11/18, by rule:** P1 10-3 (+52%), C4 7-4 (+27%), C2 8-5 (+23%), P3 10-8 (+12%), C1 9-8 (+4%); T2 17-18 (−4%), T1 7-8 (−4%); C3 2-2 (−30%), P2 1-3 (−62%).
+- **By market:** spreads 25-27 (+$26), Unders 27-21 (+$2), Overs 2-3 (−$23), **moneylines 5-10 (−$60)**, team totals 0-4 (−$20).
+- **CEO proposal (v5.5, awaiting user approval):**
+  1. All moneyline rules (C3, P2) to paper. They're the worst market, −$60 on 15 bets.
+  2. C4 Under at $10 when either team is missing **any** 30+ mpg starter (v5.4 used two or more).
