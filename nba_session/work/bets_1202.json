@@ -22,8 +22,8 @@
   "lab": "Under 227.5",
   "price_pct": 0.485,
   "odds": 106,
-  "stake": 7,
-  "units": 0.35,
+  "stake": 8,
+  "units": 0.4,
   "rules": "T1+T2",
   "max_pct": 0.495
  },
@@ -36,9 +36,9 @@
   "lab": "Under 214.5",
   "price_pct": 0.49,
   "odds": 104,
-  "stake": 14,
-  "units": 0.7,
-  "rules": "C4+T1",
+  "stake": 8,
+  "units": 0.4,
+  "rules": "C4+T1 (v5.5 cut: Cunningham out)",
   "max_pct": 0.5
  },
  {
@@ -50,8 +50,8 @@
   "lab": "Hornets +12.5",
   "price_pct": 0.505,
   "odds": -102,
-  "stake": 14,
-  "units": 0.7,
+  "stake": 16,
+  "units": 0.8,
   "rules": "C1+P1",
   "max_pct": 0.52
  },
@@ -64,8 +64,8 @@
   "lab": "Under 222.5",
   "price_pct": 0.48,
   "odds": 108,
-  "stake": 14,
-  "units": 0.7,
+  "stake": 16,
+  "units": 0.8,
   "rules": "T1+T2+T3+P3",
   "max_pct": 0.49
  },
@@ -78,8 +78,8 @@
   "lab": "Lakers -8.5",
   "price_pct": 0.5,
   "odds": 100,
-  "stake": 7,
-  "units": 0.35,
+  "stake": 8,
+  "units": 0.4,
   "rules": "T5",
   "max_pct": 0.515
  },
@@ -106,8 +106,8 @@
   "lab": "Under 218.5",
   "price_pct": 0.515,
   "odds": -106,
-  "stake": 7,
-  "units": 0.35,
+  "stake": 8,
+  "units": 0.4,
   "rules": "P3",
   "max_pct": 0.525
  },
@@ -134,8 +134,8 @@
   "lab": "Under 223.5",
   "price_pct": 0.495,
   "odds": 102,
-  "stake": 7,
-  "units": 0.35,
+  "stake": 8,
+  "units": 0.4,
   "rules": "T2",
   "max_pct": 0.505
  },
@@ -148,9 +148,9 @@
   "lab": "Raptors +15.5",
   "price_pct": 0.525,
   "odds": -111,
-  "stake": 4,
-  "units": 0.2,
-  "rules": "K2",
+  "stake": 2,
+  "units": 0.1,
+  "rules": "K2 (half: Barnes Q)",
   "max_pct": 0.54
  },
  {
@@ -162,8 +162,8 @@
   "lab": "Under 214.5",
   "price_pct": 0.51,
   "odds": -104,
-  "stake": 7,
-  "units": 0.35,
+  "stake": 8,
+  "units": 0.4,
   "rules": "C4+T2+P3",
   "max_pct": 0.52
  },
@@ -176,8 +176,8 @@
   "lab": "Hawks -6.5",
   "price_pct": 0.48,
   "odds": 108,
-  "stake": 7,
-  "units": 0.35,
+  "stake": 8,
+  "units": 0.4,
   "rules": "T5",
   "max_pct": 0.495
  },
@@ -190,8 +190,8 @@
   "lab": "Under 227.5",
   "price_pct": 0.5,
   "odds": 100,
-  "stake": 7,
-  "units": 0.35,
+  "stake": 8,
+  "units": 0.4,
   "rules": "T2",
   "max_pct": 0.51
  },
@@ -204,9 +204,9 @@
   "lab": "Timberwolves -4.5",
   "price_pct": 0.515,
   "odds": -106,
-  "stake": 11,
-  "units": 0.55,
-  "rules": "C2+T5",
+  "stake": 6,
+  "units": 0.3,
+  "rules": "C2+T5 (half: Gobert Q)",
   "max_pct": 0.53
  }
 ]

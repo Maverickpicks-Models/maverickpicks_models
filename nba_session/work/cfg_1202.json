@@ -14,15 +14,21 @@
   "San Antonio Spurs",
   "Minnesota Timberwolves",
   "Sacramento Kings",
-  "New York Knicks",
   "Toronto Raptors",
   "Oklahoma City Thunder",
-  "Orlando Magic"
+  "Orlando Magic",
+  "Philadelphia 76ers",
+  "Detroit Pistons",
+  "Indiana Pacers"
  ],
  "q_half": {
   "Denver Nuggets": "Braun Q",
-  "Detroit Pistons": "Cunningham, Huerter Q",
-  "San Antonio Spurs": "Champagnie Q"
+  "Detroit Pistons": "Huerter Q",
+  "San Antonio Spurs": "Champagnie Q",
+  "Minnesota Timberwolves": "Gobert Q",
+  "Toronto Raptors": "Barnes Q",
+  "LA Clippers": "Hachimura Q",
+  "Phoenix Suns": "Green Q"
  },
  "crafted": {
   "Denver Nuggets|Philadelphia 76ers": {
