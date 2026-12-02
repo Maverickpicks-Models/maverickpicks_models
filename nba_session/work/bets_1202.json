@@ -10,7 +10,7 @@
   "odds": 102,
   "stake": 2,
   "units": 0.1,
-  "rules": "T12 (q_half Braun)",
+  "rules": "T12 (half: Braun Q)",
   "max_pct": 0.51
  },
  {
@@ -38,7 +38,7 @@
   "odds": 104,
   "stake": 8,
   "units": 0.4,
-  "rules": "C4+T1 (v5.5 cut: Cunningham out)",
+  "rules": "C4+T1 (half: Cunningham out)",
   "max_pct": 0.5
  },
  {
