@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-03",
+ "b2b": [],
+ "stars_out": [],
+ "depleted": [],
+ "q_half": {},
+ "crafted": {
+  "Washington Wizards|Miami Heat": {
+   "home_margin": 11.8,
+   "total": 232.3
+  },
+  "Cleveland Cavaliers|Chicago Bulls": {
+   "home_margin": -1.4,
+   "total": 237.7
+  },
+  "Utah Jazz|Portland Trail Blazers": {
+   "home_margin": 10.0,
+   "total": 226.8
+  }
+ },
+ "crafted_picks": {
+  "Washington Wizards|Miami Heat": "MIA -10.5 (bet); Over 231 (no bet)",
+  "Cleveland Cavaliers|Chicago Bulls": "CHI +4.5 (bet); Over 235.5 (bet)",
+  "Utah Jazz|Portland Trail Blazers": "UTA +10.5 (no bet); Over 225.5 (no bet)"
+ }
+}
