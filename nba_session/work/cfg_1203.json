@@ -2,8 +2,13 @@
  "date": "2026-12-03",
  "b2b": [],
  "stars_out": [],
- "depleted": [],
- "q_half": {},
+ "depleted": [
+  "Cleveland Cavaliers",
+  "Chicago Bulls"
+ ],
+ "q_half": {
+  "Cleveland Cavaliers": "Harden Q"
+ },
  "crafted": {
   "Washington Wizards|Miami Heat": {
    "home_margin": 11.8,

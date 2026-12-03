@@ -1,0 +1,49 @@
+{
+ "Washington Wizards|Miami Heat": {
+  "crafted": "CraftedNBA: MIA \u221211.8 \u00b7 O/U 232.3 (picks MIA \u221210.5)",
+  "recs": [
+   [
+    "Spread Miami Heat",
+    [
+     "TEST"
+    ],
+    "$10",
+    "Heat \u221210.5 \u00b7 P1"
+   ]
+  ]
+ },
+ "Cleveland Cavaliers|Chicago Bulls": {
+  "crafted": "CraftedNBA: CLE \u22121.4 \u00b7 O/U 237.7 (picks CHI +4.5)",
+  "recs": [
+   [
+    "Spread Cleveland Cavaliers",
+    [
+     "CORE"
+    ],
+    "$14",
+    "Cavaliers \u22124.5 \u00b7 C2"
+   ],
+   [
+    "Under",
+    [
+     "TEST"
+    ],
+    "$5",
+    "Under 235.5 \u00b7 T2 + T8"
+   ]
+  ]
+ },
+ "Utah Jazz|Portland Trail Blazers": {
+  "crafted": "CraftedNBA: POR \u221210.0 \u00b7 O/U 226.8",
+  "recs": [
+   [
+    "Under",
+    [
+     "TEST"
+    ],
+    "$10",
+    "Under 225.5 \u00b7 T1 + T2"
+   ]
+  ]
+ }
+}

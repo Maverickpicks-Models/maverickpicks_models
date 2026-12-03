@@ -1,0 +1,212 @@
+[
+ {
+  "game": "Washington Wizards|Miami Heat",
+  "tier": "WAS #24 vs MIA #12",
+  "recs": [
+   {
+    "sec": "TEST",
+    "code": "P1 fade 3P-lucky Wizards (luck +0.7, gap +2.8)",
+    "mk": "spread",
+    "side": "home",
+    "lab": "Heat -10.5",
+    "odds": 102,
+    "size": "0.25u"
+   },
+   {
+    "sec": "TEST",
+    "code": "T2 low turnovers",
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 231.5",
+    "odds": -108,
+    "size": "0.25u"
+   },
+   {
+    "sec": "CORE",
+    "code": "C3 ML fav 60%+",
+    "mk": "ml",
+    "side": "home",
+    "lab": "Heat ML",
+    "odds": -388,
+    "size": "risk 0.97u to win 0.25u"
+   },
+   {
+    "sec": "TEST",
+    "code": "P2 better team ML (net +11.3, gap +2.8)",
+    "mk": "ml",
+    "side": "home",
+    "lab": "Heat ML",
+    "odds": -388,
+    "size": "0.25u"
+   }
+  ],
+  "plays": [
+   {
+    "mk": "spread",
+    "side": "home",
+    "lab": "Heat -10.5",
+    "odds": 102,
+    "codes": [
+     "P1"
+    ],
+    "units": "0.5u",
+    "sec": "TEST",
+    "why": "P1 $10"
+   }
+  ],
+  "notes": [
+   "paper (v5.4): K1 Heat -10.5",
+   "paper (v5.6): T2l alone on Under 231.5 (not played)",
+   "paper: C3+P2 on Heat ML (no other rule: not played)"
+  ],
+  "skips": []
+ },
+ {
+  "game": "Cleveland Cavaliers|Chicago Bulls",
+  "tier": "CLE #17 vs CHI #21",
+  "recs": [
+   {
+    "sec": "CORE",
+    "code": "C2 road fav <=4.5",
+    "mk": "spread",
+    "side": "away",
+    "lab": "Cavaliers -4.5",
+    "odds": 106,
+    "size": "0.75u"
+   },
+   {
+    "sec": "TEST",
+    "code": "T2 low turnovers",
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 235.5",
+    "odds": 104,
+    "size": "0.25u"
+   },
+   {
+    "sec": "TEST",
+    "code": "T8 total 235+",
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 235.5",
+    "odds": 104,
+    "size": "0.25u"
+   },
+   {
+    "sec": "CORE",
+    "code": "C3 ML fav 60%+",
+    "mk": "ml",
+    "side": "away",
+    "lab": "Cavaliers ML",
+    "odds": -163,
+    "size": "risk 0.41u to win 0.25u"
+   }
+  ],
+  "plays": [
+   {
+    "mk": "spread",
+    "side": "away",
+    "lab": "Cavaliers -4.5",
+    "odds": 106,
+    "codes": [
+     "C2"
+    ],
+    "units": "0.75u",
+    "sec": "CORE",
+    "why": ""
+   },
+   {
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 235.5",
+    "odds": 104,
+    "codes": [
+     "T2l",
+     "T8"
+    ],
+    "units": "0.25u",
+    "sec": "TEST",
+    "why": "T8 stacked with T2/T3 Unders 2-7"
+   }
+  ],
+  "notes": [
+   "X2 home dog Bulls +4.5 removed (K2 dog we agree)",
+   "X6 (note only since v5.4) C2 road fav <=4.5 (Cavaliers -4.5) is opposite CraftedNBA's pick",
+   "X6 (note only since v5.4) C3 ML fav 60%+ (Cavaliers ML) is opposite CraftedNBA's pick",
+   "paper: C3 on Cavaliers ML (no other rule: not played)"
+  ],
+  "skips": []
+ },
+ {
+  "game": "Utah Jazz|Portland Trail Blazers",
+  "tier": "UTA #25 vs POR #3",
+  "recs": [
+   {
+    "sec": "TEST",
+    "code": "T5 top-10 vs bottom-10",
+    "mk": "spread",
+    "side": "home",
+    "lab": "Blazers -10.5",
+    "odds": -102,
+    "size": "0.25u"
+   },
+   {
+    "sec": "TEST",
+    "code": "T1 juiced Over",
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 225.5",
+    "odds": 108,
+    "size": "0.25u"
+   },
+   {
+    "sec": "TEST",
+    "code": "T2 low turnovers",
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 225.5",
+    "odds": 108,
+    "size": "0.25u"
+   },
+   {
+    "sec": "CORE",
+    "code": "C3 ML fav 60%+",
+    "mk": "ml",
+    "side": "home",
+    "lab": "Blazers ML",
+    "odds": -376,
+    "size": "risk 0.94u to win 0.25u"
+   },
+   {
+    "sec": "TEST",
+    "code": "P2 better team ML (net +13.1, gap +4.5)",
+    "mk": "ml",
+    "side": "home",
+    "lab": "Blazers ML",
+    "odds": -376,
+    "size": "0.25u"
+   }
+  ],
+  "plays": [
+   {
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 225.5",
+    "odds": 108,
+    "codes": [
+     "T1",
+     "T2l"
+    ],
+    "units": "0.5u",
+    "sec": "TEST",
+    "why": "stacked totals: no extra size"
+   }
+  ],
+  "notes": [
+   "C1 paper only: Blazers -10.5 is a 10+ point favorite",
+   "paper (v5.6): T5 alone on Blazers -10.5 (not played)",
+   "paper: C3+P2 on Blazers ML (no other rule: not played)"
+  ],
+  "skips": []
+ }
+]

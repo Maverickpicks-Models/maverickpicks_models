@@ -1,0 +1,62 @@
+[
+ {
+  "date": "2026-12-03",
+  "aw": "Washington Wizards",
+  "hm": "Miami Heat",
+  "market": "Spread",
+  "side": "Home",
+  "lab": "Heat -10.5",
+  "price_pct": 0.495,
+  "odds": 102,
+  "stake": 10,
+  "units": 0.5,
+  "rules": "P1",
+  "max_pct": 0.51,
+  "tier": "TEST"
+ },
+ {
+  "date": "2026-12-03",
+  "aw": "Cleveland Cavaliers",
+  "hm": "Chicago Bulls",
+  "market": "Spread",
+  "side": "Away",
+  "lab": "Cavaliers -4.5",
+  "price_pct": 0.485,
+  "odds": 106,
+  "stake": 14,
+  "units": 0.7,
+  "rules": "C2 (Harden Q: $7 if unknown, pass if out)",
+  "max_pct": 0.5,
+  "tier": "CORE"
+ },
+ {
+  "date": "2026-12-03",
+  "aw": "Cleveland Cavaliers",
+  "hm": "Chicago Bulls",
+  "market": "Total",
+  "side": "Under",
+  "lab": "Under 235.5",
+  "price_pct": 0.49,
+  "odds": 104,
+  "stake": 5,
+  "units": 0.25,
+  "rules": "T2+T8",
+  "max_pct": 0.5,
+  "tier": "TEST"
+ },
+ {
+  "date": "2026-12-03",
+  "aw": "Utah Jazz",
+  "hm": "Portland Trail Blazers",
+  "market": "Total",
+  "side": "Under",
+  "lab": "Under 225.5",
+  "price_pct": 0.48,
+  "odds": 108,
+  "stake": 10,
+  "units": 0.5,
+  "rules": "T1+T2",
+  "max_pct": 0.49,
+  "tier": "TEST"
+ }
+]
