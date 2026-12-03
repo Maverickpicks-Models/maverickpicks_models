@@ -205,6 +205,9 @@ for g in D:
             notes.append(f"paper: {'+'.join(rc(r) for r in gone)} on {gone[0]['lab']}" + ('' if rows else ' (no other rule: not played)'))
             if not rows: continue
         codes=[rc(r) for r in rows]; secs={r['sec'] for r in rows}
+        # v5.6 (12/3): T2 alone (live 3-9, -51%) and T5 alone (0-3) to paper; both still count as a second rule
+        if set(codes) <= {'T2l','T2h'} or set(codes)=={'T5'}:
+            notes.append(f"paper (v5.6): {'+'.join(codes)} alone on {rows[0]['lab']} (not played)"); continue
         why=[]
         if mk=='ml':
             p2=0.25 if 'P2' in codes else 0
