@@ -18,6 +18,7 @@ Continues `nba-daily-log.md` (10/31-11/17). From 11/18 every bet is sized in dol
 | 11/29 | 14 | 4-10 | $175 | −$59.94 (−3.00u) | $970.34 | X6 passed two winners (Lakers −4.5, Hawks +5.5); K1 sides 0-3 |
 | 11/30 | 14 | 10-4 | $125 | +$63.65 (+3.18u) | $1,033.65 (from the $970 rebase) | first v5.4 night; $19 unit; user fills incl. a $14 DEN/DET spread (row 362, not carded) |
 | 12/1 | 12 | 5-7 | $110 | −$22.69 (−1.13u) | $1,010.96 | Bulls +8.5 and Wolves +2.5 won; TOR/HOU C4 Under and both MLs lost |
+| 12/2 | 14 | 7-7 | $112 | +$17.34 (+0.87u) | $1,028.30 | first v5.5 night; Unders 4-3 +$17.68, spreads 3-4 −$0.35; T5 0-3 |
 
 Week of 11/18 (5 nights): 22-27 on graded bets, −$82.80 on $1,000 (−8.3%). User's Novig balance 11/23: $989 (rebased). Week of 11/23: 16-15 real, +$42.41 (11/23 +$39.97, 11/27 +$2.44); plus 11/25 paper 11-6, +$11.28. Season tracker after 11/30 per the user's workbook (incl. row 362) (includes the 11/25 paper rows).
 
@@ -398,3 +399,41 @@ Night 5-7, −$22.69 on $110 (Tracking rows 373-384). Tracked bankroll $1,010.96
 - **CEO proposal (v5.5, awaiting user approval):**
   1. All moneyline rules (C3, P2) to paper. They're the worst market, −$60 on 15 bets.
   2. C4 Under at $10 when either team is missing **any** 30+ mpg starter (v5.4 used two or more).
+
+## 2026-12-02 (Wed) · 11 games · Rulebook v5.5 (first night) · $19 unit
+Inputs:
+- **Workbook:** user's 12/1 workbook (`in1201/s3.xlsx`).
+- **Injuries:** 12/1 6:15 PM report (12/2 section), then official 5:45, 6:30 and 7:15 PM reports.
+- **Prices and CraftedNBA:** Novig 5:49-5:53 PM; CraftedNBA 5:54 PM.
+- **Back-to-back:** IND, MEM, TOR, MIN, LAC, NYK, PHX.
+- **Sizing:** $154 flagged, scaled to the $116 cap. Half stakes: Nuggets (Braun Q), Wolves (Gobert Q); MEM/DET C4 Under at half (Cunningham out, v5.5). Raptors +15.5 ($2, K2) dropped at 7:15 when Barnes was ruled out. Card $112, 14 bets.
+- **Fills:** user played every recommendation at the carded size.
+- **Graphic cards:** first night with the v7 cards (`cards_1202/`).
+
+Scores: DEN 103-119 PHI (222), MEM 89-97 DET (186), CHA 99-105 BOS (204), NYK 103-114 MIL (217), LAL 129-123 NOP (252), ORL 104-96 DAL (200), BKN 119-111 OKC (230), TOR 109-120 SAS (229), IND 127-119 ATL (246), SAC 101-116 PHX (217), MIN 124-122 LAC (246).
+
+| Bet | Rules | Stake | Price | Result | P/L |
+|---|---|---|---|---|---|
+| Nuggets −8.5 (half) | T12 | $2 | 49.5% (+102) | L (lost by 16) | −$2.00 |
+| DEN/PHI Under 227.5 | T1+T2 | $8 | 48.5% (+106) | W (222) | +$8.49 |
+| MEM/DET Under 214.5 (half) | C4+T1 | $8 | 49% (+104) | W (186) | +$8.33 |
+| Hornets +12.5 | C1+P1 | $16 | 50.5% (−102) | W (lost by 6) | +$15.68 |
+| NYK/MIL Under 222.5 | T1+T2+T3+P3 | $16 | 48% (+108) | W (217) | +$17.33 |
+| Lakers −8.5 | T5 | $8 | 50% (+100) | L (won by 6) | −$8.00 |
+| Magic +1.5 | K2 | $4 | 53% (−113) | W (won by 8) | +$3.55 |
+| ORL/DAL Under 218.5 | P3 | $8 | 51.5% (−106) | W (200) | +$7.53 |
+| Nets +11.5 | T12 | $4 | 47.5% (+111) | W (won outright) | +$4.42 |
+| BKN/OKC Under 223.5 | T2 | $8 | 49.5% (+102) | L (230) | −$8.00 |
+| TOR/SAS Under 214.5 | C4+T2+P3 | $8 | 51% (−104) | L (229) | −$8.00 |
+| Hawks −6.5 | T5 | $8 | 48% (+108) | L (lost by 8) | −$8.00 |
+| IND/ATL Under 227.5 | T2 | $8 | 50% (+100) | L (246) | −$8.00 |
+| Timberwolves −4.5 (half) | C2+T5 | $6 | 51.5% (−106) | L (won by 2) | −$6.00 |
+
+Night 7-7, +$17.34 on $112 (Tracking rows 385-399; row 398 SAC/PHX no play). Tracked bankroll $1,028.30. Dropped Raptors +15.5 would have won (+$1.81).
+- **Good:** the biggest stakes won. Hornets +12.5 (C1+P1) covered by 6.5, and the NYK/MIL Under (four rules) won by 5.5. P1 is now 11-3 live. T1 went 3-0.
+- **Bad:** T5 (model favorite we back by 5+ points) went 0-3. Lakers won by 6 at −8.5; Wolves won by 2 at −4.5.
+- **Ugly:** single-rule T2 Unders. BKN/OKC and IND/ATL lost by 6.5 and 18.5.
+- **v5.5 check:** the half-size MEM/DET C4 Under won (186); the half-size TOR/SAS C4 Under lost. No moneylines bet (ML rules on paper): Knicks (won by −11, would have lost), Hawks (lost), Nuggets (lost) — paper saved ≈ $20.
+- **Real bets since 11/18, by rule (tracker, ex-11/25 paper, ex-user rows):** P1 11-3 (+69%), T8 4-1, K2 7-5 (+36%), T1 11-8 (+27%), T12 8-7 (+22%), C2 8-6 (+19%), P3 13-9 (+13%), C1 8-7 (+12%), C4 8-5 (+3%), T3 8-6 (+2%); T5 3-7 (−15%), T2 16-21 (−15%), K1 5-11, T6 4-6, C3 2-2, T10 2-7, P2 1-3, T11 0-6, T7 0-4. All 67-72, −3%.
+- **Split that matters:** T2 alone 3-9 (−51%, −$55); T2 with another rule 13-12 (−1%). T5 alone 0-3 (−$26); T5 with another rule 3-4 (+13%).
+- **CEO proposal (v5.6, awaiting user approval):** T2 and T5 stop being bets on their own. They still count as a second rule (stacked with T1, C2 and so on), but a bet whose only rule is T2 or T5 goes on paper.
