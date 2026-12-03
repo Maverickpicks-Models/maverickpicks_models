@@ -433,7 +433,7 @@ Night 7-7, +$17.34 on $112 (Tracking rows 385-399; row 398 SAC/PHX no play). Tra
 - **Good:** the biggest stakes won. Hornets +12.5 (C1+P1) covered by 6.5, and the NYK/MIL Under (four rules) won by 5.5. P1 is now 11-3 live. T1 went 3-0.
 - **Bad:** T5 (model favorite we back by 5+ points) went 0-3. Lakers won by 6 at −8.5; Wolves won by 2 at −4.5.
 - **Ugly:** single-rule T2 Unders. BKN/OKC and IND/ATL lost by 6.5 and 18.5.
-- **v5.5 check:** the half-size MEM/DET C4 Under won (186); the half-size TOR/SAS C4 Under lost. No moneylines bet (ML rules on paper): Knicks (won by −11, would have lost), Hawks (lost), Nuggets (lost) — paper saved ≈ $20.
+- **v5.5 check:** the half-size MEM/DET C4 Under won (186); the half-size TOR/SAS C4 Under lost. No moneylines bet (ML rules on paper). Paper MLs went 2-3: the Nuggets (71.5%), Knicks (73.5%) and Hawks (68.5%) lost; the Pistons and Timberwolves won.
 - **Real bets since 11/18, by rule (tracker, ex-11/25 paper, ex-user rows):** P1 11-3 (+69%), T8 4-1, K2 7-5 (+36%), T1 11-8 (+27%), T12 8-7 (+22%), C2 8-6 (+19%), P3 13-9 (+13%), C1 8-7 (+12%), C4 8-5 (+3%), T3 8-6 (+2%); T5 3-7 (−15%), T2 16-21 (−15%), K1 5-11, T6 4-6, C3 2-2, T10 2-7, P2 1-3, T11 0-6, T7 0-4. All 67-72, −3%.
 - **Split that matters:** T2 alone 3-9 (−51%, −$55); T2 with another rule 13-12 (−1%). T5 alone 0-3 (−$26); T5 with another rule 3-4 (+13%).
 - **CEO proposal (v5.6, awaiting user approval):** T2 and T5 stop being bets on their own. They still count as a second rule (stacked with T1, C2 and so on), but a bet whose only rule is T2 or T5 goes on paper.
