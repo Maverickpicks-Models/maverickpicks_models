@@ -11,14 +11,15 @@ from dataclasses import dataclass, field
 
 from .nhl_model import Model, american, cross_prop_gap, ev, no_vig, payout
 
-RULEBOOK = "nhl-2026-12-01"
+RULEBOOK = "nhl-2026-12-04"
 CORE_RULES = {"A", "B", "D", "E", "X", "HU"}
 
 # ---- bankroll plan (Nov 18, 2026; re-sized Nov 23 at $972: UU and BB cut to $5): $1,000, quarter-Kelly on shrunk rule edges. Tracker units = $10.
 BANKROLL = 1000
 # Dec 1 review (live since Nov 18): E 6-10 (-46% ROI; 0-4 at -125 or shorter) -> track only;
 # D 3-7 and OD 10-14 -> $5; GU 13-13 (flat) -> $7.50. Overs 24-33 (-$97), unders 41-29 (+$56).
-STAKE = {"XM": 20, "HU": 15, "X-under": 15, "GU": 7.5, "UU": 5, "BB": 5, "OD": 5, "D": 5,
+# Dec 4: GU 24-25 since Nov 1 (-$20.50), 1-4 on Dec 3 -> $5.
+STAKE = {"XM": 20, "HU": 15, "X-under": 15, "GU": 5, "UU": 5, "BB": 5, "OD": 5, "D": 5,
          "B": 5, "A": 5, "RF": 5, "XMB": 5}
 # XMB = XM measured against the books' team totals (Novig team totals are not in the odds feed). XM was found on
 # Novig's thin team totals, so the book-priced version is tracked separately at a small stake until it proves itself.
