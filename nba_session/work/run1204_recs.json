@@ -1,0 +1,122 @@
+[
+ {
+  "game": "Philadelphia 76ers|Atlanta Hawks",
+  "tier": "PHI #11 vs ATL #9",
+  "recs": [
+   {
+    "sec": "CORE",
+    "code": "C2 road fav <=4.5",
+    "mk": "spread",
+    "side": "away",
+    "lab": "76ers -1.5",
+    "odds": 100,
+    "size": "0.75u"
+   },
+   {
+    "sec": "TEST",
+    "code": "T1 juiced Over",
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 225.5",
+    "odds": 100,
+    "size": "0.25u"
+   },
+   {
+    "sec": "TEST",
+    "code": "T2 low turnovers",
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 225.5",
+    "odds": 100,
+    "size": "0.25u"
+   },
+   {
+    "sec": "TEST",
+    "code": "T3 fav TT U + dog TT O",
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 225.5",
+    "odds": 100,
+    "size": "0.25u"
+   },
+   {
+    "sec": "TEST",
+    "code": "T10 ML fav spread <=4.5",
+    "mk": "ml",
+    "side": "away",
+    "lab": "76ers ML",
+    "odds": -113,
+    "size": "0.5u"
+   }
+  ],
+  "plays": [
+   {
+    "mk": "spread",
+    "side": "away",
+    "lab": "76ers -1.5",
+    "odds": 100,
+    "codes": [
+     "C2"
+    ],
+    "units": "0.75u",
+    "sec": "CORE",
+    "why": ""
+   },
+   {
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 225.5",
+    "odds": 100,
+    "codes": [
+     "T1",
+     "T2l",
+     "T3"
+    ],
+    "units": "0.5u",
+    "sec": "TEST",
+    "why": "stacked totals: no extra size"
+   }
+  ],
+  "notes": [
+   "X2 home dog Hawks +1.5 removed (C1 model 3-6 off)",
+   "X2 home dog Hawks +1.5 removed (K2 dog we agree)",
+   "X2 home dog Hawks +1.5 removed (P1 fade 3P-lucky 76ers (luck +0.6, gap +5.8))",
+   "X6 (note only since v5.4) C2 road fav <=4.5 (76ers -1.5) is opposite CraftedNBA's pick",
+   "X6 (note only since v5.4) T10 ML fav spread <=4.5 (76ers ML) is opposite CraftedNBA's pick",
+   "paper: T10 on 76ers ML (no other rule: not played)"
+  ],
+  "skips": []
+ },
+ {
+  "game": "San Antonio Spurs|Dallas Mavericks",
+  "tier": "SAS #4 vs DAL #15",
+  "recs": [
+   {
+    "sec": "TEST",
+    "code": "T2 low turnovers",
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 224.5",
+    "odds": 100,
+    "size": "0.25u"
+   },
+   {
+    "sec": "TEST",
+    "code": "P2 better team ML (net +12.7, gap +2.1)",
+    "mk": "ml",
+    "side": "away",
+    "lab": "Spurs ML",
+    "odds": -300,
+    "size": "0.25u"
+   }
+  ],
+  "plays": [],
+  "notes": [
+   "C3 v5: ML favorite at 74% no-vig not played (65-75% leak, -6.7%)",
+   "paper (v5.4): K1 Spurs -8.5",
+   "paper (v5.6): T2l alone on Under 224.5 (not played)",
+   "paper: P2 on Spurs ML (no other rule: not played)"
+  ],
+  "skips": []
+ }
+]

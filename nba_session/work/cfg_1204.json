@@ -1,0 +1,17 @@
+{
+ "date": "2026-12-04",
+ "b2b": [],
+ "stars_out": [],
+ "depleted": [],
+ "q_half": {},
+ "crafted": {
+  "Philadelphia 76ers|Atlanta Hawks": {
+   "home_margin": 0.7,
+   "total": 230.5
+  },
+  "San Antonio Spurs|Dallas Mavericks": {
+   "home_margin": -11.8,
+   "total": 224.6
+  }
+ }
+}

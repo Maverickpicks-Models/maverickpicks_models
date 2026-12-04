@@ -1,0 +1,32 @@
+[
+ {
+  "date": "2026-12-04",
+  "aw": "Philadelphia 76ers",
+  "hm": "Atlanta Hawks",
+  "market": "Spread",
+  "side": "Away",
+  "lab": "76ers -1.5",
+  "price_pct": 0.5,
+  "odds": 100,
+  "stake": 14,
+  "units": 0.7,
+  "rules": "C2",
+  "max_pct": 0.515,
+  "tier": "CORE"
+ },
+ {
+  "date": "2026-12-04",
+  "aw": "Philadelphia 76ers",
+  "hm": "Atlanta Hawks",
+  "market": "Total",
+  "side": "Under",
+  "lab": "Under 225.5",
+  "price_pct": 0.5,
+  "odds": 100,
+  "stake": 10,
+  "units": 0.5,
+  "rules": "T1+T2+T3",
+  "max_pct": 0.51,
+  "tier": "TEST"
+ }
+]

@@ -1,0 +1,27 @@
+{
+ "Philadelphia 76ers|Atlanta Hawks": {
+  "crafted": "CraftedNBA: ATL \u22120.7 \u00b7 O/U 230.5",
+  "recs": [
+   [
+    "Spread Philadelphia 76ers",
+    [
+     "CORE"
+    ],
+    "$14",
+    "76ers \u22121.5 \u00b7 C2"
+   ],
+   [
+    "Under",
+    [
+     "TEST"
+    ],
+    "$10",
+    "Under 225.5 \u00b7 T1 + T2 + T3"
+   ]
+  ]
+ },
+ "San Antonio Spurs|Dallas Mavericks": {
+  "crafted": "CraftedNBA: SAS \u221211.8 \u00b7 O/U 224.6",
+  "recs": []
+ }
+}
