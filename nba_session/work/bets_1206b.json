@@ -1,0 +1,17 @@
+[
+ {
+  "date": "2026-12-06",
+  "aw": "Milwaukee Bucks",
+  "hm": "Utah Jazz",
+  "market": "Total",
+  "side": "Over",
+  "lab": "Over 230.5",
+  "price_pct": 0.49,
+  "odds": 104,
+  "stake": 19,
+  "units": 0.95,
+  "rules": "C4",
+  "max_pct": 0.5,
+  "tier": "CORE"
+ }
+]
