@@ -1,0 +1,23 @@
+{
+ "Phoenix Suns|Houston Rockets": {
+  "crafted": "CraftedNBA: HOU \u221210.0 \u00b7 O/U 221.6 (picks HOU \u22129.5)",
+  "recs": [
+   [
+    "Spread Phoenix Suns",
+    [
+     "TEST"
+    ],
+    "$10",
+    "Suns +9.5 \u00b7 P1"
+   ],
+   [
+    "Under",
+    [
+     "CORE"
+    ],
+    "$19",
+    "Under 220.5 \u00b7 C4 + T2 + P3"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,77 @@
+[
+ {
+  "game": "Phoenix Suns|Houston Rockets",
+  "tier": "PHX #19 vs HOU #1",
+  "recs": [
+   {
+    "sec": "TEST",
+    "code": "P1 fade 3P-lucky Rockets (luck +5.1, gap +2.6)",
+    "mk": "spread",
+    "side": "away",
+    "lab": "Suns +9.5",
+    "odds": 104,
+    "size": "0.25u"
+   },
+   {
+    "sec": "CORE",
+    "code": "C4 fade model total 6+",
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 220.5",
+    "odds": -113,
+    "size": "0.25u"
+   },
+   {
+    "sec": "TEST",
+    "code": "T2 low turnovers",
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 220.5",
+    "odds": -113,
+    "size": "0.25u"
+   },
+   {
+    "sec": "TEST",
+    "code": "P3 slow-pace Under (pace -2.8)",
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 220.5",
+    "odds": -113,
+    "size": "0.25u"
+   }
+  ],
+  "plays": [
+   {
+    "mk": "spread",
+    "side": "away",
+    "lab": "Suns +9.5",
+    "odds": 104,
+    "codes": [
+     "P1"
+    ],
+    "units": "0.5u",
+    "sec": "TEST",
+    "why": "P1 $10"
+   },
+   {
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 220.5",
+    "odds": -113,
+    "codes": [
+     "C4",
+     "T2l",
+     "P3"
+    ],
+    "units": "1.5u",
+    "sec": "CORE",
+    "why": "stacked totals: no extra size; plus $10 for P3"
+   }
+  ],
+  "notes": [
+   "C3 v5: ML favorite with a 9.5-pt spread not played (5-9.5 favorites leak)",
+   "T7 paper (11/23, 0-5 live): both TT Overs (104.5/114.5)"
+  ],
+  "skips": []
+ }
+]

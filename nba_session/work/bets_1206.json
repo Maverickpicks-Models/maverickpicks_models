@@ -1,0 +1,32 @@
+[
+ {
+  "date": "2026-12-06",
+  "aw": "Phoenix Suns",
+  "hm": "Houston Rockets",
+  "market": "Spread",
+  "side": "Away",
+  "lab": "Suns +9.5",
+  "price_pct": 0.49,
+  "odds": 104,
+  "stake": 10,
+  "units": 0.5,
+  "rules": "P1",
+  "max_pct": 0.505,
+  "tier": "TEST"
+ },
+ {
+  "date": "2026-12-06",
+  "aw": "Phoenix Suns",
+  "hm": "Houston Rockets",
+  "market": "Total",
+  "side": "Under",
+  "lab": "Under 220.5",
+  "price_pct": 0.53,
+  "odds": -113,
+  "stake": 19,
+  "units": 0.95,
+  "rules": "C4+T2+P3",
+  "max_pct": 0.54,
+  "tier": "CORE"
+ }
+]
