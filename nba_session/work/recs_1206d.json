@@ -1,0 +1,23 @@
+{
+ "Washington Wizards|New York Knicks": {
+  "crafted": "CraftedNBA: not captured",
+  "recs": [
+   [
+    "Spread New York Knicks",
+    [
+     "TEST"
+    ],
+    "$15",
+    "Knicks \u22129.5 \u00b7 P1 + T5"
+   ],
+   [
+    "Under",
+    [
+     "TEST"
+    ],
+    "$14",
+    "Under 216.5 \u00b7 T2 + P3"
+   ]
+  ]
+ }
+}

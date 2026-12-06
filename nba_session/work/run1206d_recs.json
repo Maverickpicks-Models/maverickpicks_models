@@ -1,0 +1,87 @@
+[
+ {
+  "game": "Washington Wizards|New York Knicks",
+  "tier": "WAS #24 vs NYK #10",
+  "recs": [
+   {
+    "sec": "TEST",
+    "code": "T5 top-10 vs bottom-10",
+    "mk": "spread",
+    "side": "home",
+    "lab": "Knicks -9.5",
+    "odds": 104,
+    "size": "0.25u"
+   },
+   {
+    "sec": "TEST",
+    "code": "P1 fade 3P-lucky Wizards (luck +0.7, gap +1.9)",
+    "mk": "spread",
+    "side": "home",
+    "lab": "Knicks -9.5",
+    "odds": 104,
+    "size": "0.25u"
+   },
+   {
+    "sec": "TEST",
+    "code": "T2 low turnovers",
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 216.5",
+    "odds": 100,
+    "size": "0.25u"
+   },
+   {
+    "sec": "TEST",
+    "code": "P3 slow-pace Under (pace -4.3)",
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 216.5",
+    "odds": 100,
+    "size": "0.25u"
+   },
+   {
+    "sec": "TEST",
+    "code": "P2 better team ML (net +9.7, gap +1.9)",
+    "mk": "ml",
+    "side": "home",
+    "lab": "Knicks ML",
+    "odds": -335,
+    "size": "0.25u"
+   }
+  ],
+  "plays": [
+   {
+    "mk": "spread",
+    "side": "home",
+    "lab": "Knicks -9.5",
+    "odds": 104,
+    "codes": [
+     "T5",
+     "P1"
+    ],
+    "units": "1u",
+    "sec": "TEST",
+    "why": "plus $10 for P1"
+   },
+   {
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 216.5",
+    "odds": 100,
+    "codes": [
+     "T2l",
+     "P3"
+    ],
+    "units": "1u",
+    "sec": "TEST",
+    "why": "stacked totals: no extra size; plus $10 for P3"
+   }
+  ],
+  "notes": [
+   "C3 v5: ML favorite with a 9.5-pt spread not played (5-9.5 favorites leak)",
+   "T7 paper (11/23, 0-5 live): both TT Overs (100.5/113.5)",
+   "paper: P2 on Knicks ML (no other rule: not played)"
+  ],
+  "skips": []
+ }
+]
