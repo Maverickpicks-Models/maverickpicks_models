@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-06",
+ "b2b": [],
+ "stars_out": [],
+ "depleted": [
+  "Minnesota Timberwolves",
+  "Oklahoma City Thunder",
+  "Sacramento Kings"
+ ],
+ "q_half": {},
+ "crafted": {
+  "LA Clippers|Minnesota Timberwolves": {
+   "home_margin": 7.5,
+   "total": 225.0
+  },
+  "Los Angeles Lakers|Oklahoma City Thunder": {
+   "home_margin": -0.9,
+   "total": 226.0
+  },
+  "Sacramento Kings|Denver Nuggets": {
+   "home_margin": 16.4,
+   "total": 228.3
+  }
+ }
+}

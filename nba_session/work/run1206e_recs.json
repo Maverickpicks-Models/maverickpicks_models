@@ -1,0 +1,136 @@
+[
+ {
+  "game": "LA Clippers|Minnesota Timberwolves",
+  "tier": "LAC #26 vs MIN #2",
+  "recs": [
+   {
+    "sec": "TEST",
+    "code": "T5 top-10 vs bottom-10",
+    "mk": "spread",
+    "side": "home",
+    "lab": "Timberwolves -6.5",
+    "odds": 100,
+    "size": "0.25u"
+   },
+   {
+    "sec": "TEST",
+    "code": "P2 better team ML (net +14.1, gap +9.6)",
+    "mk": "ml",
+    "side": "home",
+    "lab": "Timberwolves ML",
+    "odds": -233,
+    "size": "0.25u"
+   }
+  ],
+  "plays": [],
+  "notes": [
+   "C3 v5: ML favorite at 69% no-vig not played (65-75% leak, -6.7%)",
+   "paper (v5.4): K1 Timberwolves -6.5",
+   "X1 model -9.5 off the spread: no model spread play",
+   "paper (v5.6): T5 alone on Timberwolves -6.5 (not played)",
+   "paper: P2 on Timberwolves ML (no other rule: not played)"
+  ],
+  "skips": []
+ },
+ {
+  "game": "Los Angeles Lakers|Oklahoma City Thunder",
+  "tier": "LAL #6 vs OKC #13",
+  "recs": [
+   {
+    "sec": "CRAFTED",
+    "code": "K2 dog we agree",
+    "mk": "spread",
+    "side": "away",
+    "lab": "Lakers +1.5",
+    "odds": -104,
+    "size": "0.5u"
+   },
+   {
+    "sec": "TEST",
+    "code": "T1 juiced Over",
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 222.5",
+    "odds": 104,
+    "size": "0.25u"
+   }
+  ],
+  "plays": [
+   {
+    "mk": "spread",
+    "side": "away",
+    "lab": "Lakers +1.5",
+    "odds": -104,
+    "codes": [
+     "K2"
+    ],
+    "units": "0.25u",
+    "sec": "CRAFTED",
+    "why": ""
+   },
+   {
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 222.5",
+    "odds": 104,
+    "codes": [
+     "T1"
+    ],
+    "units": "0.5u",
+    "sec": "TEST",
+    "why": ""
+   }
+  ],
+  "notes": [
+   "X6 (note only since v5.4) T11 home fav <=4.5 (Thunder -1.5) is opposite CraftedNBA's pick",
+   "X6 (note only since v5.4) T10 ML fav spread <=4.5 (Thunder ML) is opposite CraftedNBA's pick",
+   "test T11 home fav <=4.5 (Thunder -1.5) dropped: opposite a core/CraftedNBA play",
+   "X8 Thunder ML passed: a spread rule backs the other team (ML 16-8, -10% ROI in that spot)"
+  ],
+  "skips": []
+ },
+ {
+  "game": "Sacramento Kings|Denver Nuggets",
+  "tier": "SAC #30 vs DEN #14",
+  "recs": [
+   {
+    "sec": "TEST",
+    "code": "T1 juiced Over",
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 229.5",
+    "odds": 113,
+    "size": "0.25u"
+   },
+   {
+    "sec": "TEST",
+    "code": "T2 low turnovers",
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 229.5",
+    "odds": 113,
+    "size": "0.25u"
+   }
+  ],
+  "plays": [
+   {
+    "mk": "total",
+    "side": "under",
+    "lab": "Under 229.5",
+    "odds": 113,
+    "codes": [
+     "T1",
+     "T2l"
+    ],
+    "units": "0.5u",
+    "sec": "TEST",
+    "why": "stacked totals: no extra size"
+   }
+  ],
+  "notes": [
+   "X7 ML favorite Nuggets -809 is over 87% no-vig: pass",
+   "paper (v5.4): K1 Nuggets -14.5"
+  ],
+  "skips": []
+ }
+]

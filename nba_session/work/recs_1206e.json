@@ -1,0 +1,40 @@
+{
+ "LA Clippers|Minnesota Timberwolves": {
+  "crafted": "CraftedNBA: MIN \u22127.5 \u00b7 O/U 225.0",
+  "recs": []
+ },
+ "Los Angeles Lakers|Oklahoma City Thunder": {
+  "crafted": "CraftedNBA: LAL \u22120.9 \u00b7 O/U 226.0",
+  "recs": [
+   [
+    "Spread Los Angeles Lakers",
+    [
+     "CRAFTED"
+    ],
+    "$4",
+    "Lakers +1.5 \u00b7 K2"
+   ],
+   [
+    "Under",
+    [
+     "TEST"
+    ],
+    "$8",
+    "Under 222.5 \u00b7 T1"
+   ]
+  ]
+ },
+ "Sacramento Kings|Denver Nuggets": {
+  "crafted": "CraftedNBA: DEN \u221216.4 \u00b7 O/U 228.3",
+  "recs": [
+   [
+    "Under",
+    [
+     "TEST"
+    ],
+    "$8",
+    "Under 229.5 \u00b7 T1 + T2"
+   ]
+  ]
+ }
+}
