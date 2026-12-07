@@ -189,7 +189,8 @@ for g in D:
         if sp_sides and r['side'] not in sp_sides:
             final.remove(r); notes.append(f"X8 {r['lab']} passed: a spread rule backs the other team (ML 16-8, -10% ROI in that spot)")
     # PRICING v4 (11/16): units from shrunk backtest ROI (ROI x n/(n+40)); see Rules tab
-    PAPER53={'T11','T10','T6','K1','C3','P2'}   # T10 = the ML twin of T11 (live 5-7, -25%; 3-7 since 11/18); v5.4 11/30: K1 5-11 live
+    PAPER53={'T11','T10','T6','K1','C3','P2','T2l','T2h'}   # v5.7 12/7: T2 retired (live 19-25, -21%; Unders with T2 18-22 vs without 16-7)
+      # T10 = the ML twin of T11 (live 5-7, -25%; 3-7 since 11/18); v5.4 11/30: K1 5-11 live
     UN={'C1':0.75,'C2':0.75,'C4':1.0,'K1':0.5,'K2':0.25,'K3':0.25,'T1':0.5,'T2h':0.5,'T2l':0.5,'T3':0.5,'T4':0.25,'T5':0.5,'T6':0.25,'T7':0.25,'T8':0.25,'T9':0.5,'T10':0.5,'T11':0.5,'T12':0.25}
     CAP={'CORE':1.0,'CRAFTED':0.75,'TEST':0.5}; TIERS=[0.25,0.5,0.75,1.0]
     def rc(r):

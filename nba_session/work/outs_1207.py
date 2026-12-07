@@ -1,0 +1,2 @@
+# 12/7 5:15 PM report
+OUTS={'Giannis Antetokounmpo': 0.5, 'Johnny Furphy': 1, 'Quenton Jackson': 1, 'Ben Sheppard': 1, 'Kon Knueppel': 1, 'Coby White': 0.5, 'RJ Barrett': 0.5, 'Trayce Jackson-Davis': 1, 'Kawhi Leonard': 1, 'Nolan Traore': 1, 'Moritz Wagner': 1, 'Norman Powell': 1, 'Caleb Wilson': 1, 'Jimmy Butler III': 1, 'Stephen Curry': 0.5, 'Moses Moody': 1, 'Gary Payton II': 1, 'Kristaps Porzingis': 1, 'Bennedict Mathurin': 1, 'Karlo Matkovic': 1}

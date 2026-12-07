@@ -119,17 +119,17 @@
     "lab": "Under 229.5",
     "odds": 113,
     "codes": [
-     "T1",
-     "T2l"
+     "T1"
     ],
     "units": "0.5u",
     "sec": "TEST",
-    "why": "stacked totals: no extra size"
+    "why": ""
    }
   ],
   "notes": [
    "X7 ML favorite Nuggets -809 is over 87% no-vig: pass",
-   "paper (v5.4): K1 Nuggets -14.5"
+   "paper (v5.4): K1 Nuggets -14.5",
+   "paper: T2l on Under 229.5"
   ],
   "skips": []
  }

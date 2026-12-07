@@ -19,6 +19,10 @@ Continues `nba-daily-log.md` (10/31-11/17). From 11/18 every bet is sized in dol
 | 11/30 | 14 | 10-4 | $125 | +$63.65 (+3.18u) | $1,033.65 (from the $970 rebase) | first v5.4 night; $19 unit; user fills incl. a $14 DEN/DET spread (row 362, not carded) |
 | 12/1 | 12 | 5-7 | $110 | −$22.69 (−1.13u) | $1,010.96 | Bulls +8.5 and Wolves +2.5 won; TOR/HOU C4 Under and both MLs lost |
 | 12/2 | 14 | 7-7 | $112 | +$17.34 (+0.87u) | $1,028.30 | first v5.5 night; Unders 4-3 +$17.68, spreads 3-4 −$0.35; T5 0-3 |
+| 12/3 | 4 | 2-2 | $39 | +$0.04 | $1,028.34 | fills not confirmed (Cavs logged at $14) |
+| 12/4 | 2 | 1-1 | $24 | −$4.00 (−0.20u) | $1,024.34 | NBA Cup QF; fills not confirmed |
+| 12/5 | 0 | – | – | – (not carded) | $1,024.34 | – |
+| 12/6 | 9 | 3-6 | $116 | −$52.35 (−2.62u) | $971.99 | user played all; Unders 2-5; C4 Over won |
 
 Week of 11/18 (5 nights): 22-27 on graded bets, −$82.80 on $1,000 (−8.3%). User's Novig balance 11/23: $989 (rebased). Week of 11/23: 16-15 real, +$42.41 (11/23 +$39.97, 11/27 +$2.44); plus 11/25 paper 11-6, +$11.28. Season tracker after 11/30 per the user's workbook (incl. row 362) (includes the 11/25 paper rows).
 
@@ -437,3 +441,46 @@ Night 7-7, +$17.34 on $112 (Tracking rows 385-399; row 398 SAC/PHX no play). Tra
 - **Real bets since 11/18, by rule (tracker, ex-11/25 paper, ex-user rows):** P1 11-3 (+69%), T8 4-1, K2 7-5 (+36%), T1 11-8 (+27%), T12 8-7 (+22%), C2 8-6 (+19%), P3 13-9 (+13%), C1 8-7 (+12%), C4 8-5 (+3%), T3 8-6 (+2%); T5 3-7 (−15%), T2 16-21 (−15%), K1 5-11, T6 4-6, C3 2-2, T10 2-7, P2 1-3, T11 0-6, T7 0-4. All 67-72, −3%.
 - **Split that matters:** T2 alone 3-9 (−51%, −$55); T2 with another rule 13-12 (−1%). T5 alone 0-3 (−$26); T5 with another rule 3-4 (+13%).
 - **v5.6 (approved 12/3, live from 12/3):** T2 and T5 stop being bets on their own. They still count as a second rule (stacked with T1, C2 and so on), but a bet whose only rule is T2 or T5 goes on paper.
+
+## 2026-12-03 (Thu) · 3 games · v5.6 · fills not confirmed
+Scores: WAS 121-125 MIA (246), CLE 116-104 CHI (220), UTA 109-118 POR (227).
+| Bet | Rules | Stake | Price | Result | P/L |
+|---|---|---|---|---|---|
+| Heat −10.5 | P1 | $10 | 49.5% | L (won by 4) | −$10.00 |
+| Cavaliers −4.5 | C2 (Harden Q) | $14 (assumed) | 48.5% | W (by 12) | +$14.87 |
+| CLE/CHI Under 235.5 | T2+T8 | $5 | 49% | W (220) | +$5.20 |
+| UTA/POR Under 225.5 | T1+T2 | $10 | 48% | L (227) | −$10.00 |
+Night 2-2, +$0.04 (rows 400-403). The user did not confirm fills or the Cavaliers stake.
+
+## 2026-12-04 (Fri) · NBA Cup quarterfinals · v5.6 · fills not confirmed
+Scores: PHI 98-107 ATL (205), SAS 129-122 DAL (251).
+| Bet | Rules | Stake | Price | Result | P/L |
+|---|---|---|---|---|---|
+| 76ers −1.5 | C2 | $14 | 50% | L (lost by 9) | −$14.00 |
+| PHI/ATL Under 225.5 | T1+T2+T3 | $10 | 50% | W (205) | +$10.00 |
+Night 1-1, −$4.00 (rows 404-406). C2 went against our model, CraftedNBA and P1; all three were right.
+
+## 2026-12-06 (Sun) · 7 games in five cards · v5.6 · user played all
+Inputs: official 2:45, 4:45 and 6:00 PM reports; Novig screenshots before each window; CraftedNBA 2:45-6:12 PM (none captured for ORL/CLE and WAS/NYK). No back-to-backs. Night capped at $116 (last three games shared the $20 left).
+Scores: PHX 110-121 HOU (231), MIL 109-136 UTA (245), ORL 118-105 CLE (223), WAS 115-112 NYK (227), LAC 104-105 MIN (209), LAL 117-113 OKC (230), SAC 102-115 DEN (217).
+| Bet | Rules | Stake | Price | Result | P/L |
+|---|---|---|---|---|---|
+| PHX/HOU Under 220.5 | C4+T2+P3 | $19 | 53% | L (231) | −$19.00 |
+| Suns +9.5 | P1 | $10 | 49% | L (lost by 11) | −$10.00 |
+| MIL/UTA Over 230.5 | C4 | $19 | 49% | W (245) | +$19.78 |
+| ORL/CLE Under 220.5 | T2+P3 | $19 | 53% | L (223) | −$19.00 |
+| Knicks −9.5 | P1+T5 | $15 | 49% | L (lost outright) | −$15.00 |
+| WAS/NYK Under 216.5 | T2+P3 | $14 | 50% | L (227) | −$14.00 |
+| Lakers +1.5 | K2 | $4 | 51% | W (won by 4) | +$3.84 |
+| LAL/OKC Under 222.5 | T1 | $8 | 49% | L (230) | −$8.00 |
+| SAC/DEN Under 229.5 | T1+T2 | $8 | 47% | W (217) | +$9.02 |
+Night 3-6, −$52.35 on $116 (rows 407-416). Tracked bankroll $971.99.
+- **Unders went 2-5 (−$60).** The three $14-19 Unders built on T2+P3 all lost by 2.5-10.5 points.
+- **P1 went 0-2** (Suns +9.5 lost by 1.5; Knicks lost outright to Washington). P1 live 11-6 (+40%), still the best rule.
+- C4 Over won by 14.5 (C4 Overs 3-1 live).
+- **Live since 11/18 (154 real bets, ex-paper, ex-user):** 73-81, −7%, −$99.50. Since v5.5 (12/2): 13-16, −13%.
+  - Earning: P1 11-6 (+40%), K2 8-5 (+39%), T8 5-1, T1 13-10 (+24%), T12 8-7, C2 9-7 (+17%), C1 8-7 (+12%).
+  - Losing: **T2 19-25 (−21%, −$96)**, T5 3-8, K1 5-11, MLs 5-10.
+  - **Unders with T2: 18-22 (−18%, −$75). Unders without T2: 16-7 (+25%, +$49).** P3 with T2 6-9 (−19%) vs P3 without T2 7-3 (+25%).
+- **v5.7 (12/7, user: "make any rule changes before processing today's games"): T2 retired to paper entirely.** It no longer counts as a rule, alone or stacked. 44 live bets with ROI < 0 meets the demotion rule (40+ bets). It would not have changed 12/6 (every T2 Under had P3 or C4 as well), so it is not a fix for one night; it removes a losing signal from future stacks and conflicts.
+- No rebase: the user has not sent a Monday balance. Unit stays $19.

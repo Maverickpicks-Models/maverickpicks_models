@@ -2,7 +2,12 @@
 
 User mandate 11/18: run the NBA betting as a business with a $1,000 starting bankroll, size every bet in dollars to maximize long-run profit, rebase on the balance the user sends each Monday, keep searching for new rules and close rules that stop earning.
 
-## Current: Rulebook v5.6 (from 12/3) = v5.5 + one change
+## Current: Rulebook v5.7 (from 12/7) = v5.6 + T2 retired
+User, 12/7: "Analyze the results before running todays games. Make any rule changes before processing todays games."
+
+**v5.7 change (12/7): T2 (low-turnover Under) retired to paper.** It no longer counts alone or as a second rule, and it can no longer cancel a rule on the other side. Live since 11/18: 19-25, −21%, −$96. Unders with T2 18-22 (−18%); Unders without T2 16-7 (+25%). P3 with T2 6-9; P3 without T2 7-3. Coded in `work/rules.py` (PAPER53 now includes T2l/T2h).
+
+## Rulebook v5.6 (from 12/3), still in force
 User, 12/3: "yes I want v5.6 for tonight."
 
 **v5.6 change (12/3): T2 and T5 are no longer bets on their own.** A bet whose only rule is T2 (turnovers Under) or T5 (top-10 vs bottom-10 side) goes on paper. Both still count when stacked with another rule. Live since 11/18: T2 alone 3-9 (−51%, −$55) vs T2 with another rule 13-12 (−1%); T5 alone 0-3 (−$26) vs T5 with another rule 3-4 (+13%). On 12/2 it would have removed four losers (BKN/OKC and IND/ATL Unders, Lakers −8.5, Hawks −6.5). Coded in `work/rules.py` (notes "paper (v5.6)").
@@ -68,7 +73,7 @@ Rulebook v6.1 is **parked**, not live. Evidence: `claude/nba-backtest-2025-26.md
 | | **P1 fade the 3P-lucky team** (spread) | flat | **$10** |
 | | P2 ML on the clearly better team | flat risk | $5 |
 | | **P3 Under when both teams play slow** | flat | **$10** |
-- **Paper:** T4, T7 (11/23), T6, T10, T11 (11/28), K1 (11/30), **C3 and P2 (12/2: no moneyline bets)**, **T2 alone and T5 alone (12/3)**, C1 on 10+ point favorites. X6 is a note only (11/30).
+- **Paper:** T4, T7 (11/23), T6, T10, T11 (11/28), K1 (11/30), **C3 and P2 (12/2: no moneyline bets)**, **T2 alone and T5 alone (12/3)**, **T2 entirely (12/7)**, C1 on 10+ point favorites. X6 is a note only (11/30).
 - Stacking (v4): core spread + T5/T9 → 1u; stacked totals get no bonus; T8 with T2/T3 Unders → 0.25u; an X1/X5 flag drops one tier.
 - **Avoid rules:** X1 model 6+ off the spread, X2 home dogs 0.5-4.5, X3 dogs +200 or longer, X5 core Under when the model is 3+ below the line (one tier down for tests), X6 opposite CraftedNBA's side, X7 ML favs over 87%, X8 C3 ML when a spread rule backs the other team, **one bet per team per game (v5.3)**. Two-sided markets pass.
 
@@ -107,4 +112,4 @@ Live jobs ≈ 10,000/month. 2024-25 December-January window (~1,800) next.
 | 11/23 | $989 | $20 | 31 | $237 | +$42.41 | **$1,031.41 (user confirmed 11/28: Novig balance matches tracked)** | 11/23 +$39.97 (v5.2); 11/24 no bets (user confirmed); 11/25 paper only (11-6, +$11.28, not in bankroll); 11/27 all 21 played, +$2.44. v5.3 from 11/28. |
 | 11/28-29 | $1,031.41 | $20 | 19 | $235 | −$61.07 | $970.34 tracked | 11/28 −$1.13; 11/29 −$59.94 (4-10). |
 | 11/30-12/1 | **$970 reported** | $19 | 26 | $235 | +$40.96 (11/30 +$63.65 user fills; 12/1 −$22.69) | $1,010.96 tracked | Novig balance $970 matched the tracked $970.34. v5.4 from 11/30: first night 9-4. |
-| 12/2- | $1,010.96 tracked | $19 | 14 | $112 | +$17.34 (12/2) | $1,028.30 tracked | v5.5 from 12/2: first night 7-7. Proposed v5.6: T2-only and T5-only bets to paper. |
+| 12/2-12/6 | $1,010.96 tracked | $19 | 29 | $291 | −$38.97 (12/2 +$17.34; 12/3 +$0.04; 12/4 −$4.00; 12/6 −$52.35) | $971.99 tracked | v5.5 12/2, v5.6 12/3. 12/3 and 12/4 fills not confirmed. v5.7 from 12/7. |

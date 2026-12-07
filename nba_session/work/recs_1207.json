@@ -1,0 +1,62 @@
+{
+ "Miami Heat|Indiana Pacers": {
+  "crafted": "CraftedNBA: MIA \u22120.8 \u00b7 O/U 238.5 (picks MIA +2.5)",
+  "recs": [
+   [
+    "Spread Miami Heat",
+    [
+     "CORE"
+    ],
+    "$7",
+    "Heat +2.5 \u00b7 C1 + K2 (half: Giannis Q)"
+   ],
+   [
+    "Under",
+    [
+     "TEST"
+    ],
+    "$5",
+    "Under 235.5 \u00b7 T8"
+   ]
+  ]
+ },
+ "Charlotte Hornets|Toronto Raptors": {
+  "crafted": "CraftedNBA: TOR \u22127.6 \u00b7 O/U 212.9 (picks TOR \u22126.5)",
+  "recs": [
+   [
+    "Under",
+    [
+     "TEST"
+    ],
+    "$10",
+    "Under 208.5 \u00b7 P3"
+   ]
+  ]
+ },
+ "Brooklyn Nets|Chicago Bulls": {
+  "crafted": "CraftedNBA: CHI \u22123.6 \u00b7 O/U 233.5 (picks CHI \u22122.5)",
+  "recs": [
+   [
+    "Spread Chicago Bulls",
+    [
+     "CORE"
+    ],
+    "$14",
+    "Bulls \u22122.5 \u00b7 C1"
+   ]
+  ]
+ },
+ "Golden State Warriors|New Orleans Pelicans": {
+  "crafted": "CraftedNBA: GSW \u22120.9 \u00b7 O/U 227.4 (picks NOP +3.5)",
+  "recs": [
+   [
+    "Spread Golden State Warriors",
+    [
+     "CORE"
+    ],
+    "$14",
+    "Warriors \u22123.5 \u00b7 C2"
+   ]
+  ]
+ }
+}
