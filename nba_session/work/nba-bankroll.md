@@ -113,3 +113,4 @@ Live jobs ≈ 10,000/month. 2024-25 December-January window (~1,800) next.
 | 11/28-29 | $1,031.41 | $20 | 19 | $235 | −$61.07 | $970.34 tracked | 11/28 −$1.13; 11/29 −$59.94 (4-10). |
 | 11/30-12/1 | **$970 reported** | $19 | 26 | $235 | +$40.96 (11/30 +$63.65 user fills; 12/1 −$22.69) | $1,010.96 tracked | Novig balance $970 matched the tracked $970.34. v5.4 from 11/30: first night 9-4. |
 | 12/2-12/6 | $1,010.96 tracked | $19 | 29 | $291 | −$38.97 (12/2 +$17.34; 12/3 +$0.04; 12/4 −$4.00; 12/6 −$52.35) | $971.99 tracked | v5.5 12/2, v5.6 12/3. 12/3 and 12/4 fills not confirmed. v5.7 from 12/7. |
+| 12/7- | $971.99 tracked | $19 | 5 | $50 | −$50.00 (12/7, 0-5) | $921.99 tracked | v5.7 first night. Proposal: unit to 1% (~$9) and freeze rules for 100 bets. |

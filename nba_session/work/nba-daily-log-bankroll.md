@@ -23,6 +23,7 @@ Continues `nba-daily-log.md` (10/31-11/17). From 11/18 every bet is sized in dol
 | 12/4 | 2 | 1-1 | $24 | −$4.00 (−0.20u) | $1,024.34 | NBA Cup QF; fills not confirmed |
 | 12/5 | 0 | – | – | – (not carded) | $1,024.34 | – |
 | 12/6 | 9 | 3-6 | $116 | −$52.35 (−2.62u) | $971.99 | user played all; Unders 2-5; C4 Over won |
+| 12/7 | 5 | 0-5 | $50 | −$50.00 (−2.50u) | $921.99 | first v5.7 night; Warriors lost the cover by 2.5 (won by 1); three blowouts |
 
 Week of 11/18 (5 nights): 22-27 on graded bets, −$82.80 on $1,000 (−8.3%). User's Novig balance 11/23: $989 (rebased). Week of 11/23: 16-15 real, +$42.41 (11/23 +$39.97, 11/27 +$2.44); plus 11/25 paper 11-6, +$11.28. Season tracker after 11/30 per the user's workbook (incl. row 362) (includes the 11/25 paper rows).
 
@@ -484,3 +485,20 @@ Night 3-6, −$52.35 on $116 (rows 407-416). Tracked bankroll $971.99.
   - **Unders with T2: 18-22 (−18%, −$75). Unders without T2: 16-7 (+25%, +$49).** P3 with T2 6-9 (−19%) vs P3 without T2 7-3 (+25%).
 - **v5.7 (12/7, user: "make any rule changes before processing today's games"): T2 retired to paper entirely.** It no longer counts as a rule, alone or stacked. 44 live bets with ROI < 0 meets the demotion rule (40+ bets). It would not have changed 12/6 (every T2 Under had P3 or C4 as well), so it is not a fix for one night; it removes a losing signal from future stacks and conflicts.
 - No rebase: the user has not sent a Monday balance. Unit stays $19.
+
+## 2026-12-07 (Mon) · 4 games · Rulebook v5.7 (first night) · user played all
+Inputs: official 5:15 PM report, Novig ~5:15 PM, CraftedNBA 5:14 PM. No back-to-backs. Heat +2.5 at half (Giannis Q).
+Scores: MIA 110-138 IND (248), CHA 111-117 TOR (228), BKN 118-91 CHI (209), GSW 120-119 NOP (239).
+| Bet | Rules | Stake | Price | Result | P/L |
+|---|---|---|---|---|---|
+| Heat +2.5 (half) | C1+K2 | $7 | 51% | L (lost by 28) | −$7.00 |
+| MIA/IND Under 235.5 | T8 | $5 | 51% | L (248) | −$5.00 |
+| CHA/TOR Under 208.5 | P3 | $10 | 53% | L (228) | −$10.00 |
+| Bulls −2.5 | C1 | $14 | 53% | L (lost by 27) | −$14.00 |
+| Warriors −3.5 | C2 | $14 | 48% | L (won by 1) | −$14.00 |
+Night 0-5, −$50.00 (rows 417-421). Tracked bankroll $921.99 (−7.8% from $1,000; −10.8% from the 11/30 peak of $1,033.65; the 20% drawdown brake is not hit).
+- Two C1 sides lost by 27-28 points (Heat, Bulls). The Warriors won by 1 at −3.5. Both Unders went over by 12-20.
+- **Live since 11/18 (159 real bets): 73-86, −10%, −$149.50. Since 12/2 (v5.5-v5.7): 13-21, −26%.**
+- Still positive: P1 11-6 (+40%), T1 13-10 (+24%), K2 8-6 (+30%), T12 8-7, T8 5-2, C2 9-8 (+9%). Flat: C1 8-9, C4 9-6 (+3%), P3 13-13 (−7%).
+- **CEO read:** 159 bets at −10% is about 1.2 standard errors below zero: consistent with no edge after the vig. Nine rule versions in three weeks, each fitted to the last few nights, are not producing out-of-sample profit. No rule change from one 0-5 night.
+- **CEO proposal (awaiting user approval):** (1) cut the unit to 1% of bankroll (~$9) until the next 100 bets; (2) freeze the rulebook at v5.7 for those 100 bets, no more nightly changes; (3) judge rules by Novig/Pinnacle CLV, which needs the user's updated close column (AV).
