@@ -30,9 +30,9 @@ def test_prices_are_coherent():
 
 
 def test_stakes():
-    assert stake(["HU", "GU"], "Under") == 17.5
-    assert stake(["X"], "Over") == 0 and stake(["X"], "Under") == 15
-    assert stake(["C"], "Over") == 0 and stake(["E", "XM", "GU"], "Over") == 22.5
+    assert stake(["HU", "GU"], "Under") == 15          # GU track-only since Dec 9
+    assert stake(["X"], "Over") == 0 and stake(["X"], "Under") == 7.5
+    assert stake(["C"], "Over") == 0 and stake(["E", "XM", "GU"], "Over") == 20
 
 
 def test_home_dog_under_and_caps():
@@ -43,7 +43,12 @@ def test_home_dog_under_and_caps():
     hu = [pl for pl in r.plays if pl.market == "TT Home" and pl.side == "Under"]
     assert hu and "HU" in hu[0].rules and hu[0].stake >= 15 and hu[0].min_price is not None
     assert sum(pl.stake for pl in r.plays) <= 40
-    assert size_slate([r] * 5) == 120
+    import copy
+    rs = [copy.deepcopy(r) for _ in range(5)]
+    day = size_slate(rs)
+    unders = sum(pl.stake for x in rs for pl in x.plays if pl.side == "Under")
+    overs = sum(pl.stake for x in rs for pl in x.plays if pl.side == "Over")
+    assert unders <= 75.01 and overs <= 75.01 and day <= 120
 
 
 def _seed_odds(db, gdate):

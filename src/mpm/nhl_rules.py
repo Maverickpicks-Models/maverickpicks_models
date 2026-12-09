@@ -11,7 +11,7 @@ from dataclasses import dataclass, field
 
 from .nhl_model import Model, american, cross_prop_gap, ev, no_vig, payout
 
-RULEBOOK = "nhl-2026-12-04"
+RULEBOOK = "nhl-2026-12-09"
 CORE_RULES = {"A", "B", "D", "E", "X", "HU"}
 
 # ---- bankroll plan (Nov 18, 2026; re-sized Nov 23 at $972: UU and BB cut to $5): $1,000, quarter-Kelly on shrunk rule edges. Tracker units = $10.
@@ -19,13 +19,17 @@ BANKROLL = 1000
 # Dec 1 review (live since Nov 18): E 6-10 (-46% ROI; 0-4 at -125 or shorter) -> track only;
 # D 3-7 and OD 10-14 -> $5; GU 13-13 (flat) -> $7.50. Overs 24-33 (-$97), unders 41-29 (+$56).
 # Dec 4: GU 24-25 since Nov 1 (-$20.50), 1-4 on Dec 3 -> $5.
-STAKE = {"XM": 20, "HU": 15, "X-under": 15, "GU": 5, "UU": 5, "BB": 5, "OD": 5, "D": 5,
+# Dec 9 review (live, Nov 18-Dec 8): D 4-10 (-41% flat) and GU 21-23 (-$34) -> track only;
+# X-under 16-17 (-$71) -> $7.50. No overs on a team playing the 2nd night of a back-to-back (B2B study:
+# overs on tired teams -18%). Test plays may not take both sides of one team/game. $75 nightly cap per direction.
+STAKE = {"XM": 20, "HU": 15, "X-under": 7.5, "UU": 5, "BB": 5, "OD": 5,
          "B": 5, "A": 5, "RF": 5, "XMB": 5}
 # XMB = XM measured against the books' team totals (Novig team totals are not in the odds feed). XM was found on
 # Novig's thin team totals, so the book-priced version is tracked separately at a small stake until it proves itself.
-TRACK_ONLY = {"E", "X-over", "C", "H", "F", "LR", "G2", "G1", "G3", "XU", "T"}
+TRACK_ONLY = {"E", "X-over", "C", "H", "F", "LR", "G2", "G1", "G3", "XU", "T", "D", "GU"}
 MAX_BET, GAME_CAP, NIGHT_CAP = 30, 40, 120
 SIDE_CAP = 25            # Nov 28: max $ on one direction (overs or unders) in one game
+NIGHT_SIDE_CAP = 75      # Dec 9: max $ on one direction across the whole night
 VIG_ALLOW = 0.02          # min Novig price = fair no-vig probability + 2 points
 # Price scaling (Nov 25): at the same edge per dollar, Kelly stakes a favorite more than an underdog
 # (stake ~ edge / net payout). The base stake is multiplied by 1 / net payout, clamped to [0.67, 1.5]:
@@ -222,8 +226,22 @@ def evaluate(sl: Slate, g: Game) -> Result:
             if clash:
                 notes.append(f"dropped test {pl.market} {pl.side} [{pl.code}]: leans against another play"); continue
         keep.append(pl)
+    # Dec 9: no team-total overs on a team playing the 2nd night of a back-to-back
+    for pl in list(keep):
+        who = leans(pl)[0]
+        if pl.market.startswith("TT") and pl.side == "Over" and (A if who == "a" else H) in sl.b2b:
+            pl.tired = True; notes.append(f"no over on a tired team: {pl.market} Over [{pl.code}] tracked at $0")
+    # Dec 9: two plays may never lean opposite ways on the same team (or game); keep the higher EV
+    def opposed(p1, p2):
+        (w1, d1), (w2, d2) = leans(p1), leans(p2)
+        return d1 and d2 and d1 == -d2 and (w1 == w2 or "both" in (w1, w2))
+    for pl in sorted(keep, key=lambda x: x.ev):
+        if pl in keep and any(o is not pl and opposed(pl, o) for o in keep):
+            keep.remove(pl); notes.append(f"dropped {pl.market} {pl.side} [{pl.code}]: opposite side of another play")
     for pl in keep:
         pl.stake = round(min(MAX_BET, stake(pl.rules, pl.side) * price_factor(pl.price)), 2)
+        if getattr(pl, "tired", False):
+            pl.stake = 0.0
         pl.min_price = american(min(0.97, pl.fair_p + VIG_ALLOW))
         if pl.market.startswith("TT") and g.tt_source != "novig":
             pl.note = f"team total priced from the books; bet only if Novig is {pl.min_price:+d} or better"
@@ -246,8 +264,21 @@ def evaluate(sl: Slate, g: Game) -> Result:
     return Result(g, la, lh, p, keep, notes, info)
 
 
-def size_slate(results, cap: float = NIGHT_CAP) -> float:
-    """Nightly cap: if the night's stakes exceed the cap, scale every stake down proportionally."""
+def _dir(pl):
+    return 1 if pl.side == "Over" else (-1 if pl.side == "Under" else 0)
+
+
+def size_slate(results, cap: float = NIGHT_CAP, side_cap: float = NIGHT_SIDE_CAP, spent_side=None) -> float:
+    """Nightly caps: each direction (overs / unders) is held to side_cap, then the whole night to cap;
+    stakes are scaled down proportionally. spent_side = {1: $ already on overs today, -1: $ on unders}."""
+    spent_side = spent_side or {}
+    for d in (1, -1):
+        same = [pl for r in results for pl in r.plays if _dir(pl) == d]
+        room = max(0.0, side_cap - spent_side.get(d, 0.0))
+        tot = sum(pl.stake for pl in same)
+        if tot > room:
+            for pl in same:
+                pl.stake = round(pl.stake * room / tot, 2) if tot else 0.0
     day = sum(pl.stake for r in results for pl in r.plays)
     if day > cap:
         f = cap / day if day else 0
