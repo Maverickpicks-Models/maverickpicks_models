@@ -235,8 +235,10 @@ def evaluate(sl: Slate, g: Game) -> Result:
     def opposed(p1, p2):
         (w1, d1), (w2, d2) = leans(p1), leans(p2)
         return d1 and d2 and d1 == -d2 and (w1 == w2 or "both" in (w1, w2))
+    def live(o):              # a $0 tracked play (track-only rules or a tired-team over) never knocks out a bet
+        return stake(o.rules, o.side) > 0 and not getattr(o, "tired", False)
     for pl in sorted(keep, key=lambda x: x.ev):
-        if pl in keep and any(o is not pl and opposed(pl, o) for o in keep):
+        if pl in keep and any(o is not pl and live(o) and opposed(pl, o) for o in keep):
             keep.remove(pl); notes.append(f"dropped {pl.market} {pl.side} [{pl.code}]: opposite side of another play")
     for pl in keep:
         pl.stake = round(min(MAX_BET, stake(pl.rules, pl.side) * price_factor(pl.price)), 2)
