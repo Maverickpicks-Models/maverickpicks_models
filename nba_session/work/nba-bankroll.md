@@ -7,6 +7,13 @@ User, 12/7: "Analyze the results before running todays games. Make any rule chan
 
 **v5.7 change (12/7): T2 (low-turnover Under) retired to paper.** It no longer counts alone or as a second rule, and it can no longer cancel a rule on the other side. Live since 11/18: 19-25, −21%, −$96. Unders with T2 18-22 (−18%); Unders without T2 16-7 (+25%). P3 with T2 6-9; P3 without T2 7-3. Coded in `work/rules.py` (PAPER53 now includes T2l/T2h).
 
+## X9 price cap (PAPER, from 12/12)
+User, 12/12: "Yes" (to tracking the price cap on paper).
+- **Rule:** skip a spread or total at −111 or worse, and any spread at plus money.
+- **Why:** 11/1-12/7 by odds band: −111 to −120 went 14-21 (−25%); spreads at +100 to +109 went 20-32 (−16%); spreads at −101 to −110 went 26-20 (+13%); Unders at plus money 21-15 (+20%). Those cut-offs were chosen on the same bets, so X9 is unproven.
+- **How it's tracked:** the card still plays every bet. `work/rules.py` flags X9 bets (`x9` in the recs JSON, note "X9 paper"); `work/x9_report.py <tracker>` splits graded bets from 12/12 into "X9 would skip" vs "X9 keeps".
+- **Promote** after 50+ flagged bets if the skipped group is clearly negative and the kept group positive; drop it otherwise.
+
 ## Rulebook v5.6 (from 12/3), still in force
 User, 12/3: "yes I want v5.6 for tonight."
 

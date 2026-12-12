@@ -52,7 +52,8 @@
     ],
     "units": "0.75u",
     "sec": "CORE",
-    "why": ""
+    "why": "",
+    "x9": false
    },
    {
     "mk": "total",
@@ -64,7 +65,8 @@
     ],
     "units": "0.25u",
     "sec": "TEST",
-    "why": "X5 flag: model 3+ below the line, one tier down"
+    "why": "X5 flag: model 3+ below the line, one tier down",
+    "x9": false
    }
   ],
   "notes": [
@@ -101,12 +103,14 @@
     ],
     "units": "0.5u",
     "sec": "TEST",
-    "why": "P3 $10"
+    "why": "P3 $10",
+    "x9": true
    }
   ],
   "notes": [
    "C3 v5: ML favorite at 69% no-vig not played (65-75% leak, -6.7%)",
-   "paper (v5.4): K1 Raptors -6.5"
+   "paper (v5.4): K1 Raptors -6.5",
+   "X9 paper: Under 208.5 -113 would be skipped by the price cap"
   ],
   "skips": []
  },
@@ -162,13 +166,15 @@
     ],
     "units": "0.75u",
     "sec": "CORE",
-    "why": ""
+    "why": "",
+    "x9": true
    }
   ],
   "notes": [
    "paper (v5.4): K1 Bulls -2.5",
    "paper: T11 on Bulls -2.5",
-   "paper: T10+P2 on Bulls ML (no other rule: not played)"
+   "paper: T10+P2 on Bulls ML (no other rule: not played)",
+   "X9 paper: Bulls -2.5 -113 would be skipped by the price cap"
   ],
   "skips": []
  },
@@ -206,7 +212,8 @@
     ],
     "units": "0.75u",
     "sec": "CORE",
-    "why": ""
+    "why": "",
+    "x9": true
    }
   ],
   "notes": [
@@ -215,7 +222,8 @@
    "X6 (note only since v5.4) C2 road fav <=4.5 (Warriors -3.5) is opposite CraftedNBA's pick",
    "X6 (note only since v5.4) T10 ML fav spread <=4.5 (Warriors ML) is opposite CraftedNBA's pick",
    "conflict on total: C4 fade model total 6+->Over 234.5, K3 Under->Under 234.5 -> pass",
-   "paper: T10 on Warriors ML (no other rule: not played)"
+   "paper: T10 on Warriors ML (no other rule: not played)",
+   "X9 paper: Warriors -3.5 +108 would be skipped by the price cap"
   ],
   "skips": []
  }

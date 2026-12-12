@@ -239,6 +239,12 @@ for g in D:
         for sp in [x for x in plays if x['mk']=='spread']:
             for ml in [x for x in plays if x['mk']=='ml' and x['side']==sp['side']]:
                 plays.remove(ml); notes.append(f"one bet per team: {ml['lab']} [{'+'.join(ml['codes'])}] dropped, same bet as {sp['lab']}")
+    # X9 (PAPER, from 12/12): price cap. Spreads/totals at -111 or worse, and spreads at plus money, went
+    # 14-21 (-25%) and 20-32 (-16%) 11/1-12/7. Tracked only: the play stays on the card with flag x9=True.
+    for pl in plays:
+        o_=pl['odds']; pl['x9']=False
+        if o_ is not None and pl['mk'] in ('spread','total') and (o_<=-111 or (pl['mk']=='spread' and o_>=100)):
+            pl['x9']=True; notes.append(f"X9 paper: {pl['lab']} {o_:+d} would be skipped by the price cap")
     tier=f"{a} #{rank[a]} vs {h} #{rank[h]}"
     out.append(dict(game=f'{aw}|{hm}',tier=tier,recs=final,plays=plays,notes=notes,skips=[r for r in keep if r['sec']=='SKIP']))
 json.dump(out,open(RUN.replace('.json','_recs.json'),'w'),indent=1)
